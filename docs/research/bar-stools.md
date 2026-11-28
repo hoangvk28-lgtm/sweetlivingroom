@@ -1,0 +1,16 @@
+# bar-stools cluster
+- Counter stools run about 24 to 27 in seat height for counters near 35 to 39 in; bar stools 29 to 32 in for 40 to 42 in bars.
+- Leave about 9 to 12 in between seat top and counter underside.
+- Thick aprons, waterfall edges and butcher block reduce usable clearance; subtract apron depth.
+- Stools with arms need extra height to slide under; backs add width.
+- Thick cushions compress and lower the effective seat height.
+- Labels like bar height or counter height are unreliable; measure the counter.
+- Counter stools at a bar-height counter leave too little legroom; mixing heights looks off.
+- Backless stools tuck fully under; backed stools are better for long sits.
+- Footrest height around 9 to 11 in below the seat suits most adults.
+- Swivel adds convenience but loosens over time; check bearing and bolts.
+- Faux leather (PU) wipes clean but peels in 2 to 4 years; metal seats are cold but durable.
+- Rubber or plastic feet protect floors; hidden adjustable feet fix wobble.
+- Stackable metal stools save space; weight ratings 250 to 400 lb typical.
+- Assembly is legs and a few bolts; retighten after a month.
+- Allow roughly 24 to 30 in of width per stool at the counter; 6 to 10 in between stools.

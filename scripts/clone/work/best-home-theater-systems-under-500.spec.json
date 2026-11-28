@@ -1,0 +1,600 @@
+{
+ "guideSlug": "best-home-theater-systems-under-500",
+ "categorySlug": "electronics",
+ "mainKeyword": "home theater system under 500",
+ "guideTitle": "Best Home Theater Systems Under $500 (2026)",
+ "metaTitle": "Best Home Theater Systems Under $500",
+ "metaDescription": "Six home theater systems under $500, from Yamaha and Klipsch 5.1 packages to Sony and ULTIMEA soundbar kits, compared on receiver, speakers and room fit.",
+ "lastUpdated": "2026-11-28",
+ "readTime": "13 min",
+ "expertTake": "The Yamaha YHT-4950U is the best overall pick: a proper AV receiver with five speakers and a powered sub, with HDMI and 4K support in one box. The Klipsch Reference Theater Pack is the pick for people who already own a receiver, and the Sony HT-S40R is the one to buy for a tidy soundbar-plus-rears system. Skip the category if you want Dolby Atmos height at this price, because the packages here are 5.1 or 7.1 surround.",
+ "introParagraphs": [
+  "A home theater system turns a TV into a small cinema by adding surround speakers and a subwoofer. At this budget, you choose between a traditional package, with a receiver and separate speakers, and a soundbar kit, with a bar, a sub and rear speakers.",
+  "This guide looks at systems that fit under a $500 cap, and we favour the upper band of it. Listing prices move, and the cap reflects Amazon listing prices when this guide was last updated. Always check that a system includes a receiver, or that your own receiver can power the speakers."
+ ],
+ "products": [
+  {
+   "id": "B07SJJ9ZZK",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "Yamaha YHT-4950U 4K Ultra HD 5.1 Channel Home Theater System With Bluetooth",
+   "price": "",
+   "specs": [
+    "5.1 channel",
+    "AV receiver",
+    "4K HDMI",
+    "Bluetooth"
+   ],
+   "specList": [
+    {
+     "label": "Package",
+     "value": "AV receiver, 5 speakers, powered subwoofer, speaker wire"
+    },
+    {
+     "label": "Receiver size",
+     "value": "17 in wide, 6 in high, 12 in deep"
+    },
+    {
+     "label": "Satellites",
+     "value": "Four speakers, each 4 x 6 x 4 in"
+    },
+    {
+     "label": "Video",
+     "value": "4K Ultra HD pass-through"
+    },
+    {
+     "label": "Wireless",
+     "value": "Bluetooth"
+    }
+   ],
+   "description": "The Yamaha YHT-4950U is a complete 5.1 channel package: an AV receiver, five speakers, a powered subwoofer and speaker wire. The receiver is 17 inches wide, 6 inches high and 12 inches deep, and the four satellite speakers are each about 4 by 6 by 4 inches, so they suit small shelves or stands. The package passes 4K Ultra HD video and includes Bluetooth for music.\n\nThe trade-off is size. A separate receiver needs a shelf with ventilation, and wiring the speakers around a room takes effort. Compared with the Sony HT-S40R, the Yamaha is more traditional and more flexible, with better connection options, but it takes longer to set up.\n\nIn practice, run speaker wire along baseboards, place the satellites at ear height and put the sub near a wall. Use the receiver's auto-setup, if included, to balance levels. Dust the receiver vents regularly, and avoid stacking other devices on top. Owners of small satellite packages often find that a few inches of toe-in toward the seat make the sound clearer.",
+   "bestFor": "Medium living rooms that want a real receiver and five speakers.",
+   "pros": [
+    "Full AV receiver gives flexible HDMI connections",
+    "Five small satellites and a powered sub fit small rooms",
+    "4K Ultra HD video pass-through",
+    "Bluetooth for quick music streaming"
+   ],
+   "cons": [
+    "Wiring speakers takes time and cable management",
+    "Satellites are small and light on bass without the sub",
+    "Receiver needs a ventilated shelf"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B07SJJ9ZZK?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31QfMGXExSL._SL500_.jpg"
+  },
+  {
+   "id": "B0779GRFWF",
+   "rank": 2,
+   "badge": "Best Speaker Quality",
+   "name": "Klipsch Reference Theater Pack 5.1 Surround Sound System, Wireless Subwoofer",
+   "price": "",
+   "specs": [
+    "5.1 channel",
+    "Tractrix horn",
+    "Aluminium tweeters",
+    "Wireless sub"
+   ],
+   "specList": [
+    {
+     "label": "Package",
+     "value": "5 speakers and wireless subwoofer"
+    },
+    {
+     "label": "Tech",
+     "value": "Tractrix horn, aluminium tweeters"
+    },
+    {
+     "label": "Subwoofer",
+     "value": "Wireless"
+    },
+    {
+     "label": "Receiver",
+     "value": "Not included"
+    },
+    {
+     "label": "Colour",
+     "value": "Black"
+    }
+   ],
+   "description": "The Klipsch Reference Theater Pack is a 5.1 speaker package with five speakers and a wireless subwoofer, built around the company's Tractrix horn and aluminium tweeters. Horn-loaded tweeters are efficient and detailed, and they play loudly with modest amplifier power. The wireless sub removes one long cable run.\n\nThe key point is that no receiver is included. You need an AV receiver or amplifier with enough power and 5.1 outputs, which adds to the total cost, so this suits buyers who already own one. Compared with the Yamaha, the Klipsch gives better speakers but needs more spending to complete.\n\nIn practice, horn tweeters can sound bright in a small room with bare walls, so rugs and curtains help. Place the center under the TV and the surrounds slightly behind and above ear height. Use 16 gauge speaker wire for runs under 50 feet. If you do not own a receiver, price one in before choosing this pack.",
+   "bestFor": "Owners of an AV receiver who want better speakers.",
+   "pros": [
+    "Tractrix horn tweeters are efficient and detailed",
+    "Wireless subwoofer saves a cable run",
+    "Five matched speakers give coherent surround",
+    "Suits an existing receiver"
+   ],
+   "cons": [
+    "No receiver included, so extra cost",
+    "Horn tweeters can sound bright in small rooms",
+    "Speaker wiring takes planning"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0779GRFWF?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31xxTh63J4L._SL500_.jpg"
+  },
+  {
+   "id": "B0961X3R2H",
+   "rank": 3,
+   "badge": "Best Soundbar Kit",
+   "name": "Sony HT-S40R 5.1 Channel Home Theater Soundbar System With Rear Speakers",
+   "price": "",
+   "specs": [
+    "5.1 channel",
+    "600W output",
+    "Rear speakers",
+    "Soundbar"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "5.1"
+    },
+    {
+     "label": "Power",
+     "value": "Up to 600W output as listed"
+    },
+    {
+     "label": "Rears",
+     "value": "Wireless rear speakers"
+    },
+    {
+     "label": "Subwoofer",
+     "value": "Wireless"
+    },
+    {
+     "label": "Type",
+     "value": "Soundbar system"
+    }
+   ],
+   "description": "The Sony HT-S40R is a 5.1 soundbar system with a three-channel front bar, wireless rear speakers and a wireless subwoofer, with a listed 600W of power. It is a tidy way to get real surround sound without a receiver: the bar sits on the TV stand and the rears sit behind the seats. The listing promises real surround sound and a strong bass.\n\nThe trade-off is flexibility. A soundbar kit has fewer connections and cannot be upgraded piece by piece, and the 600W figure is a peak number, not continuous power. Compared with the Yamaha, the Sony is simpler but less customisable.\n\nIn practice, plug the rears into power at the back of the room, so you need outlets or extension cables. It suits living rooms where wiring is a concern. Keep the bar's HDMI ARC input connected to the TV. Placing the rears at the sides rather than far behind often gives the most natural effect.",
+   "bestFor": "Small to medium rooms that want real surround without a receiver.",
+   "pros": [
+    "Wireless rears give surround without long speaker wire",
+    "Bar, sub and rears come in one box",
+    "Simple setup with HDMI ARC",
+    "Compact bar sits under most TVs"
+   ],
+   "cons": [
+    "600W is a peak figure, not continuous power",
+    "Rears still need power outlets",
+    "No upgrade path for individual speakers"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0961X3R2H?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31P5MqaytiL._SL500_.jpg"
+  },
+  {
+   "id": "B0GC5SGVFD",
+   "rank": 4,
+   "badge": "Best Big Subwoofer",
+   "name": "PHASEOTECH 5.1 Home Theater System With 10 in Powered Subwoofer and Bluetooth",
+   "price": "",
+   "specs": [
+    "5.1 channel",
+    "10 in sub",
+    "Built-in receiver",
+    "Bluetooth 5"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "5.1"
+    },
+    {
+     "label": "Subwoofer",
+     "value": "10 in powered, receiver inside"
+    },
+    {
+     "label": "Power",
+     "value": "500W peak"
+    },
+    {
+     "label": "Connectivity",
+     "value": "Bluetooth 5"
+    },
+    {
+     "label": "Speakers",
+     "value": "Surround satellites"
+    }
+   ],
+   "description": "The PHASEOTECH is a 5.1 system with a 10 inch powered subwoofer that houses the receiver, 500W of peak power and Bluetooth 5. Putting the receiver inside the sub keeps the system compact, and a 10 inch driver gives it more bass than a typical soundbar sub. The listing positions it as a complete home theater setup.\n\nThe trade-off is brand maturity. Peak power figures are marketing and the electronics are less proven than Yamaha or Sony, so expect modest build quality. Compared with the Yamaha, it gives a bigger sub at a lower rung of the pricing ladder, but fewer connection options.\n\nIn practice, run speaker wires from the sub to each satellite and put the sub near a wall. Check that the system has the HDMI or optical input your TV needs. Place the sub away from the TV to avoid vibrations.",
+   "bestFor": "Budget buyers who want a large subwoofer and 5.1 speakers.",
+   "pros": [
+    "10 inch subwoofer gives plenty of bass",
+    "Receiver is built into the sub",
+    "Bluetooth 5 for music streaming",
+    "Complete 5.1 package in one box"
+   ],
+   "cons": [
+    "Peak power figures overstate real output",
+    "Build quality is more modest than major brands",
+    "Fewer connection options"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GC5SGVFD?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41NxRebzRBL._SL500_.jpg"
+  },
+  {
+   "id": "B0FPF6CX34",
+   "rank": 5,
+   "badge": "Best 7.1 Soundbar Kit",
+   "name": "ULTIMEA 7.1 Channel Sound Bar With Subwoofer and 4 Surround Speakers",
+   "price": "",
+   "specs": [
+    "7.1 channel",
+    "VocalMatrix",
+    "4 surrounds",
+    "Wireless sub"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "7.1"
+    },
+    {
+     "label": "Front",
+     "value": "3 front channels"
+    },
+    {
+     "label": "Surround",
+     "value": "4 dedicated surround speakers"
+    },
+    {
+     "label": "Processing",
+     "value": "VocalMatrix dialogue"
+    },
+    {
+     "label": "Subwoofer",
+     "value": "Included"
+    }
+   ],
+   "description": "The ULTIMEA is a 7.1 channel sound bar system with three front channels, four dedicated surround speakers and a subwoofer, using a processing system the company calls VocalMatrix to separate dialogue. Four surrounds give a wider rear field than a typical pair of rears. It is the most speaker-heavy option in this guide.\n\nThe trade-off is that more speakers mean more cables and more setup. Peak power claims are marketing, and small satellites cannot match the output of larger speakers. Compared with the Sony HT-S40R, it gives more rear channels at a lower rung of the pricing ladder, but with less brand backing.\n\nIn practice, plan where four surrounds will sit and how their power cables will run. It suits a medium room where the seating is central. Use cable clips so the long wires do not trip anyone.",
+   "bestFor": "Medium rooms that want many surround channels at a low price.",
+   "pros": [
+    "Four surround speakers fill the rear field",
+    "Dedicated dialogue processing",
+    "Subwoofer included",
+    "Soundbar-based setup is simple to place"
+   ],
+   "cons": [
+    "Many speakers means many cables",
+    "Peak power figures are marketing",
+    "Less proven brand than Sony or Yamaha"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0FPF6CX34?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/21F8DgYPfkL._SL500_.jpg"
+  },
+  {
+   "id": "B0D99XY6DH",
+   "rank": 6,
+   "badge": "Best Compact Kit",
+   "name": "Bobtot 5.1 Home Theater Surround System With 4 in Subwoofer and Wired Satellites",
+   "price": "",
+   "specs": [
+    "5.1 channel",
+    "4 in sub",
+    "400W peak",
+    "Wired satellites"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "5.1 wired"
+    },
+    {
+     "label": "Subwoofer",
+     "value": "4 in, receiver built in"
+    },
+    {
+     "label": "Power",
+     "value": "400W peak"
+    },
+    {
+     "label": "Use",
+     "value": "Small apartment"
+    },
+    {
+     "label": "Satellites",
+     "value": "Wired"
+    }
+   ],
+   "description": "The Bobtot is a compact 5.1 system with a 4 inch subwoofer, a built-in receiver and wired satellite speakers, aimed at small apartments and small rooms. The listing quotes 400W peak power, which should be read as marketing, not continuous output. A small sub keeps the unit tidy but limits bass depth.\n\nThe compromise is power and bass. A 4 inch sub cannot deliver cinema-level low frequencies, so it suits a small room and casual viewing. Compared with the PHASEOTECH's 10 inch sub, the Bobtot is smaller and cheaper.\n\nIn practice, use it in a small room and place the satellites close to the listening seat. It is the most affordable route to surround sound in this guide. Keep expectations modest on bass and enjoy the clarity.",
+   "bestFor": "Small apartments and bedrooms that need an affordable 5.1 kit.",
+   "pros": [
+    "Complete 5.1 kit at the lowest rung",
+    "Compact 4 inch sub suits small rooms",
+    "Built-in receiver simplifies connections",
+    "Wired satellites are easy to understand"
+   ],
+   "cons": [
+    "4 inch sub gives limited bass",
+    "400W peak figure overstates real power",
+    "Wiring takes effort"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0D99XY6DH?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41M-IYrWLqL._SL500_.jpg"
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Receiver or soundbar",
+   "explanation": "A traditional package pairs speakers with an AV receiver, which gives flexibility, while a soundbar kit puts the electronics in the bar and sub. The Yamaha includes a receiver, the Klipsch does not, and the Sony and ULTIMEA are soundbar kits. Pick by how much wiring you want. A receiver also lets you add a turntable, console or streaming box through its extra inputs, which a soundbar kit rarely allows. If you plan to upgrade speakers later, the receiver route keeps your options open. If you want the least cabling and the tidiest look, the kit route is the happier choice."
+  },
+  {
+   "criterion": "Channel count",
+   "explanation": "5.1 means five speakers and a sub, and 7.1 adds two more. More channels help only if your room and seating suit them. In a small room, a well-set 5.1 beats a crowded 7.1. Surround channels matter most for movies and games, while music is usually stereo anyway. Start with a good 5.1 layout and only add channels once the first five are well placed."
+  },
+  {
+   "criterion": "Real power vs peak watts",
+   "explanation": "Peak or PMPO watts are marketing, while RMS or continuous watts tell you more. Speakers with high sensitivity play louder per watt. The PHASEOTECH and Bobtot quote peak power. Sensitivity, quoted in dB at one watt, is the other number to look for. A speaker at 90 dB plays noticeably louder than one at 85 dB for the same power, so a modest receiver can still fill a living room."
+  },
+  {
+   "criterion": "Subwoofer size",
+   "explanation": "A 10 inch sub reaches lower than a 4 inch sub and suits a larger room. Wireless subs avoid long cables. The PHASEOTECH has the largest sub here. Small subs struggle with the lowest notes in action films, so a bigger driver helps if you watch loud content. Wireless subs also need mains power, so plan an outlet near the placement."
+  },
+  {
+   "criterion": "Connections",
+   "explanation": "Look for HDMI ARC or eARC, optical and Bluetooth. A receiver gives more inputs for consoles and players. 4K pass-through matters if you use a 4K TV. If your TV has only one HDMI ARC port, check that it is free for the system. Optical connections carry standard surround formats but not the newest lossless ones."
+  },
+  {
+   "criterion": "Room and placement",
+   "explanation": "Satellites should sit at ear height, with the center under the TV and surrounds slightly behind. Speaker wire of 16 gauge suits runs under 50 feet. Hard floors and bare walls make small speakers sound bright. Rear speakers placed slightly above ear height and to the sides give the most convincing surround effect. Cables can be hidden under a rug edge or along a baseboard channel."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "5.1 channel",
+   "meaning": "5.1 means five full-range speakers and one subwoofer. It is the standard surround layout.",
+   "watchFor": "The Yamaha, Klipsch and Sony all use 5.1. The system also needs the right inputs, so count your sources before buying."
+  },
+  {
+   "spec": "AV receiver",
+   "meaning": "An AV receiver is the box that powers speakers and switches HDMI sources. It is the brain of a traditional system.",
+   "watchFor": "The Yamaha includes one and the Klipsch does not. Check that the receiver has enough HDMI inputs for your consoles and players."
+  },
+  {
+   "spec": "Peak power",
+   "meaning": "Peak power is the short-burst maximum an amplifier or speaker can handle. It is not the continuous output.",
+   "watchFor": "The PHASEOTECH and Bobtot quote peak power. Compare continuous or RMS power when a listing gives it."
+  },
+  {
+   "spec": "Tractrix horn",
+   "meaning": "A Tractrix horn is a flared waveguide around the tweeter that increases efficiency and focus. It makes speakers play louder with less power.",
+   "watchFor": "The Klipsch uses it, and the sound can be bright in small rooms. Soften the room with rugs and curtains if the highs sound sharp."
+  },
+  {
+   "spec": "HDMI ARC",
+   "meaning": "HDMI ARC sends audio from the TV to the bar or receiver through one cable. It simplifies setup.",
+   "watchFor": "Check that the system supports ARC or eARC. A TV that lacks ARC needs an optical cable and loses some formats."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "System completeness",
+   "description": "We evaluated whether each package includes everything needed. The Yamaha includes a receiver, and the Klipsch does not. We noted what is missing. A speaker package without a receiver was judged on how much extra it needs, not on the speakers alone."
+  },
+  {
+   "title": "Speakers and sub",
+   "description": "We researched speaker design and subwoofer size from the listings. The Klipsch's horn tweeters and the PHASEOTECH's 10 inch sub stood out. Speaker size and driver design were weighed against room size."
+  },
+  {
+   "title": "Setup and room fit",
+   "description": "We compared wiring and placement needs. Soundbar kits are simpler, and receiver packages are more flexible. We favoured systems with clear setup guidance."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We looked at recurring themes in owner feedback, such as wiring complexity and bass. We never count stars. These patterns shaped our cons. Wiring difficulty and weak bass were the recurring complaints."
+  },
+  {
+   "title": "Budget band",
+   "description": "We favoured the upper band of the $500 cap and kept to two products from our main home theater guide. Prices move, so check before buying. Large Atmos bundles above the cap were excluded."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Setup Style",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Traditional receiver package",
+      "Yamaha YHT-4950U",
+      "Receiver and 5 speakers"
+     ],
+     [
+      "Own a receiver",
+      "Klipsch Reference Pack",
+      "Better speakers"
+     ],
+     [
+      "Soundbar with rears",
+      "Sony HT-S40R",
+      "Simple surround"
+     ],
+     [
+      "Big bass",
+      "PHASEOTECH",
+      "10 inch sub"
+     ],
+     [
+      "Many surrounds",
+      "ULTIMEA",
+      "Four surround speakers"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "What you get"
+    ],
+    "rows": [
+     [
+      "Lowest",
+      "Bobtot",
+      "Compact wired 5.1"
+     ],
+     [
+      "Lower",
+      "ULTIMEA",
+      "7.1 bar kit"
+     ],
+     [
+      "Mid",
+      "PHASEOTECH",
+      "10 inch sub kit"
+     ],
+     [
+      "Upper-mid",
+      "Sony HT-S40R",
+      "Brand soundbar kit"
+     ],
+     [
+      "Top of cap",
+      "Yamaha and Klipsch",
+      "Receiver package or speakers"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Receiver Package vs Soundbar Kit",
+   "cards": [
+    {
+     "label": "Receiver package (Yamaha, Klipsch)",
+     "text": "More inputs, upgrade path and better speakers. More wiring and more shelf space."
+    },
+    {
+     "label": "Soundbar kit (Sony, ULTIMEA)",
+     "text": "Simple setup and tidy look. No upgrade path and fewer inputs."
+    }
+   ],
+   "note": "Choose a receiver package for flexibility and a soundbar kit for simplicity."
+  },
+  {
+   "subheading": "By Room Size",
+   "table": {
+    "headers": [
+     "Room",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Small apartment",
+      "Bobtot",
+      "Compact kit"
+     ],
+     [
+      "Medium room",
+      "Sony HT-S40R",
+      "Bar and rears"
+     ],
+     [
+      "Medium to large",
+      "Yamaha YHT-4950U",
+      "Receiver power"
+     ],
+     [
+      "Large room with receiver",
+      "Klipsch",
+      "Efficient speakers"
+     ],
+     [
+      "Bass heavy",
+      "PHASEOTECH",
+      "10 inch sub"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Movie Nights Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "5.1 surround, a powered subwoofer, HDMI ARC and speakers placed at ear height."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Yamaha and Sony give the best overall experience, and the PHASEOTECH adds bass."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want Dolby Atmos height, larger speakers or room correction. Those cost more than this cap."
+    },
+    {
+     "label": "Save if",
+     "text": "You want surround sound for casual movie and TV viewing. These systems do that."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Dust the vents",
+   "interval": "Every 3 months",
+   "why": "Receivers and subs run warm. Dust blocks airflow. Never block the vents with books or cloth."
+  },
+  {
+   "task": "Check speaker wires",
+   "interval": "Every 6 months",
+   "why": "Loose wires cause crackling. Reseat and tighten them. A fraying wire strand can short and damage an amplifier."
+  },
+  {
+   "task": "Rerun setup",
+   "interval": "When you move furniture",
+   "why": "Room changes affect sound. Recalibrate if the receiver supports it. Take a note of the original settings before you change them."
+  },
+  {
+   "task": "Update firmware",
+   "interval": "Every few months",
+   "why": "Updates fix HDMI bugs. Check the maker's app or site. Back up your settings if the system allows it."
+  },
+  {
+   "task": "Wipe the grilles",
+   "interval": "Every 3 months",
+   "why": "Dust dulls highs. A soft brush works best. Foam grilles can be brushed gently."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need an AV receiver?",
+   "a": "For a traditional package, yes. Soundbar kits and the PHASEOTECH include electronics. A receiver also adds inputs for consoles and players."
+  },
+  {
+   "q": "Is 7.1 better than 5.1?",
+   "a": "Not always. Two more speakers help in a larger room but add clutter in a small one. Two surround-back speakers add clutter in small rooms."
+  },
+  {
+   "q": "Do these support Dolby Atmos?",
+   "a": "Mostly no. At this budget, systems are 5.1 or 7.1 surround. Atmos usually costs more than this cap allows."
+  },
+  {
+   "q": "How loud are 500W peak systems?",
+   "a": "Peak power is a marketing figure. Continuous power and speaker sensitivity matter more. Look for RMS power and sensitivity in the listing."
+  },
+  {
+   "q": "Where should the sub go?",
+   "a": "Near a wall or corner for more bass, then adjust until it blends. A rug or couch behind the sub reduces boom."
+  },
+  {
+   "q": "What does a $500 cap buy?",
+   "a": "A basic surround package or soundbar kit. Atmos and large speakers cost more. Prices move, so check the cap before buying."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/31QfMGXExSL._SL500_.jpg"
+}

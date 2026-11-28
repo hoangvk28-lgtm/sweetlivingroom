@@ -1,0 +1,14 @@
+# room-dividers cluster
+- Measure the opening and the extended span, not the folded width; listing photos mislead.
+- Height of 5 to 7 ft; 6 ft covers most seated and standing privacy; 80 to 90 percent of ceiling height reads as a wall.
+- Base width should be a meaningful fraction of the height; a zigzag or U layout is more stable than a straight line.
+- Opaque fabric gives privacy; rattan, mesh and slatted panels let light and sight through.
+- Panels with two-way hinges fold either way; triple buckle hinges are sturdy.
+- Steel frames with powder coating resist bending; wood frames are heavier and warmer.
+- Casters help when reconfiguring; fixed feet are steadier for a permanent setup.
+- Folding screens need floor space for the zigzag; plan 12 to 20 in depth per section.
+- Tension rod curtain dividers need ceiling-to-floor fit and a sturdy ceiling surface; they hold light curtains only.
+- Fabric screens attract dust and pet hair; vacuum with a brush.
+- Weight is light, so they can tip if bumped; keep away from walkways.
+- Acoustic and light blocking is minimal; a divider is visual privacy.
+- Assembly is mostly unfolding; some need feet bolted on.

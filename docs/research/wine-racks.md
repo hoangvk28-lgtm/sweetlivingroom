@@ -1,0 +1,13 @@
+# wine-racks cluster
+- Size the rack to the collection plus room to grow; stackable modules let you add later.
+- Check the widest bottle: some bamboo and tight slots do not fit wide-base bottles.
+- Loaded racks are top-heavy; wide base, adjustable feet and wall anchoring reduce tip risk, especially with pets, children or in quake zones.
+- Bamboo is warm, light and cheaper; metal carries more bottles and is sturdier; wood cradles dampen vibration.
+- Tilted or horizontal storage keeps corks moist; upright racks suit short-term bottles.
+- Storage conditions matter more than the rack: avoid heat, sun and vibration.
+- Slot depth: bottles should rest on the neck and body, not just the neck.
+- Hammer-together racks use friction joints; check for wobble and add felt feet.
+- Weight: a full bottle is about 2.5 to 3 lb; a 24-bottle rack holds roughly 60 to 75 lb.
+- Top surfaces and glass hooks add function but not bottle capacity.
+- Assembly ranges from 15 minutes to an hour; tighten after a month.
+- Wipe dust, avoid damp floors that swell wood.

@@ -5136,5 +5136,407 @@
   "title": "",
   "asins": [],
   "status": "inprogress"
+ },
+ {
+  "slug": "best-sleeper-sofas-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "sleeper sofa under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-leather-sofas-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "leather sofa under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reclining-sofas-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "reclining sofa under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-power-recliners-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "power recliner under 500",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "skipReason": "same 5 items as best-lift-chairs-under-500"
+ },
+ {
+  "slug": "best-lift-chairs-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "power lift chair under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-massage-chairs-under-2000",
+  "category": "sofas-seating",
+  "mainKeyword": "massage chair under 2000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wingback-chairs-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "wingback chair under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sleeper-chairs-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "sleeper chair bed under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-daybeds-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "daybed under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bar-stools-under-100",
+  "category": "sofas-seating",
+  "mainKeyword": "bar stools set under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-tables-under-500",
+  "category": "storage-media",
+  "mainKeyword": "coffee table under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-glass-coffee-tables-under-200",
+  "category": "storage-media",
+  "mainKeyword": "glass coffee table under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-farmhouse-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "farmhouse coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-mid-century-modern-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "mid century modern coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-side-tables-under-50",
+  "category": "storage-media",
+  "mainKeyword": "side table under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-storage-ottomans-under-50",
+  "category": "sofas-seating",
+  "mainKeyword": "storage ottoman under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-storage-benches-under-100",
+  "category": "storage-media",
+  "mainKeyword": "storage bench under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floating-shelves-under-50",
+  "category": "storage-media",
+  "mainKeyword": "floating shelves under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-entertainment-centers-under-300",
+  "category": "storage-media",
+  "mainKeyword": "entertainment center under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-under-500",
+  "category": "storage-media",
+  "mainKeyword": "tv stand under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-with-fireplace-under-300",
+  "category": "storage-media",
+  "mainKeyword": "fireplace tv stand under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-farmhouse-tv-stands",
+  "category": "storage-media",
+  "mainKeyword": "farmhouse tv stand",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sideboards-under-200",
+  "category": "storage-media",
+  "mainKeyword": "sideboard buffet cabinet under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wine-racks-under-100",
+  "category": "storage-media",
+  "mainKeyword": "freestanding wine rack under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-room-dividers-under-100",
+  "category": "decor-styling",
+  "mainKeyword": "room divider under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-area-rugs-under-500",
+  "category": "rugs-flooring",
+  "mainKeyword": "8x10 area rug under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-runner-rugs-under-50",
+  "category": "rugs-flooring",
+  "mainKeyword": "runner rug under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-jute-rugs-under-100",
+  "category": "rugs-flooring",
+  "mainKeyword": "jute rug under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wool-rugs-under-300",
+  "category": "rugs-flooring",
+  "mainKeyword": "wool area rug under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-shag-rugs-under-100",
+  "category": "rugs-flooring",
+  "mainKeyword": "shag rug under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-weighted-blankets-under-50",
+  "category": "decor-styling",
+  "mainKeyword": "weighted blanket under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-blackout-curtains-under-30",
+  "category": "decor-styling",
+  "mainKeyword": "blackout curtains under 30",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-curtain-rods-under-30",
+  "category": "decor-styling",
+  "mainKeyword": "curtain rod under 30",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ceiling-fans-under-200",
+  "category": "lighting",
+  "mainKeyword": "ceiling fan with light under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-pendant-lights-under-100",
+  "category": "lighting",
+  "mainKeyword": "pendant light under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floor-mirrors-under-100",
+  "category": "decor-styling",
+  "mainKeyword": "full length floor mirror under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-artificial-trees-under-100",
+  "category": "decor-styling",
+  "mainKeyword": "artificial tree under 100",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "skipReason": "only 1 indoor faux tree, rest are Christmas trees"
+ },
+ {
+  "slug": "best-soundbars-under-1000",
+  "category": "electronics",
+  "mainKeyword": "soundbar under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-home-theater-systems-under-500",
+  "category": "electronics",
+  "mainKeyword": "home theater system under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bookshelf-speakers-under-200",
+  "category": "electronics",
+  "mainKeyword": "bookshelf speakers under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tower-speakers-under-500",
+  "category": "electronics",
+  "mainKeyword": "tower speakers under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-av-receivers-under-500",
+  "category": "electronics",
+  "mainKeyword": "av receiver under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-record-players-under-200",
+  "category": "storage-media",
+  "mainKeyword": "record player turntable under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tvs-under-300",
+  "category": "electronics",
+  "mainKeyword": "tv under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-air-purifiers-under-100",
+  "category": "electronics",
+  "mainKeyword": "air purifier under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-dehumidifiers-under-200",
+  "category": "electronics",
+  "mainKeyword": "dehumidifier under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-robot-vacuums-under-200",
+  "category": "rugs-flooring",
+  "mainKeyword": "robot vacuum under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-carpet-cleaners-under-200",
+  "category": "rugs-flooring",
+  "mainKeyword": "carpet cleaner machine under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cordless-vacuums-under-200",
+  "category": "rugs-flooring",
+  "mainKeyword": "cordless vacuum under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-portable-air-conditioners-under-400",
+  "category": "electronics",
+  "mainKeyword": "portable air conditioner under 400",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
  }
 ]

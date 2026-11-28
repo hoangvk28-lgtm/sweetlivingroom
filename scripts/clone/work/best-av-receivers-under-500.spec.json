@@ -1,0 +1,600 @@
+{
+ "guideSlug": "best-av-receivers-under-500",
+ "categorySlug": "electronics",
+ "mainKeyword": "av receiver under 500",
+ "guideTitle": "Best AV Receivers Under $500 (2026)",
+ "metaTitle": "Best AV Receivers Under $500 (2026)",
+ "metaDescription": "Six receivers under $500, from Yamaha and Denon 5.2 channel models to a JBL, a Pyle and a Yamaha stereo option, compared on power, HDMI, Atmos and setup.",
+ "lastUpdated": "2026-11-28",
+ "readTime": "14 min",
+ "expertTake": "The Yamaha RX300A is the best overall pick: a 5.2 channel receiver with Dolby Atmos, 4K120 and 8K HDMI and multipoint Bluetooth, which suits a modern TV and a console. The Denon AVR-S570BT is the value pick for people who want 70 watts per channel and four HDMI inputs, and the Yamaha R-S202BL is the one to buy if you only want stereo with a phono input. Skip the Pyle models unless price is the only thing that matters, because their peak wattage claims say little about real power. Whatever you choose, match the receiver's impedance range to your speakers and leave air around it.",
+ "introParagraphs": [
+  "An AV receiver is the hub of a home theater. It takes the video from your streaming box, console and disc player, sends it to the TV, decodes the surround sound and powers the speakers. A good one makes a system simple, and a poor one makes it frustrating. Choosing well saves a lot of cable-swapping later, because the receiver is the one box every other part plugs into.",
+  "This guide looks at receivers that fit under a $500 cap, from true surround receivers to a stereo model for music. Listing prices move, and the cap reflects Amazon listing prices when this guide was last updated. We pay close attention to real power ratings and HDMI features, because that is where budget listings are least honest."
+ ],
+ "products": [
+  {
+   "id": "B0H17HMPYZ",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "Yamaha RX300A 5.2 Channel AV Receiver, Dolby Atmos, 4K120 and 8K HDMI, Bluetooth",
+   "price": "",
+   "specs": [
+    "5.2 channels",
+    "Dolby Atmos",
+    "4K120 / 8K HDMI",
+    "Bluetooth multipoint"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "5.2"
+    },
+    {
+     "label": "Formats",
+     "value": "Dolby Atmos, DTS Virtual:X"
+    },
+    {
+     "label": "Video",
+     "value": "4K120 and 8K HDMI"
+    },
+    {
+     "label": "Wireless",
+     "value": "Bluetooth multipoint"
+    },
+    {
+     "label": "Use",
+     "value": "Home theater and gaming"
+    }
+   ],
+   "description": "The Yamaha RX300A is a 5.2 channel receiver with Dolby Atmos and DTS Virtual:X, 4K120 and 8K HDMI and Bluetooth multipoint. The 4K120 and 8K support means it can pass the video signals current consoles and TVs use, and multipoint Bluetooth lets two devices stay paired. Atmos on a 5.2 receiver is a virtual or height-processed effect, since five channels cannot include overhead speakers.\n\nThe trade-off is channel count. A 5.2 layout suits a classic surround setup, but you cannot add overhead speakers or a 7.1 rear pair, and the receiver's power is modest. Compared with the Denon AVR-S570BT, the Yamaha offers newer HDMI features and Atmos processing, but the Denon lists more clearly stated power.\n\nIn practice, place the receiver on a ventilated shelf with at least a few inches above it, run the auto setup with the supplied microphone and use HDMI ARC or eARC to the TV. Dust the vents every few months and update the firmware if the maker issues one. Check that your TV's HDMI port supports the signal you want. Owners of recent consoles should confirm which HDMI port carries the highest signal.",
+   "bestFor": "Modern TVs and consoles in a medium living room.",
+   "pros": [
+    "4K120 and 8K HDMI suit current consoles and TVs",
+    "Dolby Atmos and DTS Virtual:X processing",
+    "Multipoint Bluetooth keeps two devices paired",
+    "Yamaha reputation for reliable amplifiers"
+   ],
+   "cons": [
+    "5.2 layout cannot add overhead speakers",
+    "Atmos effect is virtual on five channels",
+    "Modest power for a very large room"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0H17HMPYZ?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31VUYhTO26L._SL500_.jpg"
+  },
+  {
+   "id": "B0B9QF1L4K",
+   "rank": 2,
+   "badge": "Best Value",
+   "name": "Denon AVR-S570BT 5.2 Channel AV Receiver, 8K Video, 70W x 5, Bluetooth",
+   "price": "",
+   "specs": [
+    "5.2 channels",
+    "70W x 5",
+    "4 HDMI inputs",
+    "8K video"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "5.2"
+    },
+    {
+     "label": "Power",
+     "value": "70W x 5 as listed"
+    },
+    {
+     "label": "HDMI",
+     "value": "Four inputs, 8K video"
+    },
+    {
+     "label": "HDR",
+     "value": "HDR, HLG, Dolby Vision"
+    },
+    {
+     "label": "Wireless",
+     "value": "Bluetooth"
+    }
+   ],
+   "description": "The Denon AVR-S570BT is a 5.2 channel receiver rated at 70 watts for each of five channels, with four HDMI inputs and 8K video support. The listing says it handles HDR, HLG and Dolby Vision, which matters for a modern 4K TV, and it adds Bluetooth for wireless music. A clearly stated power figure per channel is more useful than a peak total.\n\nThe compromise is gaming. Compared with the Yamaha RX300A, the Denon lists 8K video but is not described with the same 4K120 detail, so if you play on a console at high frame rates, check the HDMI specifications before buying. It sits at a mid rung on the pricing ladder.\n\nIn practice, four HDMI inputs cover a streaming box, console, disc player and a spare. Run the auto room calibration and place the speakers at ear height. Keep the vents clear and avoid stacking other devices on top. Heat management matters, so leave space above it.",
+   "bestFor": "Medium rooms that want clear power ratings and four HDMI inputs.",
+   "pros": [
+    "70W per channel is a clear power rating",
+    "Four HDMI inputs and 8K video support",
+    "Supports HDR, HLG and Dolby Vision",
+    "Denon is an established receiver brand"
+   ],
+   "cons": [
+    "5.2 layout limits expansion",
+    "Gaming HDMI features are less detailed than the Yamaha",
+    "No Atmos in the listing"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0B9QF1L4K?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31ICOIxBRVL._SL500_.jpg"
+  },
+  {
+   "id": "B07BNXXJKB",
+   "rank": 3,
+   "badge": "Best Simple 5.1",
+   "name": "Yamaha RX-V385 5.1 Channel 4K Ultra HD AV Receiver With Bluetooth",
+   "price": "",
+   "specs": [
+    "5.1 channels",
+    "4K Ultra HD",
+    "4 HDMI in",
+    "Bluetooth"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "5.1"
+    },
+    {
+     "label": "Video",
+     "value": "4K Ultra HD"
+    },
+    {
+     "label": "HDMI",
+     "value": "4 inputs, 1 output"
+    },
+    {
+     "label": "Delay",
+     "value": "Audio delay 0 to 500 ms"
+    },
+    {
+     "label": "Wireless",
+     "value": "Bluetooth"
+    }
+   ],
+   "description": "The Yamaha RX-V385 is a 5.1 channel receiver with 4K Ultra HD support, four HDMI inputs and one output, Bluetooth and an adjustable audio delay of 0 to 500 milliseconds. The audio delay is a useful feature if a TV's picture processing makes the voices lag behind the lips. It is a straightforward, older design that does the basic job.\n\nThe trade-off is age. It has fewer modern HDMI features than the RX300A, and it lacks Atmos, so it suits a classic 5.1 setup and a 4K TV without gaming demands. It sits at a lower rung of the pricing ladder in this guide.\n\nIn practice, use it for a traditional home theater with five speakers and a sub. Place it on a ventilated shelf and run the speaker setup. It is a sensible low-cost starting point. It is a sensible fit for a first home theater.",
+   "bestFor": "Classic 5.1 theaters with a 4K TV and modest gaming needs.",
+   "pros": [
+    "Four HDMI inputs cover most sources",
+    "Audio delay fixes lip-sync issues",
+    "4K Ultra HD pass-through",
+    "Straightforward Yamaha operation"
+   ],
+   "cons": [
+    "No Dolby Atmos",
+    "Fewer modern HDMI features",
+    "Older design"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B07BNXXJKB?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31kGJ2iLkJL._SL500_.jpg"
+  },
+  {
+   "id": "B0D7RGK7YF",
+   "rank": 4,
+   "badge": "Best Compact Brand Alternative",
+   "name": "JBL MA310 5.2 Channel 4K AV Receiver, 60W x 5, 4 HDMI Inputs",
+   "price": "",
+   "specs": [
+    "5.2 channels",
+    "60W x 5",
+    "4K",
+    "4 HDMI inputs"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "5.2"
+    },
+    {
+     "label": "Power",
+     "value": "60W x 5 as listed"
+    },
+    {
+     "label": "Video",
+     "value": "4K"
+    },
+    {
+     "label": "HDMI",
+     "value": "4 inputs"
+    },
+    {
+     "label": "Decoding",
+     "value": "Native 5-channel Dolby"
+    }
+   ],
+   "description": "The JBL MA310 is a 5.2 channel receiver with 60 watts per channel, 4K video and four HDMI inputs, and it advertises native five-channel decoding of Dolby formats. It integrates with smart TVs, consoles and streaming boxes through HDMI, and the 60W figure is clearly stated. It is a less common choice than Yamaha or Denon, but it comes from a major audio brand.\n\nThe trade-off is power and features. At 60W per channel it has less headroom than the Denon's 70W, and it lacks the newest HDMI features. Compared with the RX-V385, the JBL offers a clearer power rating but fewer tuning options.\n\nIn practice, it suits a modest living room with a 5.1 speaker set. Run the auto setup and check the HDMI ARC connection to the TV. It is simple, which some buyers prefer.",
+   "bestFor": "Modest 5.1 systems that value a clear power rating.",
+   "pros": [
+    "Clearly stated 60W per channel",
+    "Four HDMI inputs and 4K support",
+    "Native Dolby decoding",
+    "Comes from a major audio brand"
+   ],
+   "cons": [
+    "Less power than the Denon",
+    "Lacks the newest HDMI features",
+    "Fewer tuning options"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0D7RGK7YF?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/21e9H3AlyaL._SL500_.jpg"
+  },
+  {
+   "id": "B01EMQI2CU",
+   "rank": 5,
+   "badge": "Best Stereo Alternative",
+   "name": "Yamaha R-S202BL Stereo Receiver With Phono Input, Bluetooth and AM/FM Tuner",
+   "price": "",
+   "specs": [
+    "2 channels",
+    "Phono input",
+    "Bluetooth",
+    "AM/FM tuner"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "2 stereo"
+    },
+    {
+     "label": "Inputs",
+     "value": "Phono, CD and line"
+    },
+    {
+     "label": "Wireless",
+     "value": "Bluetooth"
+    },
+    {
+     "label": "Tuner",
+     "value": "AM/FM with 40 presets"
+    },
+    {
+     "label": "Speakers",
+     "value": "Selector for two systems"
+    }
+   ],
+   "description": "The Yamaha R-S202BL is a stereo receiver, not an AV receiver, with a phono input, a subwoofer output, Bluetooth and a 40-station AM/FM tuner. A speaker selector lets you drive two pairs. It is the right choice for a music-first setup that includes a turntable.\n\nThe trade-off is that it has no surround sound and no HDMI, so it cannot be the hub of a home theater. Compared with the AV receivers here, it is simpler and purer for music.\n\nIn practice, pair it with a pair of bookshelf speakers and a turntable. The phono input removes the need for a separate preamp. Keep the vents clear and use quality speaker wire. Add a subwoofer later through the sub output.",
+   "bestFor": "Music-first setups with a turntable and a pair of speakers.",
+   "pros": [
+    "Built-in phono input for a turntable",
+    "Speaker selector drives two systems",
+    "Bluetooth and AM/FM tuner",
+    "Simple, music-focused design"
+   ],
+   "cons": [
+    "No HDMI or surround sound",
+    "Cannot serve as a home theater hub",
+    "Limited power for large rooms"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B01EMQI2CU?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/311M8qu67oL._SL500_.jpg"
+  },
+  {
+   "id": "B0CWHGVB78",
+   "rank": 6,
+   "badge": "Budget Wildcard",
+   "name": "Pyle 5.2 Channel Hi-Fi Home Theater Receiver, 2000W Max, Bluetooth, 4K",
+   "price": "",
+   "specs": [
+    "5.2 channels",
+    "2000W max",
+    "Bluetooth",
+    "4K support"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "5.2"
+    },
+    {
+     "label": "Power",
+     "value": "2000W max as listed"
+    },
+    {
+     "label": "Video",
+     "value": "4K support"
+    },
+    {
+     "label": "Wireless",
+     "value": "Bluetooth"
+    },
+    {
+     "label": "Use",
+     "value": "Budget surround"
+    }
+   ],
+   "description": "The Pyle 5.2 receiver lists 2000W maximum power, Bluetooth and 4K support in a low-cost package. The 2000W number is a marketing peak figure, and real continuous power per channel is far lower, so it should not be read like the Denon's 70W. It is the cheapest surround receiver in this guide.\n\nThe trade-off is trust. Pyle is a budget brand with limited transparency on power, HDMI features and support, so expect modest build quality and be careful with demanding speakers. Compared with the JBL MA310, the Pyle offers the same channel layout at a lower rung of the pricing ladder, but with less clarity.\n\nIn practice, use it only for an inexpensive system with efficient speakers, and keep expectations modest. Check the return policy. If the receiver fails, replacement support may be limited.",
+   "bestFor": "Tight budgets with efficient speakers and low expectations.",
+   "pros": [
+    "Lowest rung on the pricing ladder",
+    "5.2 channels with Bluetooth",
+    "4K support listed",
+    "Simple connection set"
+   ],
+   "cons": [
+    "2000W figure is marketing only",
+    "Less transparent on real power",
+    "Budget build and support"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0CWHGVB78?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31yawkOWIOL._SL500_.jpg"
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Real power per channel",
+   "explanation": "Receiver power is quoted in watts per channel, ideally with a test condition such as 8 ohms. Peak or total figures like 2000W are marketing and do not tell you how loud the receiver plays. The Denon lists 70W x 5 and the JBL lists 60W x 5, which are far more useful. If a listing quotes only a total such as 2000W or 3000W peak, divide by the channel count and then assume the real figure is a small fraction. A 70 watt per channel receiver paired with efficient speakers is plenty for a living room of around 15 by 20 feet."
+  },
+  {
+   "criterion": "HDMI version and features",
+   "explanation": "4K120 and 8K features matter for current consoles and TVs, and HDR formats such as Dolby Vision matter for movies. Check that HDMI inputs support the signal you need and that one is ARC or eARC. A receiver can pass video only as far as its chipset supports. A receiver with 4K120 on one HDMI input only helps if the console is plugged into that port. Check the port labels and keep the most demanding source on the best input."
+  },
+  {
+   "criterion": "Channels and Atmos",
+   "explanation": "A 5.2 receiver has five speaker channels and two subwoofer outputs, and it cannot add overhead speakers. A 7.2 receiver can add height or rear speakers. Atmos on a 5.2 unit is a virtual effect. If you want true overhead Atmos, you need at least a 7.2 receiver and height speakers, which sit above this cap. A 5.2 receiver with Atmos processing is a way to get some of the effect with a front-height or soundbar approach."
+  },
+  {
+   "criterion": "Inputs and outputs",
+   "explanation": "Count your sources before buying, including streaming box, console, disc player and turntable. Four HDMI inputs suit most setups. Add a phono input if you own a turntable. Also check whether the receiver has a dedicated subwoofer output, a zone output and an optical input for older gear."
+  },
+  {
+   "criterion": "Room calibration",
+   "explanation": "Auto setup with a microphone measures speaker distance and level. It helps in a room with awkward layouts. Cheaper receivers may lack it. Room calibration sets distance, level and sometimes equalisation, which smooths bass in awkward rooms. Even on a basic receiver, setting distances and levels by hand with a tape measure helps."
+  },
+  {
+   "criterion": "Heat and placement",
+   "explanation": "Receivers run warm and need several inches of space above and around. Never stack heavy items on top. A closed cabinet needs ventilation or a fan. A receiver in a closed media cabinet needs a vent or a small fan, or the protection circuit may shut it down in summer."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "5.2 channels",
+   "meaning": "Five speaker channels and two subwoofer outputs. It is a classic surround layout.",
+   "watchFor": "The Yamaha RX300A, Denon S570BT and JBL MA310 are 5.2. A 5.2 receiver cannot drive rear or height speakers beyond five."
+  },
+  {
+   "spec": "Watts per channel",
+   "meaning": "Power delivered to each speaker, ideally at 8 ohms. It is the honest number.",
+   "watchFor": "The Denon lists 70W and the JBL lists 60W. Per-channel figures are quoted with only one or two channels driven in some listings, so read the fine print."
+  },
+  {
+   "spec": "4K120",
+   "meaning": "4K at 120 frames per second, a gaming signal. It needs HDMI 2.1 on both ends.",
+   "watchFor": "The RX300A lists it. Both the TV and the console must support it."
+  },
+  {
+   "spec": "Dolby Vision",
+   "meaning": "A dynamic HDR format that adjusts picture scene by scene. The TV must support it.",
+   "watchFor": "The Denon lists it. The TV also needs to support the format."
+  },
+  {
+   "spec": "Phono input",
+   "meaning": "An input with a built-in preamp for a turntable. It removes the need for a separate box.",
+   "watchFor": "The R-S202BL has one. A turntable with a built-in preamp does not need a phono input."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Power and honesty",
+   "description": "We evaluated how clearly each listing states power. The Denon and JBL give per-channel figures and the Pyle gives only peak. We favoured clear numbers. Listings that hid power behind a peak number were marked down."
+  },
+  {
+   "title": "HDMI and features",
+   "description": "We researched HDMI features and Atmos support. The RX300A led on modern features. We noted when listings were vague. We also checked how many HDMI inputs each unit offers."
+  },
+  {
+   "title": "Channels and use",
+   "description": "We compared channel counts for home theater and stereo use. The R-S202BL suits music and the 5.2 models suit movies. Stereo and surround use cases were kept separate."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We looked at recurring themes in owner feedback, such as setup complexity and heat. We never count stars. These patterns shaped our cons. Heat, menus and remote design were the recurring complaints."
+  },
+  {
+   "title": "Budget band",
+   "description": "We favoured the upper band of the $500 cap and excluded larger Denon and Pioneer models above it. Prices move, so check before buying. Receivers above the cap, such as larger Denon and Pioneer models, were excluded."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Use",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Modern TV and console",
+      "Yamaha RX300A",
+      "4K120 and 8K HDMI"
+     ],
+     [
+      "Clear power rating",
+      "Denon AVR-S570BT",
+      "70W x 5"
+     ],
+     [
+      "Classic 5.1",
+      "Yamaha RX-V385",
+      "Simple and proven"
+     ],
+     [
+      "Modest system",
+      "JBL MA310",
+      "60W x 5"
+     ],
+     [
+      "Music with turntable",
+      "Yamaha R-S202BL",
+      "Phono input"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "What you get"
+    ],
+    "rows": [
+     [
+      "Lowest",
+      "Pyle 5.2",
+      "Budget surround"
+     ],
+     [
+      "Lower",
+      "Yamaha R-S202BL",
+      "Stereo with phono"
+     ],
+     [
+      "Mid",
+      "Yamaha RX-V385",
+      "Classic 5.1"
+     ],
+     [
+      "Upper-mid",
+      "JBL MA310",
+      "5.2 with clear power"
+     ],
+     [
+      "Top of cap",
+      "Denon S570BT and Yamaha RX300A",
+      "Modern HDMI and Atmos"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "AV Receiver vs Stereo Receiver",
+   "cards": [
+    {
+     "label": "AV receiver (Yamaha RX300A, Denon)",
+     "text": "Handles video and surround sound. More inputs and features, but more complex. It is the right tool when you want one box to switch every source and power five or more speakers."
+    },
+    {
+     "label": "Stereo receiver (Yamaha R-S202BL)",
+     "text": "Pure music focus with a phono input. No video and no surround. It is the right tool when music, a turntable and a pair of speakers are the whole point."
+    }
+   ],
+   "note": "Choose an AV receiver for movies and a stereo receiver for music."
+  },
+  {
+   "subheading": "By Gaming Needs",
+   "table": {
+    "headers": [
+     "Need",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "4K120 console",
+      "Yamaha RX300A",
+      "Lists 4K120"
+     ],
+     [
+      "8K ready",
+      "Denon S570BT",
+      "8K video"
+     ],
+     [
+      "Basic 4K",
+      "JBL MA310",
+      "4K support"
+     ],
+     [
+      "Older TV",
+      "Yamaha RX-V385",
+      "4K Ultra HD"
+     ],
+     [
+      "No gaming",
+      "Yamaha R-S202BL",
+      "Stereo only"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Movie Nights Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A clear power rating, HDMI ARC, Dolby support and a microphone for auto setup. Also check that the receiver supports the audio format of your streaming box, such as Dolby Digital Plus."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The RX300A and Denon lead for movies."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want 7.2 channels, true Atmos with overhead speakers or more power. Those cost more than this cap."
+    },
+    {
+     "label": "Save if",
+     "text": "You want a simple 5.1 receiver for a living room. These receivers do that. Add a good subwoofer before you upgrade the receiver, because bass changes a small room more than extra amplifier power."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Dust the vents",
+   "interval": "Every 3 months",
+   "why": "Receivers run warm. Dust blocks airflow. Never block the top of the receiver."
+  },
+  {
+   "task": "Update firmware",
+   "interval": "Every few months",
+   "why": "Updates fix HDMI bugs. Check the maker's app or site. Some receivers update over the network."
+  },
+  {
+   "task": "Check speaker wire",
+   "interval": "Every 6 months",
+   "why": "Loose strands can short and damage the amplifier. Tighten binding posts by hand."
+  },
+  {
+   "task": "Rerun room setup",
+   "interval": "When you move furniture",
+   "why": "Layout changes affect sound. Recalibrate. Keep the microphone for later use."
+  },
+  {
+   "task": "Check HDMI cables",
+   "interval": "Every 6 months",
+   "why": "Loose HDMI causes dropouts. Reseat the cable. Label the cables so you can find them again."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need an AV receiver?",
+   "a": "For surround sound with separate speakers, yes. A soundbar kit does not need one. A receiver also gives you more HDMI inputs."
+  },
+  {
+   "q": "Is 2000W real?",
+   "a": "No. It is a marketing peak figure. Look for watts per channel. Check the amplifier's power per channel into 8 ohms."
+  },
+  {
+   "q": "What does 5.2 mean?",
+   "a": "Five speaker channels and two subwoofer outputs. A 7.2 layout adds rear or height speakers."
+  },
+  {
+   "q": "Do I need 4K120?",
+   "a": "Only for high frame rate console gaming on a compatible TV. Only if you play at 120 frames per second."
+  },
+  {
+   "q": "Can I connect a turntable?",
+   "a": "Only with a phono input or a separate preamp. The R-S202BL has one. A separate phono preamp also works."
+  },
+  {
+   "q": "What does a $500 cap buy?",
+   "a": "A 5.2 channel receiver with HDMI and Bluetooth. Higher-end features cost more. Prices move, so check before you buy."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/31VUYhTO26L._SL500_.jpg"
+}
