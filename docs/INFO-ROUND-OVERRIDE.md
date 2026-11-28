@@ -12,6 +12,9 @@ Where they differ, this file wins.
 - No delivery file: write each article straight to `scripts/info/work/<slug>.html`
   (meta block + body, exact format of brief section 3), in ONE Write call.
 
+## Tool-call budget (about 5 per article)
+ONE Write of the article, ONE `check-article.mjs` run, at most ONE combined fix Edit, then rerun. No re-reading the brief, research or the file just written. Aim the first draft at about 2,450 words so the 2,250 floor never needs padding rounds.
+
 ## Internal links
 - Allowed: the brief section 5 list, plus `/guide/<slug>` for **any slug in
   docs/info-topics.tsv** (all 80 publish together). 3 to 6 body links per article,

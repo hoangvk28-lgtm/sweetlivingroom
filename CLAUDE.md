@@ -188,9 +188,16 @@ The coordinator (not writers) registers, links, runs tsc/build/lint and commits.
 ## 4c. Agents and token budget (user rules, inherited from sibling projects)
 
 - **Every subagent uses `model: "sonnet"`.** Never Opus unless the user asks.
-- **Default 1 or 2 Sonnet writers, each taking its whole list in one continuous
-  run** (prompt cache is reused; every new agent pays startup again). Never spawn
-  extra agents to "test" or "compare".
+- **Writer split (docs/AGENT-WRITER-PLAYBOOK.md, adopted 2026-11-28):** up to 25
+  topics = 1 agent; 26 to 50 = 2 agents in parallel (~25 each); over 50 = waves of
+  2 agents. Never 3+ agents at once, never agents of 5 to 10 topics. Split by
+  cluster, sibling topics of one product stay with one agent, separate skip files
+  per agent (skip-a / skip-b). Never spawn extra agents to "test" or "compare".
+- Writers read only the lean brief (word budgets ~10% above the floor, ~5 tool
+  calls per article). Resume a stopped writer while its context is under ~150k;
+  otherwise hand the rest to a fresh agent with its lessons pasted in. Use the
+  prompt template in playbook section 5. Report cost as tool calls per article
+  and first-draft words, not just raw tokens.
 - Writer prompts: say "cd to the repo root before any node script", give the
   exact list file, forbid registering, committing and pushing.
 - Research once per product cluster into `docs/research/<cluster>.md`; later

@@ -12,6 +12,9 @@ Read ONLY this file. Do not open CLAUDE.md, the runbook, the full brief or refer
 6. `node scripts/clone/finish.mjs <slug>` (fills product data, then selfcheck + build + audit in one go). If it prints FIX lines, correct only those with Edit and rerun it. Done when it ends with "audit ok". Do not register, commit or push.
 7. Draft about 3,300 words: selfcheck passes 3,000 to 3,800, so a first draft near 3,000 usually lands under the floor and needs padding rounds.
 
+## Tool-call budget (about 5 per slug after research)
+Read the compact files of a whole cluster in one call; ONE Write of the spec; ONE finish.mjs run; at most ONE combined fix Edit, then rerun. Never re-read the research file or the spec you just wrote. Common first-draft FIX lines: total words under 3,000, metaTitle over 47 chars, metaDescription outside 120 to 160, dashes, "$", testing words.
+
 ## Hard rules
 No em/en dashes. No prices or "$". No star ratings or review counts. Never "tested", "hands-on", "we tried", "in our lab", "we measured" (use "we evaluated", "based on the spec sheet", "owner feedback patterns"). Never paste Amazon bullet text or slogans; rewrite every fact. Only facts from the compact data plus well-established furnishing knowledge; never invent numbers. No hype words (amazing, game-changer, must-have, elevate, seamless).
 Voice: careful, experienced home-furnishing editor. Real dimensions with units (seat height, depth, clearance, lumens, Kelvin, pile height, weight capacity), fit in a real room, assembly reality, year-three ownership (fabric pilling, foam softening, finish wear), firm honest verdicts.
