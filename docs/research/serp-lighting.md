@@ -130,3 +130,125 @@
 - Results were retailer pages (Lamps Plus, Visual Comfort, Target) and vintage marketplaces; no clear expert ranking.
 - Retail advice: oak, walnut and teak with metal or glass accents; never see the neck of the lamp or the bulb from seated or standing.
 - Gap: solid wood versus resin or paint-over wood grain, tripod stability, shade proportion and bulb heat; we cover these.
+
+## best-color-changing-light-bulbs
+- Top guides crown a premium hub-based system for color richness, then name Wi-Fi bulbs from big-volume brands for value.
+- Remote-only bulbs, speaker bulbs and bulk multipacks each get their own picks.
+- A common caveat: the white setting of color bulbs is dimmer than a standard bulb, so they suit mood lighting, not main lighting.
+- Matter support and voice assistant compatibility are the new criteria in 2026 lists.
+- Gap: color brightness versus white lumens, 2.4 GHz Wi-Fi limits with many bulbs, and bulbs left behind a wall dimmer.
+
+## best-daylight-bulbs
+- Top guides credit a 5000K bulb with 90+ CRI as the balanced pick and call out high-lumen multipacks for brightness.
+- Dimmable and non-dimmable are split; one common warning is that some bulbs do not dim smoothly at low levels.
+- Color-critical picks cite 95 CRI for makeup and art; some guides confuse 4000K with 5000K or 6500K.
+- Guides disagree on specs for the same product, so reading the box matters.
+- Gap: where 5000K feels harsh at night, bulb lumens versus wattage, and what non-dimmable on a dimmer does.
+
+## best-high-cri-bulbs
+- Guides treat CRI 90 as the practical high-CRI threshold and lead with fixed 3000K or 2700K picks for living spaces.
+- A value pick and a decorative filament pick usually round out the list; retailer catalog pages list 95 CRI options for specialty fixtures.
+- Dimming compatibility and color temperature are the other criteria buyers check.
+- No independent lab data appears in the results, so spec honesty matters.
+- Gap: what CRI does not tell you (R9 red rendering), why 95 and 97 are marketing neighbors, and flicker claims.
+
+## best-indoor-motion-sensor-lights
+- Guides split indoor motion lights into stick-on night lights, battery wall and closet lights, plug-in night lights, ceiling lights and smart sensors.
+- Criteria repeated: brightness, sensor range and angle, and how the light is installed (battery, plug-in or wired).
+- Stairs and hallways are the headline use; warm, glare-free output is praised over harsh white.
+- Smart-ecosystem sensors are noted as limited to their own hub; many lists are dated or affiliate-driven.
+- Gap: sensor false triggers from pets and heat vents, battery life honesty, and light sensor settings that keep daytime lights off.
+
+## best-swing-arm-wall-lamps
+- Guides split plug-in swing arms for renters from hardwired ones for a permanent look and recommend 15 to 20 in of reach for bedside use.
+- Shade advice: frosted or opal diffuses glare; a downward shade cuts monitor glare for desk work.
+- Mount height of roughly 60 to 65 in to the plate center is cited for bedside lights.
+- Picks range from designer classics to budget industrial lamps; most sources are retailer listings, not independent comparisons.
+- Gap: the visible cord problem, dimmer and bulb compatibility, and wall box versus drywall mounting weight.
+
+## best-gooseneck-floor-lamps
+- Few guides focus on gooseneck floor lamps; most results are general floor lamp roundups or desk gooseneck lists.
+- One roundup flags the bulb wattage limit (for example 40 W LED) and warns that brighter bulbs can overheat the lamp.
+- General floor lamp guides lead with brightness, dimming and reading use; vintage gooseneck floor lamps appear as collectibles.
+- Gap: gooseneck droop under a heavy head, base weight and tip risk, and integrated LED lifespan versus a socket you can re-bulb.
+
+## best-semi-flush-mount-lights
+- Buying guides define semi-flush as a fixture with a short stem that drops the bulbs roughly 4 to 8 in below the ceiling, suited to taller ceilings; flush mounts are the safer choice at 8 ft or lower.
+- Picks and listings split by drum shade, glass shade, brass and gold, and multi-light designs.
+- Most pages are retailer category pages; ceiling height and room size are the leading criteria.
+- Gap: honest drop distance numbers, bulb wattage limits on fabric shades, and installation on an existing ceiling box.
+
+## best-smart-light-panels
+- Top guides name a hub-light brand and a mainstream value brand, usually pitching Matter, music sync and per-edge color as the headline features.
+- Premium wood-look hexagons and 3D wall art panels appear as upgrade picks; bundles range widely in panel count.
+- Connectivity (Wi-Fi, Bluetooth, Thread) and ecosystem support are the common criteria.
+- Retail and affiliate lists dominate; layout planning, adhesive and power limits are rarely covered.
+- Gap: how many panels one power supply drives, wall adhesive on paint, and RGBIC versus single-color panels.
+
+## best-lamp-timers
+- Guides split lamp timers into mechanical pin-dial, digital programmable and smart plugs; mechanical is cheapest with a 30 minute minimum interval.
+- Digital timers add multiple programs, daylight saving support, battery backup and one minute intervals.
+- Standard lamp timers carry roughly a 15 amp, 1875 watt resistive rating; a bedside-friendly silent switch is a common pick criterion.
+- Most pages are affiliate listicles; two-prong versus three-prong plug type and load limits are barely covered.
+- Gap: LED dimmable loads and minimum wattage, vacation randomization, and what happens after a power outage.
+
+## best-floor-lamps-under-100
+- Roundups at this cap lean on style (midcentury, tripod, arc, brass) and name tripod and LED picks; many cite review counts.
+- LED versus bulb-replaceable and reading versus ambient use are the main splits.
+- Gap: lumen and Kelvin numbers, base weight and tip risk, and sealed LED driver failure.
+
+## best-table-lamps-under-50
+- Roundups at this cap name mushroom, cordless, tripod and ceramic styles and emphasise looking expensive.
+- Touch dimming, USB ports and bulb-included status are the practical splits; rechargeable cordless lamps appear often.
+- Gap: bulb size versus shade, touch sensor behavior, USB output limits and lamp height for a nightstand.
+
+## best-smart-floor-lamps
+- Roundups (many brand or affiliate) pick Govee models as overall and budget picks and also name Dyson and Neewer; advice is to check voice-assistant and app compatibility first and to look for more than 1,500 lumens for large rooms.
+- Gap: Matter support, what RGBIC means, kelvin range, and app dependence.
+
+## best-smart-ceiling-fans
+- Roundups name the Dreo with lights as a top overall pick for 12 speeds and the app, Haiku as a premium pick and Hunter for HomeKit support; many are affiliate lists across 2022 to 2026.
+- Gap: CFM figures as maker claims, ceiling height and flush versus downrod, motor noise and electrical box rating.
+
+## best-led-light-bars
+- Results are vehicle and off-road light bar reviews; the keyword does not map to a living room product, so the topic was skipped.
+
+## best-ceiling-fan-light-kits
+- Guides (dated) pick brand-matched kits, stress that kits are not universally compatible between fan brands, and mention Energy Star kits and wet-location ratings for patios.
+- Gap: fitter size and bulb base, wattage cap, pull chain versus remote and honest compatibility checks.
+
+## best-dusk-to-dawn-bulbs
+- Roundups pick Torchstar, Sunco and GE bulbs, advise a photocell sensor, an IP rating and a suitable color temperature; bug-light amber variants appear.
+- Gap: sensor placement near other lights, enclosed fixture limits, dimmer incompatibility and sensor failure.
+
+## best-budget-arc-lamps
+- Roundups name SUNMORY and Nintiue as budget picks; lead with base weight, bulb included and dimming.
+- They split picks by reach over sofa vs dining table; many note short cords on cheap arcs.
+- Most skip tip risk and cord-run advice; we add base placement within 12 to 18 in of the seat and pet/kid tipping.
+- We add lumens-not-watts, remote vs rotary dimmer tradeoff and dimmable-bulb match.
+
+## best-budget-smart-bulbs
+- Roundups name Wyze, Sengled, TP-Link Tapo and Yeelight; they split by ecosystem (Alexa, Google, HomeKit) and hub vs Wi-Fi.
+- Many lists are dated 2022 to 2023; Matter support is the new axis.
+- We add lumens by lamp shade, enclosed fixture, wall switch rule and the router crowding trap.
+- We add colour modes being dimmer than white and Alexa-only lock-in.
+
+## best-budget-ceiling-lights
+- Roundups lead with flush mount LED panels; Taloya recurs as a bang-for-buck pick; many guides split by ceiling height.
+- They cover colour temperature presets and room-size lumen guidance; few cover dimmer compatibility.
+- We add lumens per square foot, edge-lit sealed LED tradeoff and semi flush clearance.
+- We add check of box depth and old wiring, hire electrician if unsure.
+
+## best-budget-wall-sconces
+- Roundups pick a plug-in or hardwired single (Globe Electric, Design House) as value; many add budget sets under a cap.
+- They split by room (bedroom, hallway, bath) and hardwired vs plug-in vs battery for renters.
+- Few state mounting height or lumens; we add 60 in centre height, spacing and lumen guidance.
+- We add battery recharge reality, magnet mount limits and the bulb-not-included trap.
+
+## best-floor-lamps-under-200
+- Roundups (PureWow, HGTV, Domino) list under-200 floor lamps by type (tripod, arc, task, torchiere) and style.
+- We add lumens per room need, tri-colour bulbs, narrow base tipping and remote loss.
+
+## best-table-lamps-under-100 and best-chandeliers-under-300
+- Roundups (Domino, Bobby Berk, Good Housekeeping, Dwell) list table lamps under 100 by style; chandelier roundups (Bob Vila, HGTV) favour dining room crystal and drum shapes under 300.
+- We add lamp scale for sofa vs nightstand, stepless vs touch dimming, ceiling box weight rating, drop height and bulb-included caveats; chandelier search was dominated by bulbs so we kept fixtures only.

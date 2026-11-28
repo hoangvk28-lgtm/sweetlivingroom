@@ -1,2002 +1,5140 @@
 [
-  {
-    "slug": "best-sleeper-sofas",
-    "category": "sofas-seating",
-    "mainKeyword": "sleeper sofa",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-loveseats-for-small-spaces",
-    "category": "sofas-seating",
-    "mainKeyword": "loveseat for small spaces",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-futons",
-    "category": "sofas-seating",
-    "mainKeyword": "futon sofa bed",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-recliners",
-    "category": "sofas-seating",
-    "mainKeyword": "recliner chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-wall-hugger-recliners",
-    "category": "sofas-seating",
-    "mainKeyword": "wall hugger recliner",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-accent-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "accent chair living room",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-swivel-accent-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "swivel accent chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-lift-chairs-for-seniors",
-    "category": "sofas-seating",
-    "mainKeyword": "power lift recliner chair for elderly",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-storage-ottomans",
-    "category": "storage-media",
-    "mainKeyword": "storage ottoman",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-washable-area-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "washable area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-rug-pads",
-    "category": "rugs-flooring",
-    "mainKeyword": "rug pad for hardwood floors",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-jute-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "jute area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-runner-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "hallway runner rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-shag-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "shag area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-wool-area-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "wool area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-arc-floor-lamps",
-    "category": "lighting",
-    "mainKeyword": "arc floor lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-torchiere-floor-lamps",
-    "category": "lighting",
-    "mainKeyword": "torchiere floor lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-table-lamps-for-living-rooms",
-    "category": "lighting",
-    "mainKeyword": "table lamp living room",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-smart-light-bulbs",
-    "category": "lighting",
-    "mainKeyword": "smart light bulb",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-led-strip-lights-for-tv",
-    "category": "lighting",
-    "mainKeyword": "tv backlight led strip",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-plug-in-wall-sconces",
-    "category": "lighting",
-    "mainKeyword": "plug in wall sconce",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-reading-floor-lamps",
-    "category": "lighting",
-    "mainKeyword": "reading floor lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-ceiling-fans-for-living-rooms",
-    "category": "lighting",
-    "mainKeyword": "ceiling fan with light living room",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tv-stands",
-    "category": "storage-media",
-    "mainKeyword": "tv stand",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tv-wall-mounts",
-    "category": "storage-media",
-    "mainKeyword": "tv wall mount",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-coffee-tables",
-    "category": "storage-media",
-    "mainKeyword": "coffee table living room",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-lift-top-coffee-tables",
-    "category": "storage-media",
-    "mainKeyword": "lift top coffee table",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-nesting-coffee-tables",
-    "category": "storage-media",
-    "mainKeyword": "nesting coffee table",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-side-tables",
-    "category": "storage-media",
-    "mainKeyword": "side table living room",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-bookshelves",
-    "category": "storage-media",
-    "mainKeyword": "bookshelf",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-floating-shelves",
-    "category": "storage-media",
-    "mainKeyword": "floating shelves",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-soundbars-for-tv",
-    "category": "storage-media",
-    "mainKeyword": "soundbar for tv",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-entertainment-centers",
-    "category": "storage-media",
-    "mainKeyword": "entertainment center",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-furniture-anti-tip-kits",
-    "category": "storage-media",
-    "mainKeyword": "furniture anti tip kit",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-blackout-curtains",
-    "category": "decor-styling",
-    "mainKeyword": "blackout curtains",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-throw-blankets",
-    "category": "decor-styling",
-    "mainKeyword": "throw blanket for couch",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-floor-mirrors",
-    "category": "decor-styling",
-    "mainKeyword": "full length floor mirror",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-curtain-rods",
-    "category": "decor-styling",
-    "mainKeyword": "curtain rod",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-sheer-curtains",
-    "category": "decor-styling",
-    "mainKeyword": "sheer curtains",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-acoustic-panels",
-    "category": "decor-styling",
-    "mainKeyword": "acoustic panels",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-modular-sofas",
-    "category": "sofas-seating",
-    "mainKeyword": "modular sectional sofa",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-reclining-sofas",
-    "category": "sofas-seating",
-    "mainKeyword": "reclining sofa",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-chaise-lounges",
-    "category": "sofas-seating",
-    "mainKeyword": "chaise lounge chair indoor",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-sofa-covers",
-    "category": "sofas-seating",
-    "mainKeyword": "sofa slipcover",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-leather-sofas",
-    "category": "sofas-seating",
-    "mainKeyword": "leather sofa",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-poufs",
-    "category": "sofas-seating",
-    "mainKeyword": "pouf ottoman",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-bean-bag-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "bean bag chair adult",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-couch-cushion-supports",
-    "category": "sofas-seating",
-    "mainKeyword": "couch cushion support for sagging seats",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-oversized-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "oversized chair and a half",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-round-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "round area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-cowhide-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "cowhide rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-indoor-outdoor-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "indoor outdoor rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-rug-grippers",
-    "category": "rugs-flooring",
-    "mainKeyword": "rug corner grippers",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-persian-style-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "vintage persian area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-kilim-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "kilim flat weave rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-portable-carpet-cleaners",
-    "category": "rugs-flooring",
-    "mainKeyword": "portable carpet spot cleaner",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-chandeliers-for-living-rooms",
-    "category": "lighting",
-    "mainKeyword": "chandelier living room",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-flush-mount-ceiling-lights",
-    "category": "lighting",
-    "mainKeyword": "flush mount ceiling light",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-track-lighting-kits",
-    "category": "lighting",
-    "mainKeyword": "track lighting kit",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-picture-lights",
-    "category": "lighting",
-    "mainKeyword": "picture light for wall art",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-smart-light-switches",
-    "category": "lighting",
-    "mainKeyword": "smart light switch",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-smart-plugs",
-    "category": "lighting",
-    "mainKeyword": "smart plug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-dimmable-led-bulbs",
-    "category": "lighting",
-    "mainKeyword": "dimmable led light bulbs warm white",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tripod-floor-lamps",
-    "category": "lighting",
-    "mainKeyword": "tripod floor lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-cordless-table-lamps",
-    "category": "lighting",
-    "mainKeyword": "cordless rechargeable table lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-console-tables",
-    "category": "storage-media",
-    "mainKeyword": "console table behind couch",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-floating-tv-stands",
-    "category": "storage-media",
-    "mainKeyword": "floating tv stand wall mounted",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-corner-tv-stands",
-    "category": "storage-media",
-    "mainKeyword": "corner tv stand",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-home-theater-systems",
-    "category": "storage-media",
-    "mainKeyword": "home theater system surround sound",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-cube-storage-organizers",
-    "category": "storage-media",
-    "mainKeyword": "cube storage organizer",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-ladder-shelves",
-    "category": "storage-media",
-    "mainKeyword": "ladder shelf",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-cord-cover-kits",
-    "category": "storage-media",
-    "mainKeyword": "cord cover for wall mounted tv",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-sofa-arm-tables",
-    "category": "storage-media",
-    "mainKeyword": "sofa arm tray table",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-throw-pillow-covers",
-    "category": "decor-styling",
-    "mainKeyword": "throw pillow covers",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-throw-pillow-inserts",
-    "category": "decor-styling",
-    "mainKeyword": "throw pillow inserts",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-artificial-plants",
-    "category": "decor-styling",
-    "mainKeyword": "artificial plants for living room",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-wall-mirrors",
-    "category": "decor-styling",
-    "mainKeyword": "decorative wall mirror",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-peel-and-stick-wallpaper",
-    "category": "decor-styling",
-    "mainKeyword": "peel and stick wallpaper",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-roller-shades",
-    "category": "decor-styling",
-    "mainKeyword": "light filtering roller shades",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-gallery-wall-frame-sets",
-    "category": "decor-styling",
-    "mainKeyword": "gallery wall frame set",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-plant-stands",
-    "category": "decor-styling",
-    "mainKeyword": "plant stand indoor",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-wall-clocks",
-    "category": "decor-styling",
-    "mainKeyword": "large wall clock living room",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-fireplace-screens",
-    "category": "decor-styling",
-    "mainKeyword": "fireplace screen",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-electric-fireplace-inserts",
-    "category": "storage-media",
-    "mainKeyword": "electric fireplace insert",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-blanket-ladders",
-    "category": "decor-styling",
-    "mainKeyword": "blanket ladder",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-velvet-sofas",
-    "category": "sofas-seating",
-    "mainKeyword": "velvet sofa",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-power-recliners",
-    "category": "sofas-seating",
-    "mainKeyword": "power recliner chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-floor-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "floor chair with back support",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-chesterfield-sofas",
-    "category": "sofas-seating",
-    "mainKeyword": "chesterfield sofa",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-mid-century-modern-sofas",
-    "category": "sofas-seating",
-    "mainKeyword": "mid century modern sofa",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-recliner-covers",
-    "category": "sofas-seating",
-    "mainKeyword": "recliner chair cover",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-barrel-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "barrel accent chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-wingback-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "wingback chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-rocking-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "indoor rocking chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-papasan-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "papasan chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-sofa-legs",
-    "category": "sofas-seating",
-    "mainKeyword": "replacement sofa legs",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-furniture-sliders",
-    "category": "sofas-seating",
-    "mainKeyword": "furniture sliders",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-felt-furniture-pads",
-    "category": "sofas-seating",
-    "mainKeyword": "felt furniture pads",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-footstools",
-    "category": "sofas-seating",
-    "mainKeyword": "footstool",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-sleeper-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "sleeper chair bed",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-boucle-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "boucle accent chair",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-moroccan-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "moroccan area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-sisal-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "sisal rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-faux-sheepskin-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "faux sheepskin rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-low-pile-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "low pile area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-cotton-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "cotton area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-braided-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "braided rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-geometric-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "geometric area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-bohemian-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "boho area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-carpet-tiles",
-    "category": "rugs-flooring",
-    "mainKeyword": "carpet tiles",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-carpet-cleaners",
-    "category": "rugs-flooring",
-    "mainKeyword": "upright carpet cleaner machine",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-carpet-cleaning-solutions",
-    "category": "rugs-flooring",
-    "mainKeyword": "carpet cleaner solution",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-robot-vacuums-for-carpet",
-    "category": "rugs-flooring",
-    "mainKeyword": "robot vacuum for carpet",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-checkered-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "checkered rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-hand-knotted-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "hand knotted rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-pendant-lights",
-    "category": "lighting",
-    "mainKeyword": "pendant light",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-recessed-lighting",
-    "category": "lighting",
-    "mainKeyword": "canless recessed lighting",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-corner-floor-lamps",
-    "category": "lighting",
-    "mainKeyword": "corner floor lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tree-floor-lamps",
-    "category": "lighting",
-    "mainKeyword": "tree floor lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-ceramic-table-lamps",
-    "category": "lighting",
-    "mainKeyword": "ceramic table lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-touch-table-lamps",
-    "category": "lighting",
-    "mainKeyword": "touch control table lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-buffet-lamps",
-    "category": "lighting",
-    "mainKeyword": "buffet lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-himalayan-salt-lamps",
-    "category": "lighting",
-    "mainKeyword": "himalayan salt lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-battery-wall-sconces",
-    "category": "lighting",
-    "mainKeyword": "battery operated wall sconce",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-candle-warmer-lamps",
-    "category": "lighting",
-    "mainKeyword": "candle warmer lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-flameless-candles",
-    "category": "lighting",
-    "mainKeyword": "flameless candles",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-string-lights",
-    "category": "lighting",
-    "mainKeyword": "indoor string lights",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-lamp-shades",
-    "category": "lighting",
-    "mainKeyword": "lamp shade",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-mushroom-lamps",
-    "category": "lighting",
-    "mainKeyword": "mushroom lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-sunset-lamps",
-    "category": "lighting",
-    "mainKeyword": "sunset lamp projector",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-paper-lantern-floor-lamps",
-    "category": "lighting",
-    "mainKeyword": "paper lantern floor lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-edison-bulbs",
-    "category": "lighting",
-    "mainKeyword": "edison bulbs",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-dimmer-switches",
-    "category": "lighting",
-    "mainKeyword": "dimmer switch",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-table-lamp-sets",
-    "category": "lighting",
-    "mainKeyword": "table lamp set of 2",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-sideboards",
-    "category": "storage-media",
-    "mainKeyword": "sideboard buffet cabinet",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tv-carts",
-    "category": "storage-media",
-    "mainKeyword": "rolling tv stand cart",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-projectors-for-living-rooms",
-    "category": "storage-media",
-    "mainKeyword": "home projector",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-projector-screens",
-    "category": "storage-media",
-    "mainKeyword": "projector screen",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-streaming-devices",
-    "category": "storage-media",
-    "mainKeyword": "streaming device",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-universal-remotes",
-    "category": "storage-media",
-    "mainKeyword": "universal remote",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-surge-protectors",
-    "category": "storage-media",
-    "mainKeyword": "surge protector power strip",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-corner-shelves",
-    "category": "storage-media",
-    "mainKeyword": "corner shelf",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-curio-cabinets",
-    "category": "storage-media",
-    "mainKeyword": "curio display cabinet",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-storage-baskets",
-    "category": "storage-media",
-    "mainKeyword": "storage baskets for shelves",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-magazine-racks",
-    "category": "storage-media",
-    "mainKeyword": "magazine rack",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-vinyl-record-storage",
-    "category": "storage-media",
-    "mainKeyword": "vinyl record storage",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-record-players",
-    "category": "storage-media",
-    "mainKeyword": "record player turntable",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-bookshelf-speakers",
-    "category": "storage-media",
-    "mainKeyword": "bookshelf speakers",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-subwoofers",
-    "category": "storage-media",
-    "mainKeyword": "home subwoofer",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-av-receivers",
-    "category": "storage-media",
-    "mainKeyword": "av receiver",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tv-antennas",
-    "category": "storage-media",
-    "mainKeyword": "indoor tv antenna",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tvs-for-living-rooms",
-    "category": "storage-media",
-    "mainKeyword": "smart tv 65 inch",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-remote-control-caddies",
-    "category": "storage-media",
-    "mainKeyword": "remote control holder",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-toy-storage-for-living-rooms",
-    "category": "storage-media",
-    "mainKeyword": "toy storage organizer",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-storage-benches",
-    "category": "storage-media",
-    "mainKeyword": "storage bench",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tv-tray-tables",
-    "category": "storage-media",
-    "mainKeyword": "tv tray table",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-bar-carts",
-    "category": "storage-media",
-    "mainKeyword": "bar cart",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-lap-desks",
-    "category": "storage-media",
-    "mainKeyword": "lap desk",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-vases",
-    "category": "decor-styling",
-    "mainKeyword": "decorative vase",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-floor-vases",
-    "category": "decor-styling",
-    "mainKeyword": "tall floor vase",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-candle-holders",
-    "category": "decor-styling",
-    "mainKeyword": "candle holders",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-scented-candles",
-    "category": "decor-styling",
-    "mainKeyword": "scented candles",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-reed-diffusers",
-    "category": "decor-styling",
-    "mainKeyword": "reed diffuser",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-essential-oil-diffusers",
-    "category": "decor-styling",
-    "mainKeyword": "essential oil diffuser",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-air-purifiers-for-living-rooms",
-    "category": "decor-styling",
-    "mainKeyword": "air purifier large room",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-humidifiers-for-living-rooms",
-    "category": "decor-styling",
-    "mainKeyword": "large room humidifier",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-space-heaters-for-living-rooms",
-    "category": "decor-styling",
-    "mainKeyword": "space heater",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tower-fans",
-    "category": "decor-styling",
-    "mainKeyword": "tower fan",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-canvas-wall-art",
-    "category": "decor-styling",
-    "mainKeyword": "canvas wall art living room",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-metal-wall-art",
-    "category": "decor-styling",
-    "mainKeyword": "metal wall art",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-decorative-trays",
-    "category": "decor-styling",
-    "mainKeyword": "decorative tray",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-bookends",
-    "category": "decor-styling",
-    "mainKeyword": "bookends",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-coffee-table-books",
-    "category": "decor-styling",
-    "mainKeyword": "coffee table book",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-hanging-planters",
-    "category": "decor-styling",
-    "mainKeyword": "hanging planter",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-indoor-planters",
-    "category": "decor-styling",
-    "mainKeyword": "indoor planter pot",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-grow-lights-for-houseplants",
-    "category": "decor-styling",
-    "mainKeyword": "grow light for indoor plants",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-cellular-shades",
-    "category": "decor-styling",
-    "mainKeyword": "cellular shades",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-motorized-blinds",
-    "category": "decor-styling",
-    "mainKeyword": "motorized blinds",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-faux-wood-blinds",
-    "category": "decor-styling",
-    "mainKeyword": "faux wood blinds",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-privacy-window-film",
-    "category": "decor-styling",
-    "mainKeyword": "privacy window film",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-digital-photo-frames",
-    "category": "decor-styling",
-    "mainKeyword": "digital photo frame",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-rattan-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "rattan accent chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tapestries",
-    "category": "decor-styling",
-    "mainKeyword": "wall tapestry",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-cordless-vacuums",
-    "category": "rugs-flooring",
-    "mainKeyword": "cordless stick vacuum",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-smart-speakers",
-    "category": "storage-media",
-    "mainKeyword": "smart speaker",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-kids-sofas",
-    "category": "sofas-seating",
-    "mainKeyword": "kids sofa couch",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-floor-cushions",
-    "category": "sofas-seating",
-    "mainKeyword": "floor cushion seating",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-dehumidifiers-for-living-rooms",
-    "category": "decor-styling",
-    "mainKeyword": "dehumidifier for home",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-macrame-wall-hangings",
-    "category": "decor-styling",
-    "mainKeyword": "macrame wall hanging",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-wall-mounted-electric-fireplaces",
-    "category": "decor-styling",
-    "mainKeyword": "wall mounted electric fireplace",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-slipper-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "slipper chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-club-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "club chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-egg-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "indoor egg chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-massage-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "full body massage chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-daybeds",
-    "category": "sofas-seating",
-    "mainKeyword": "daybed",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-settees",
-    "category": "sofas-seating",
-    "mainKeyword": "settee",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-curved-sofas",
-    "category": "sofas-seating",
-    "mainKeyword": "curved sofa",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-upholstered-benches",
-    "category": "sofas-seating",
-    "mainKeyword": "upholstered bench",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-lounge-chairs",
-    "category": "sofas-seating",
-    "mainKeyword": "indoor lounge chair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-bar-cabinets",
-    "category": "storage-media",
-    "mainKeyword": "bar cabinet",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-accent-cabinets",
-    "category": "storage-media",
-    "mainKeyword": "accent cabinet with doors",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-corner-cabinets",
-    "category": "storage-media",
-    "mainKeyword": "corner cabinet",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-storage-trunks",
-    "category": "storage-media",
-    "mainKeyword": "decorative storage trunk",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-speaker-stands",
-    "category": "storage-media",
-    "mainKeyword": "bookshelf speaker stands",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tower-speakers",
-    "category": "storage-media",
-    "mainKeyword": "floor standing tower speakers",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-center-channel-speakers",
-    "category": "storage-media",
-    "mainKeyword": "center channel speaker",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-blu-ray-players",
-    "category": "storage-media",
-    "mainKeyword": "4k blu ray player",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-hdmi-switches",
-    "category": "storage-media",
-    "mainKeyword": "hdmi switch 4k",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-media-storage-towers",
-    "category": "storage-media",
-    "mainKeyword": "dvd media storage tower",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tv-wall-shelves",
-    "category": "storage-media",
-    "mainKeyword": "floating shelf for cable box under tv",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-wireless-tv-headphones",
-    "category": "storage-media",
-    "mainKeyword": "wireless headphones for tv",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-abstract-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "abstract area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-striped-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "striped area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-animal-print-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "leopard print rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-oval-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "oval area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-polypropylene-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "polypropylene area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-viscose-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "viscose area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-flatweave-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "flatweave area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-bamboo-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "bamboo area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-hand-tufted-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "hand tufted wool rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-solid-color-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "solid color area rug",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-memory-foam-rugs",
-    "category": "rugs-flooring",
-    "mainKeyword": "memory foam area rug",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-hardwood-floor-cleaners",
-    "category": "rugs-flooring",
-    "mainKeyword": "hardwood floor cleaner",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-steam-mops",
-    "category": "rugs-flooring",
-    "mainKeyword": "steam mop",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-pet-hair-vacuums",
-    "category": "rugs-flooring",
-    "mainKeyword": "vacuum for pet hair",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-floor-lamps-with-shelves",
-    "category": "lighting",
-    "mainKeyword": "floor lamp with shelves",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-glass-table-lamps",
-    "category": "lighting",
-    "mainKeyword": "glass table lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-crystal-table-lamps",
-    "category": "lighting",
-    "mainKeyword": "crystal table lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-brass-floor-lamps",
-    "category": "lighting",
-    "mainKeyword": "brass floor lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-light-therapy-lamps",
-    "category": "lighting",
-    "mainKeyword": "light therapy lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-lava-lamps",
-    "category": "lighting",
-    "mainKeyword": "lava lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-moon-lamps",
-    "category": "lighting",
-    "mainKeyword": "moon lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-puck-lights",
-    "category": "lighting",
-    "mainKeyword": "led puck lights",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-plug-in-pendant-lights",
-    "category": "lighting",
-    "mainKeyword": "plug in pendant light",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-wooden-table-lamps",
-    "category": "lighting",
-    "mainKeyword": "wood table lamp",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-artificial-trees",
-    "category": "decor-styling",
-    "mainKeyword": "artificial fiddle leaf fig tree",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-artificial-flowers",
-    "category": "decor-styling",
-    "mainKeyword": "artificial flowers",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-pampas-grass",
-    "category": "decor-styling",
-    "mainKeyword": "dried pampas grass",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-mantel-clocks",
-    "category": "decor-styling",
-    "mainKeyword": "mantel clock",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-decorative-bowls",
-    "category": "decor-styling",
-    "mainKeyword": "decorative bowl",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-decorative-sculptures",
-    "category": "decor-styling",
-    "mainKeyword": "decorative sculpture statue",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-tabletop-fountains",
-    "category": "decor-styling",
-    "mainKeyword": "tabletop water fountain",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-terrariums",
-    "category": "decor-styling",
-    "mainKeyword": "glass terrarium",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-picture-frames",
-    "category": "decor-styling",
-    "mainKeyword": "picture frame",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-decorative-throw-pillows",
-    "category": "decor-styling",
-    "mainKeyword": "decorative throw pillows",
-    "title": "",
-    "asins": [],
-    "status": "skip"
-  },
-  {
-    "slug": "best-room-dividers",
-    "category": "decor-styling",
-    "mainKeyword": "room divider",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-linen-curtains",
-    "category": "decor-styling",
-    "mainKeyword": "linen curtains",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-velvet-curtains",
-    "category": "decor-styling",
-    "mainKeyword": "velvet curtains",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-roman-shades",
-    "category": "decor-styling",
-    "mainKeyword": "roman shades",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  },
-  {
-    "slug": "best-bamboo-blinds",
-    "category": "decor-styling",
-    "mainKeyword": "bamboo blinds",
-    "title": "",
-    "asins": [],
-    "status": "inprogress"
-  }
+ {
+  "slug": "best-sleeper-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "sleeper sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-loveseats-for-small-spaces",
+  "category": "sofas-seating",
+  "mainKeyword": "loveseat for small spaces",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-futons",
+  "category": "sofas-seating",
+  "mainKeyword": "futon sofa bed",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-recliners",
+  "category": "sofas-seating",
+  "mainKeyword": "recliner chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-hugger-recliners",
+  "category": "sofas-seating",
+  "mainKeyword": "wall hugger recliner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-accent-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "accent chair living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-swivel-accent-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "swivel accent chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lift-chairs-for-seniors",
+  "category": "sofas-seating",
+  "mainKeyword": "power lift recliner chair for elderly",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-storage-ottomans",
+  "category": "storage-media",
+  "mainKeyword": "storage ottoman",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-washable-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "washable area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rug-pads",
+  "category": "rugs-flooring",
+  "mainKeyword": "rug pad for hardwood floors",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-jute-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "jute area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-runner-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "hallway runner rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-shag-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "shag area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wool-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "wool area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-arc-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "arc floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-torchiere-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "torchiere floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-table-lamps-for-living-rooms",
+  "category": "lighting",
+  "mainKeyword": "table lamp living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-light-bulbs",
+  "category": "lighting",
+  "mainKeyword": "smart light bulb",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-led-strip-lights-for-tv",
+  "category": "lighting",
+  "mainKeyword": "tv backlight led strip",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-plug-in-wall-sconces",
+  "category": "lighting",
+  "mainKeyword": "plug in wall sconce",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reading-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "reading floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ceiling-fans-for-living-rooms",
+  "category": "lighting",
+  "mainKeyword": "ceiling fan with light living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands",
+  "category": "storage-media",
+  "mainKeyword": "tv stand",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-wall-mounts",
+  "category": "storage-media",
+  "mainKeyword": "tv wall mount",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "coffee table living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lift-top-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "lift top coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-nesting-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "nesting coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-side-tables",
+  "category": "storage-media",
+  "mainKeyword": "side table living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bookshelves",
+  "category": "storage-media",
+  "mainKeyword": "bookshelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floating-shelves",
+  "category": "storage-media",
+  "mainKeyword": "floating shelves",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-soundbars-for-tv",
+  "category": "storage-media",
+  "mainKeyword": "soundbar for tv",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-entertainment-centers",
+  "category": "storage-media",
+  "mainKeyword": "entertainment center",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-furniture-anti-tip-kits",
+  "category": "storage-media",
+  "mainKeyword": "furniture anti tip kit",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-blackout-curtains",
+  "category": "decor-styling",
+  "mainKeyword": "blackout curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-throw-blankets",
+  "category": "decor-styling",
+  "mainKeyword": "throw blanket for couch",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floor-mirrors",
+  "category": "decor-styling",
+  "mainKeyword": "full length floor mirror",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-curtain-rods",
+  "category": "decor-styling",
+  "mainKeyword": "curtain rod",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sheer-curtains",
+  "category": "decor-styling",
+  "mainKeyword": "sheer curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-acoustic-panels",
+  "category": "decor-styling",
+  "mainKeyword": "acoustic panels",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-modular-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "modular sectional sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reclining-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "reclining sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-chaise-lounges",
+  "category": "sofas-seating",
+  "mainKeyword": "chaise lounge chair indoor",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sofa-covers",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa slipcover",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-leather-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "leather sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-poufs",
+  "category": "sofas-seating",
+  "mainKeyword": "pouf ottoman",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bean-bag-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "bean bag chair adult",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-couch-cushion-supports",
+  "category": "sofas-seating",
+  "mainKeyword": "couch cushion support for sagging seats",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-oversized-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "oversized chair and a half",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-round-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "round area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cowhide-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "cowhide rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-indoor-outdoor-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "indoor outdoor rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rug-grippers",
+  "category": "rugs-flooring",
+  "mainKeyword": "rug corner grippers",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-persian-style-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "vintage persian area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-kilim-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "kilim flat weave rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-portable-carpet-cleaners",
+  "category": "rugs-flooring",
+  "mainKeyword": "portable carpet spot cleaner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-chandeliers-for-living-rooms",
+  "category": "lighting",
+  "mainKeyword": "chandelier living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-flush-mount-ceiling-lights",
+  "category": "lighting",
+  "mainKeyword": "flush mount ceiling light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-track-lighting-kits",
+  "category": "lighting",
+  "mainKeyword": "track lighting kit",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-picture-lights",
+  "category": "lighting",
+  "mainKeyword": "picture light for wall art",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-light-switches",
+  "category": "lighting",
+  "mainKeyword": "smart light switch",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-plugs",
+  "category": "lighting",
+  "mainKeyword": "smart plug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-dimmable-led-bulbs",
+  "category": "lighting",
+  "mainKeyword": "dimmable led light bulbs warm white",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tripod-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "tripod floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cordless-table-lamps",
+  "category": "lighting",
+  "mainKeyword": "cordless rechargeable table lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-console-tables",
+  "category": "storage-media",
+  "mainKeyword": "console table behind couch",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floating-tv-stands",
+  "category": "storage-media",
+  "mainKeyword": "floating tv stand wall mounted",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-corner-tv-stands",
+  "category": "storage-media",
+  "mainKeyword": "corner tv stand",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-home-theater-systems",
+  "category": "storage-media",
+  "mainKeyword": "home theater system surround sound",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cube-storage-organizers",
+  "category": "storage-media",
+  "mainKeyword": "cube storage organizer",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ladder-shelves",
+  "category": "storage-media",
+  "mainKeyword": "ladder shelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cord-cover-kits",
+  "category": "storage-media",
+  "mainKeyword": "cord cover for wall mounted tv",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofa-arm-tables",
+  "category": "storage-media",
+  "mainKeyword": "sofa arm tray table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-throw-pillow-covers",
+  "category": "decor-styling",
+  "mainKeyword": "throw pillow covers",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-throw-pillow-inserts",
+  "category": "decor-styling",
+  "mainKeyword": "throw pillow inserts",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-artificial-plants",
+  "category": "decor-styling",
+  "mainKeyword": "artificial plants for living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-mirrors",
+  "category": "decor-styling",
+  "mainKeyword": "decorative wall mirror",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-peel-and-stick-wallpaper",
+  "category": "decor-styling",
+  "mainKeyword": "peel and stick wallpaper",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-roller-shades",
+  "category": "decor-styling",
+  "mainKeyword": "light filtering roller shades",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-gallery-wall-frame-sets",
+  "category": "decor-styling",
+  "mainKeyword": "gallery wall frame set",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-plant-stands",
+  "category": "decor-styling",
+  "mainKeyword": "plant stand indoor",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-clocks",
+  "category": "decor-styling",
+  "mainKeyword": "large wall clock living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-fireplace-screens",
+  "category": "decor-styling",
+  "mainKeyword": "fireplace screen",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-electric-fireplace-inserts",
+  "category": "storage-media",
+  "mainKeyword": "electric fireplace insert",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-blanket-ladders",
+  "category": "decor-styling",
+  "mainKeyword": "blanket ladder",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-velvet-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "velvet sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-power-recliners",
+  "category": "sofas-seating",
+  "mainKeyword": "power recliner chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floor-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "floor chair with back support",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-chesterfield-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "chesterfield sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-mid-century-modern-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "mid century modern sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-recliner-covers",
+  "category": "sofas-seating",
+  "mainKeyword": "recliner chair cover",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-barrel-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "barrel accent chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wingback-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "wingback chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rocking-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "indoor rocking chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-papasan-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "papasan chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sofa-legs",
+  "category": "sofas-seating",
+  "mainKeyword": "replacement sofa legs",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-furniture-sliders",
+  "category": "sofas-seating",
+  "mainKeyword": "furniture sliders",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-felt-furniture-pads",
+  "category": "sofas-seating",
+  "mainKeyword": "felt furniture pads",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-footstools",
+  "category": "sofas-seating",
+  "mainKeyword": "footstool",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sleeper-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "sleeper chair bed",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-boucle-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "boucle accent chair",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-moroccan-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "moroccan area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sisal-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "sisal rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-faux-sheepskin-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "faux sheepskin rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-low-pile-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "low pile area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cotton-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "cotton area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-braided-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "braided rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-geometric-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "geometric area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bohemian-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "boho area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-carpet-tiles",
+  "category": "rugs-flooring",
+  "mainKeyword": "carpet tiles",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-carpet-cleaners",
+  "category": "rugs-flooring",
+  "mainKeyword": "upright carpet cleaner machine",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-carpet-cleaning-solutions",
+  "category": "rugs-flooring",
+  "mainKeyword": "carpet cleaner solution",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-robot-vacuums-for-carpet",
+  "category": "rugs-flooring",
+  "mainKeyword": "robot vacuum for carpet",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-checkered-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "checkered rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-hand-knotted-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "hand knotted rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-pendant-lights",
+  "category": "lighting",
+  "mainKeyword": "pendant light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-recessed-lighting",
+  "category": "lighting",
+  "mainKeyword": "canless recessed lighting",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-corner-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "corner floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tree-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "tree floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ceramic-table-lamps",
+  "category": "lighting",
+  "mainKeyword": "ceramic table lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-touch-table-lamps",
+  "category": "lighting",
+  "mainKeyword": "touch control table lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-buffet-lamps",
+  "category": "lighting",
+  "mainKeyword": "buffet lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-himalayan-salt-lamps",
+  "category": "lighting",
+  "mainKeyword": "himalayan salt lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-battery-wall-sconces",
+  "category": "lighting",
+  "mainKeyword": "battery operated wall sconce",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-candle-warmer-lamps",
+  "category": "lighting",
+  "mainKeyword": "candle warmer lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-flameless-candles",
+  "category": "lighting",
+  "mainKeyword": "flameless candles",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-string-lights",
+  "category": "lighting",
+  "mainKeyword": "indoor string lights",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lamp-shades",
+  "category": "lighting",
+  "mainKeyword": "lamp shade",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-mushroom-lamps",
+  "category": "lighting",
+  "mainKeyword": "mushroom lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sunset-lamps",
+  "category": "lighting",
+  "mainKeyword": "sunset lamp projector",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-paper-lantern-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "paper lantern floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-edison-bulbs",
+  "category": "lighting",
+  "mainKeyword": "edison bulbs",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-dimmer-switches",
+  "category": "lighting",
+  "mainKeyword": "dimmer switch",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-table-lamp-sets",
+  "category": "lighting",
+  "mainKeyword": "table lamp set of 2",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sideboards",
+  "category": "storage-media",
+  "mainKeyword": "sideboard buffet cabinet",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-carts",
+  "category": "storage-media",
+  "mainKeyword": "rolling tv stand cart",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-projectors-for-living-rooms",
+  "category": "storage-media",
+  "mainKeyword": "home projector",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-projector-screens",
+  "category": "storage-media",
+  "mainKeyword": "projector screen",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-streaming-devices",
+  "category": "storage-media",
+  "mainKeyword": "streaming device",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-universal-remotes",
+  "category": "storage-media",
+  "mainKeyword": "universal remote",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-surge-protectors",
+  "category": "storage-media",
+  "mainKeyword": "surge protector power strip",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-corner-shelves",
+  "category": "storage-media",
+  "mainKeyword": "corner shelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-curio-cabinets",
+  "category": "storage-media",
+  "mainKeyword": "curio display cabinet",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-storage-baskets",
+  "category": "storage-media",
+  "mainKeyword": "storage baskets for shelves",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-magazine-racks",
+  "category": "storage-media",
+  "mainKeyword": "magazine rack",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-vinyl-record-storage",
+  "category": "storage-media",
+  "mainKeyword": "vinyl record storage",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-record-players",
+  "category": "storage-media",
+  "mainKeyword": "record player turntable",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bookshelf-speakers",
+  "category": "storage-media",
+  "mainKeyword": "bookshelf speakers",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-subwoofers",
+  "category": "storage-media",
+  "mainKeyword": "home subwoofer",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-av-receivers",
+  "category": "storage-media",
+  "mainKeyword": "av receiver",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-antennas",
+  "category": "storage-media",
+  "mainKeyword": "indoor tv antenna",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tvs-for-living-rooms",
+  "category": "storage-media",
+  "mainKeyword": "smart tv 65 inch",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-remote-control-caddies",
+  "category": "storage-media",
+  "mainKeyword": "remote control holder",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-toy-storage-for-living-rooms",
+  "category": "storage-media",
+  "mainKeyword": "toy storage organizer",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-storage-benches",
+  "category": "storage-media",
+  "mainKeyword": "storage bench",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-tray-tables",
+  "category": "storage-media",
+  "mainKeyword": "tv tray table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bar-carts",
+  "category": "storage-media",
+  "mainKeyword": "bar cart",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lap-desks",
+  "category": "storage-media",
+  "mainKeyword": "lap desk",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-vases",
+  "category": "decor-styling",
+  "mainKeyword": "decorative vase",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floor-vases",
+  "category": "decor-styling",
+  "mainKeyword": "tall floor vase",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-candle-holders",
+  "category": "decor-styling",
+  "mainKeyword": "candle holders",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-scented-candles",
+  "category": "decor-styling",
+  "mainKeyword": "scented candles",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reed-diffusers",
+  "category": "decor-styling",
+  "mainKeyword": "reed diffuser",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-essential-oil-diffusers",
+  "category": "decor-styling",
+  "mainKeyword": "essential oil diffuser",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-air-purifiers-for-living-rooms",
+  "category": "decor-styling",
+  "mainKeyword": "air purifier large room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-humidifiers-for-living-rooms",
+  "category": "decor-styling",
+  "mainKeyword": "large room humidifier",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-space-heaters-for-living-rooms",
+  "category": "decor-styling",
+  "mainKeyword": "space heater",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tower-fans",
+  "category": "decor-styling",
+  "mainKeyword": "tower fan",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-canvas-wall-art",
+  "category": "decor-styling",
+  "mainKeyword": "canvas wall art living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-metal-wall-art",
+  "category": "decor-styling",
+  "mainKeyword": "metal wall art",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-decorative-trays",
+  "category": "decor-styling",
+  "mainKeyword": "decorative tray",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bookends",
+  "category": "decor-styling",
+  "mainKeyword": "bookends",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-table-books",
+  "category": "decor-styling",
+  "mainKeyword": "coffee table book",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-hanging-planters",
+  "category": "decor-styling",
+  "mainKeyword": "hanging planter",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-indoor-planters",
+  "category": "decor-styling",
+  "mainKeyword": "indoor planter pot",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-grow-lights-for-houseplants",
+  "category": "decor-styling",
+  "mainKeyword": "grow light for indoor plants",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cellular-shades",
+  "category": "decor-styling",
+  "mainKeyword": "cellular shades",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-motorized-blinds",
+  "category": "decor-styling",
+  "mainKeyword": "motorized blinds",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-faux-wood-blinds",
+  "category": "decor-styling",
+  "mainKeyword": "faux wood blinds",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-privacy-window-film",
+  "category": "decor-styling",
+  "mainKeyword": "privacy window film",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-digital-photo-frames",
+  "category": "decor-styling",
+  "mainKeyword": "digital photo frame",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rattan-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "rattan accent chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tapestries",
+  "category": "decor-styling",
+  "mainKeyword": "wall tapestry",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cordless-vacuums",
+  "category": "rugs-flooring",
+  "mainKeyword": "cordless stick vacuum",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-speakers",
+  "category": "storage-media",
+  "mainKeyword": "smart speaker",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-kids-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "kids sofa couch",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floor-cushions",
+  "category": "sofas-seating",
+  "mainKeyword": "floor cushion seating",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-dehumidifiers-for-living-rooms",
+  "category": "decor-styling",
+  "mainKeyword": "dehumidifier for home",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-macrame-wall-hangings",
+  "category": "decor-styling",
+  "mainKeyword": "macrame wall hanging",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-mounted-electric-fireplaces",
+  "category": "decor-styling",
+  "mainKeyword": "wall mounted electric fireplace",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-slipper-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "slipper chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-club-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "club chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-egg-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "indoor egg chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-massage-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "full body massage chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-daybeds",
+  "category": "sofas-seating",
+  "mainKeyword": "daybed",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-settees",
+  "category": "sofas-seating",
+  "mainKeyword": "settee",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-curved-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "curved sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-upholstered-benches",
+  "category": "sofas-seating",
+  "mainKeyword": "upholstered bench",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lounge-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "indoor lounge chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bar-cabinets",
+  "category": "storage-media",
+  "mainKeyword": "bar cabinet",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-accent-cabinets",
+  "category": "storage-media",
+  "mainKeyword": "accent cabinet with doors",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-corner-cabinets",
+  "category": "storage-media",
+  "mainKeyword": "corner cabinet",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-storage-trunks",
+  "category": "storage-media",
+  "mainKeyword": "decorative storage trunk",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-speaker-stands",
+  "category": "storage-media",
+  "mainKeyword": "bookshelf speaker stands",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tower-speakers",
+  "category": "storage-media",
+  "mainKeyword": "floor standing tower speakers",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-center-channel-speakers",
+  "category": "storage-media",
+  "mainKeyword": "center channel speaker",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-blu-ray-players",
+  "category": "storage-media",
+  "mainKeyword": "4k blu ray player",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-hdmi-switches",
+  "category": "storage-media",
+  "mainKeyword": "hdmi switch 4k",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-media-storage-towers",
+  "category": "storage-media",
+  "mainKeyword": "dvd media storage tower",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-wall-shelves",
+  "category": "storage-media",
+  "mainKeyword": "floating shelf for cable box under tv",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wireless-tv-headphones",
+  "category": "storage-media",
+  "mainKeyword": "wireless headphones for tv",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-abstract-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "abstract area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-striped-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "striped area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-animal-print-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "leopard print rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-oval-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "oval area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-polypropylene-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "polypropylene area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-viscose-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "viscose area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-flatweave-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "flatweave area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bamboo-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "bamboo area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-hand-tufted-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "hand tufted wool rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-solid-color-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "solid color area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-memory-foam-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "memory foam area rug",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-hardwood-floor-cleaners",
+  "category": "rugs-flooring",
+  "mainKeyword": "hardwood floor cleaner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-steam-mops",
+  "category": "rugs-flooring",
+  "mainKeyword": "steam mop",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-pet-hair-vacuums",
+  "category": "rugs-flooring",
+  "mainKeyword": "vacuum for pet hair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floor-lamps-with-shelves",
+  "category": "lighting",
+  "mainKeyword": "floor lamp with shelves",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-glass-table-lamps",
+  "category": "lighting",
+  "mainKeyword": "glass table lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-crystal-table-lamps",
+  "category": "lighting",
+  "mainKeyword": "crystal table lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-brass-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "brass floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-light-therapy-lamps",
+  "category": "lighting",
+  "mainKeyword": "light therapy lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lava-lamps",
+  "category": "lighting",
+  "mainKeyword": "lava lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-moon-lamps",
+  "category": "lighting",
+  "mainKeyword": "moon lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-puck-lights",
+  "category": "lighting",
+  "mainKeyword": "led puck lights",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-plug-in-pendant-lights",
+  "category": "lighting",
+  "mainKeyword": "plug in pendant light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wooden-table-lamps",
+  "category": "lighting",
+  "mainKeyword": "wood table lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-artificial-trees",
+  "category": "decor-styling",
+  "mainKeyword": "artificial fiddle leaf fig tree",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-artificial-flowers",
+  "category": "decor-styling",
+  "mainKeyword": "artificial flowers",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-pampas-grass",
+  "category": "decor-styling",
+  "mainKeyword": "dried pampas grass",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-mantel-clocks",
+  "category": "decor-styling",
+  "mainKeyword": "mantel clock",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-decorative-bowls",
+  "category": "decor-styling",
+  "mainKeyword": "decorative bowl",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-decorative-sculptures",
+  "category": "decor-styling",
+  "mainKeyword": "decorative sculpture statue",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tabletop-fountains",
+  "category": "decor-styling",
+  "mainKeyword": "tabletop water fountain",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-terrariums",
+  "category": "decor-styling",
+  "mainKeyword": "glass terrarium",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-picture-frames",
+  "category": "decor-styling",
+  "mainKeyword": "picture frame",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-decorative-throw-pillows",
+  "category": "decor-styling",
+  "mainKeyword": "decorative throw pillows",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-room-dividers",
+  "category": "decor-styling",
+  "mainKeyword": "room divider",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-linen-curtains",
+  "category": "decor-styling",
+  "mainKeyword": "linen curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-velvet-curtains",
+  "category": "decor-styling",
+  "mainKeyword": "velvet curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-roman-shades",
+  "category": "decor-styling",
+  "mainKeyword": "roman shades",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bamboo-blinds",
+  "category": "decor-styling",
+  "mainKeyword": "bamboo blinds",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reclining-loveseats",
+  "category": "sofas-seating",
+  "mainKeyword": "reclining loveseat",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-home-theater-seating",
+  "category": "sofas-seating",
+  "mainKeyword": "home theater seating",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-glider-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "glider chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-armless-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "armless chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-zero-gravity-recliners",
+  "category": "sofas-seating",
+  "mainKeyword": "zero gravity recliner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-swivel-rocker-recliners",
+  "category": "sofas-seating",
+  "mainKeyword": "swivel rocker recliner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-leather-recliners",
+  "category": "sofas-seating",
+  "mainKeyword": "leather recliner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-u-shaped-sectionals",
+  "category": "sofas-seating",
+  "mainKeyword": "u shaped sectional",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-chair-and-a-half",
+  "category": "sofas-seating",
+  "mainKeyword": "chair and a half",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-accent-chairs-with-ottomans",
+  "category": "sofas-seating",
+  "mainKeyword": "accent chair with ottoman",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-9x12-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "9x12 area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-8x10-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "8x10 area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floral-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "floral rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-vintage-style-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "vintage style rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-chenille-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "chenille rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-distressed-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "distressed rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-black-and-white-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "black and white rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-upholstery-cleaners",
+  "category": "rugs-flooring",
+  "mainKeyword": "upholstery cleaner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lint-rollers-for-furniture",
+  "category": "rugs-flooring",
+  "mainKeyword": "lint roller for furniture",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-handheld-vacuums",
+  "category": "rugs-flooring",
+  "mainKeyword": "handheld vacuum",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-color-changing-light-bulbs",
+  "category": "lighting",
+  "mainKeyword": "color changing light bulb",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-daylight-bulbs",
+  "category": "lighting",
+  "mainKeyword": "daylight bulb",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-high-cri-bulbs",
+  "category": "lighting",
+  "mainKeyword": "high cri light bulb",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-indoor-motion-sensor-lights",
+  "category": "lighting",
+  "mainKeyword": "indoor motion sensor light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-swing-arm-wall-lamps",
+  "category": "lighting",
+  "mainKeyword": "swing arm wall lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-gooseneck-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "gooseneck floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-semi-flush-mount-lights",
+  "category": "lighting",
+  "mainKeyword": "semi flush mount light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-light-panels",
+  "category": "lighting",
+  "mainKeyword": "smart light panel",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lamp-timers",
+  "category": "lighting",
+  "mainKeyword": "lamp timer",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-neon-signs-for-rooms",
+  "category": "lighting",
+  "mainKeyword": "neon sign for room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-for-75-inch-tvs",
+  "category": "storage-media",
+  "mainKeyword": "tv stand for 75 inch tv",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-for-85-inch-tvs",
+  "category": "storage-media",
+  "mainKeyword": "tv stand for 85 inch tv",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-with-fireplace",
+  "category": "storage-media",
+  "mainKeyword": "tv stand with fireplace",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cable-management-boxes",
+  "category": "storage-media",
+  "mainKeyword": "cable management box",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-turntable-stands",
+  "category": "storage-media",
+  "mainKeyword": "turntable stand",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bluetooth-transmitters-for-tv",
+  "category": "storage-media",
+  "mainKeyword": "bluetooth transmitter for tv",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-soundbar-mounts",
+  "category": "storage-media",
+  "mainKeyword": "soundbar mount",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-board-game-storage",
+  "category": "storage-media",
+  "mainKeyword": "board game storage",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-etageres",
+  "category": "storage-media",
+  "mainKeyword": "etagere bookshelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-charging-stations-for-living-rooms",
+  "category": "storage-media",
+  "mainKeyword": "charging station",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lumbar-pillows",
+  "category": "decor-styling",
+  "mainKeyword": "lumbar pillow",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-weighted-blankets",
+  "category": "decor-styling",
+  "mainKeyword": "weighted blanket",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-chunky-knit-blankets",
+  "category": "decor-styling",
+  "mainKeyword": "chunky knit blanket",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-faux-olive-trees",
+  "category": "decor-styling",
+  "mainKeyword": "faux olive tree",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-faux-fiddle-leaf-fig-trees",
+  "category": "decor-styling",
+  "mainKeyword": "faux fiddle leaf fig tree",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wax-melt-warmers",
+  "category": "decor-styling",
+  "mainKeyword": "wax melt warmer",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-framed-art-prints",
+  "category": "decor-styling",
+  "mainKeyword": "framed art print",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-sculptures",
+  "category": "decor-styling",
+  "mainKeyword": "wall sculpture",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coasters",
+  "category": "decor-styling",
+  "mainKeyword": "coaster set",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-thermal-curtains",
+  "category": "decor-styling",
+  "mainKeyword": "thermal curtain",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-curtain-tie-backs",
+  "category": "decor-styling",
+  "mainKeyword": "curtain tie back",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-door-draft-stoppers",
+  "category": "decor-styling",
+  "mainKeyword": "door draft stopper",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-window-valances",
+  "category": "decor-styling",
+  "mainKeyword": "window valance",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-air-quality-monitors",
+  "category": "decor-styling",
+  "mainKeyword": "air quality monitor",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-for-65-inch-tvs",
+  "category": "storage-media",
+  "mainKeyword": "tv stand for 65 inch tv",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-speaker-wall-mounts",
+  "category": "storage-media",
+  "mainKeyword": "speaker wall mount",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-play-mats-for-living-rooms",
+  "category": "rugs-flooring",
+  "mainKeyword": "play mat for living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-pet-stairs-for-couches",
+  "category": "sofas-seating",
+  "mainKeyword": "pet stairs for couch",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-soundproof-curtains",
+  "category": "decor-styling",
+  "mainKeyword": "soundproof curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-heated-throw-blankets",
+  "category": "decor-styling",
+  "mainKeyword": "heated throw blanket",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cat-trees-that-look-like-furniture",
+  "category": "decor-styling",
+  "mainKeyword": "cat tree that looks like furniture",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sunburst-mirrors",
+  "category": "decor-styling",
+  "mainKeyword": "sunburst mirror",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sofas-for-cat-owners",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa for cat owners",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rugs-for-dog-owners",
+  "category": "rugs-flooring",
+  "mainKeyword": "rug for dog owners",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "note": "candidates are dog-themed doormats, not durable rugs for dog owners"
+ },
+ {
+  "slug": "best-recliners-for-tall-people",
+  "category": "sofas-seating",
+  "mainKeyword": "recliner for tall people",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rugs-for-high-traffic-areas",
+  "category": "rugs-flooring",
+  "mainKeyword": "high traffic area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-accent-chairs-for-small-spaces",
+  "category": "sofas-seating",
+  "mainKeyword": "accent chair for small spaces",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-5x7-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "5x7 area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-6x9-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "6x9 area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-glass-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "glass coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-marble-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "marble coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-for-55-inch-tvs",
+  "category": "storage-media",
+  "mainKeyword": "tv stand 55 inch",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wine-racks",
+  "category": "storage-media",
+  "mainKeyword": "wine rack freestanding",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bookcases-with-doors",
+  "category": "storage-media",
+  "mainKeyword": "bookcase with doors",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-units-for-living-rooms",
+  "category": "storage-media",
+  "mainKeyword": "wall unit entertainment center",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-shelf-brackets",
+  "category": "storage-media",
+  "mainKeyword": "wall shelf bracket",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-game-console-storage",
+  "category": "storage-media",
+  "mainKeyword": "game console organizer stand",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-home-hubs",
+  "category": "storage-media",
+  "mainKeyword": "smart home hub",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-boucle-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "boucle sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-velvet-accent-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "velvet accent chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-leather-accent-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "leather accent chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-leather-ottomans",
+  "category": "sofas-seating",
+  "mainKeyword": "leather ottoman",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-round-ottomans",
+  "category": "sofas-seating",
+  "mainKeyword": "round ottoman",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reading-nook-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "reading chair with ottoman",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-grommet-curtains",
+  "category": "decor-styling",
+  "mainKeyword": "grommet curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-pinch-pleat-curtains",
+  "category": "decor-styling",
+  "mainKeyword": "pinch pleat curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-curtain-liners",
+  "category": "decor-styling",
+  "mainKeyword": "blackout curtain liner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-window-curtains-for-living-room",
+  "category": "decor-styling",
+  "mainKeyword": "living room curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-arched-mirrors",
+  "category": "decor-styling",
+  "mainKeyword": "arched wall mirror",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-triptych-wall-art",
+  "category": "decor-styling",
+  "mainKeyword": "triptych wall art",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-oversized-wall-art",
+  "category": "decor-styling",
+  "mainKeyword": "oversized wall art",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-log-holders",
+  "category": "decor-styling",
+  "mainKeyword": "indoor firewood log holder",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-fireplace-tool-sets",
+  "category": "decor-styling",
+  "mainKeyword": "fireplace tool set",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-electric-fireplace-stoves",
+  "category": "decor-styling",
+  "mainKeyword": "electric fireplace stove",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-led-ceiling-lights",
+  "category": "lighting",
+  "mainKeyword": "led ceiling light fixture",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-under-cabinet-lights",
+  "category": "lighting",
+  "mainKeyword": "under cabinet light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-motorized-curtain-rods",
+  "category": "decor-styling",
+  "mainKeyword": "motorized curtain rod",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-c-shaped-side-tables",
+  "category": "storage-media",
+  "mainKeyword": "c shaped side table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sofas-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sofas-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sectionals-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "sectional sofa under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-recliners-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "recliner under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-recliners-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "recliner under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-accent-chairs-under-200",
+  "category": "sofas-seating",
+  "mainKeyword": "accent chair under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-accent-chairs-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "accent chair under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sleeper-sofas-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "sleeper sofa under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-area-rugs-under-100",
+  "category": "rugs-flooring",
+  "mainKeyword": "area rug under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-area-rugs-under-200",
+  "category": "rugs-flooring",
+  "mainKeyword": "area rug under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-tables-under-200",
+  "category": "storage-media",
+  "mainKeyword": "coffee table under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-console-tables-under-200",
+  "category": "storage-media",
+  "mainKeyword": "console table under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-under-200",
+  "category": "storage-media",
+  "mainKeyword": "tv stand under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bookshelves-under-100",
+  "category": "storage-media",
+  "mainKeyword": "bookshelf under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floor-lamps-under-100",
+  "category": "lighting",
+  "mainKeyword": "floor lamp under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-table-lamps-under-50",
+  "category": "lighting",
+  "mainKeyword": "table lamp under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-curtains-under-50",
+  "category": "decor-textiles",
+  "mainKeyword": "curtains under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-soundbars-under-200",
+  "category": "storage-media",
+  "mainKeyword": "soundbar under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-linen-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "linen sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-performance-fabric-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "performance fabric sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-corduroy-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "corduroy sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-track-arm-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "track arm sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-camelback-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "camelback sofa",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-tufted-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "tufted sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-apartment-size-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "apartment size sofa",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-deep-seat-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "deep seat sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-l-shaped-sectionals",
+  "category": "sofas-seating",
+  "mainKeyword": "l shaped sectional sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reversible-sectionals",
+  "category": "sofas-seating",
+  "mainKeyword": "reversible sectional sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-high-back-accent-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "high back accent chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-small-recliners",
+  "category": "sofas-seating",
+  "mainKeyword": "small recliner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rattan-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "rattan coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-travertine-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "travertine coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-live-edge-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "live edge coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-acrylic-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "acrylic coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-concrete-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "concrete coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ottoman-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "ottoman coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-drum-side-tables",
+  "category": "storage-media",
+  "mainKeyword": "drum side table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-4x6-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "4x6 area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-12x15-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "12x15 area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-scandinavian-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "scandinavian rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-southwestern-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "southwestern rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-oversized-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "oversized area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-extra-long-curtains",
+  "category": "decor-textiles",
+  "mainKeyword": "extra long curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-96-inch-curtains",
+  "category": "decor-textiles",
+  "mainKeyword": "96 inch curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tension-curtain-rods",
+  "category": "decor-textiles",
+  "mainKeyword": "tension curtain rod",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bay-window-curtain-rods",
+  "category": "decor-textiles",
+  "mainKeyword": "bay window curtain rod",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-stain-resistant-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "stain resistant rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-double-curtain-rods",
+  "category": "decor-textiles",
+  "mainKeyword": "double curtain rod",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "smart floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-ceiling-fans",
+  "category": "lighting",
+  "mainKeyword": "smart ceiling fan",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-led-light-bars",
+  "category": "lighting",
+  "mainKeyword": "led light bar",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-ceiling-fan-light-kits",
+  "category": "lighting",
+  "mainKeyword": "ceiling fan light kit",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-dusk-to-dawn-bulbs",
+  "category": "lighting",
+  "mainKeyword": "dusk to dawn light bulb",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-for-43-inch-tvs",
+  "category": "storage-media",
+  "mainKeyword": "tv stand for 43 inch tv",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-swivel-tv-stands",
+  "category": "storage-media",
+  "mainKeyword": "swivel tv stand",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-full-motion-tv-mounts",
+  "category": "storage-media",
+  "mainKeyword": "full motion tv mount",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-cabinets-with-doors",
+  "category": "storage-media",
+  "mainKeyword": "tv cabinet with doors",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-low-profile-tv-stands",
+  "category": "storage-media",
+  "mainKeyword": "low profile tv stand",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-leather-conditioners-for-sofas",
+  "category": "decor-textiles",
+  "mainKeyword": "leather sofa conditioner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-fabric-shavers",
+  "category": "decor-textiles",
+  "mainKeyword": "fabric shaver",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-fluted-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "fluted coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-arched-bookshelves",
+  "category": "storage-media",
+  "mainKeyword": "arched bookshelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sectionals-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "sectional sofa under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-loveseats-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "loveseat under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-accent-chairs-under-100",
+  "category": "sofas-seating",
+  "mainKeyword": "accent chair under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-recliners-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "recliner under 1000",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-ottomans-under-100",
+  "category": "sofas-seating",
+  "mainKeyword": "ottoman under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-side-tables-under-100",
+  "category": "storage-media",
+  "mainKeyword": "side table under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-tables-under-100",
+  "category": "storage-media",
+  "mainKeyword": "coffee table under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-under-100",
+  "category": "storage-media",
+  "mainKeyword": "tv stand under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bookshelves-under-200",
+  "category": "storage-media",
+  "mainKeyword": "bookshelf under 200",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-area-rugs-under-50",
+  "category": "rugs-flooring",
+  "mainKeyword": "area rug under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-curtains-under-100",
+  "category": "decor-textiles",
+  "mainKeyword": "curtains under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-art-under-50",
+  "category": "decor-textiles",
+  "mainKeyword": "wall art under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floor-lamps-under-50",
+  "category": "lighting",
+  "mainKeyword": "floor lamp under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-soundbars-under-100",
+  "category": "storage-media",
+  "mainKeyword": "soundbar under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-projectors-under-500",
+  "category": "storage-media",
+  "mainKeyword": "projector under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tvs-under-500",
+  "category": "storage-media",
+  "mainKeyword": "tv under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-massage-chairs-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "massage chair under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-electric-fireplaces-under-300",
+  "category": "decor-textiles",
+  "mainKeyword": "electric fireplace under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-low-profile-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "low profile sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-english-roll-arm-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "english roll arm sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-down-filled-sofas",
+  "category": "sofas-seating",
+  "mainKeyword": "down filled sofa",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sofas-with-storage",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa with storage",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-living-room-furniture-sets",
+  "category": "sofas-seating",
+  "mainKeyword": "living room furniture set",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sofa-and-loveseat-sets",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa and loveseat set",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cuddle-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "cuddle chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-oversized-ottomans",
+  "category": "sofas-seating",
+  "mainKeyword": "oversized ottoman",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tufted-ottomans",
+  "category": "sofas-seating",
+  "mainKeyword": "tufted ottoman",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-swivel-barrel-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "swivel barrel chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-table-sets",
+  "category": "storage-media",
+  "mainKeyword": "coffee table set",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-end-table-sets",
+  "category": "storage-media",
+  "mainKeyword": "end table set",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-mirrored-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "mirrored coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-pedestal-side-tables",
+  "category": "storage-media",
+  "mainKeyword": "pedestal side table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-waterfall-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "waterfall coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-10x14-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "10x14 area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-square-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "square area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-trellis-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "trellis rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-hooked-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "hooked rug",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-plush-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "plush area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tab-top-curtains",
+  "category": "decor-textiles",
+  "mainKeyword": "tab top curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wooden-curtain-rods",
+  "category": "decor-textiles",
+  "mainKeyword": "wooden curtain rod",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ceiling-curtain-tracks",
+  "category": "decor-textiles",
+  "mainKeyword": "ceiling curtain track",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-woven-wood-shades",
+  "category": "decor-textiles",
+  "mainKeyword": "woven wood shade",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-crystal-chandeliers",
+  "category": "lighting",
+  "mainKeyword": "crystal chandelier",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-drum-pendant-lights",
+  "category": "lighting",
+  "mainKeyword": "drum pendant light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-table-lamps",
+  "category": "lighting",
+  "mainKeyword": "smart table lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tiffany-table-lamps",
+  "category": "lighting",
+  "mainKeyword": "tiffany table lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-industrial-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "industrial floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tilting-tv-mounts",
+  "category": "storage-media",
+  "mainKeyword": "tilting tv wall mount",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ceiling-tv-mounts",
+  "category": "storage-media",
+  "mainKeyword": "ceiling tv mount",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-for-32-inch-tvs",
+  "category": "storage-media",
+  "mainKeyword": "tv stand for 32 inch tv",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-in-wall-speakers",
+  "category": "storage-media",
+  "mainKeyword": "in wall speaker",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-vinyl-record-cleaners",
+  "category": "storage-media",
+  "mainKeyword": "vinyl record cleaner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-hdmi-cables",
+  "category": "storage-media",
+  "mainKeyword": "hdmi cable",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-round-wall-mirrors",
+  "category": "decor-textiles",
+  "mainKeyword": "round wall mirror",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-planters",
+  "category": "decor-textiles",
+  "mainKeyword": "wall planter",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-dried-flower-arrangements",
+  "category": "decor-textiles",
+  "mainKeyword": "dried flower arrangement",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-picture-ledges",
+  "category": "decor-textiles",
+  "mainKeyword": "picture ledge shelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-fabric-protector-sprays",
+  "category": "decor-textiles",
+  "mainKeyword": "fabric protector spray",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wood-furniture-polish",
+  "category": "decor-textiles",
+  "mainKeyword": "wood furniture polish",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sleeper-sofa-mattresses",
+  "category": "sofas-seating",
+  "mainKeyword": "sleeper sofa mattress",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-faux-fur-throw-blankets",
+  "category": "decor-textiles",
+  "mainKeyword": "faux fur throw blanket",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-velvet-ottomans",
+  "category": "sofas-seating",
+  "mainKeyword": "velvet ottoman",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rotating-bookshelves",
+  "category": "storage-media",
+  "mainKeyword": "rotating bookshelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-leather-sectionals",
+  "category": "sofas-seating",
+  "mainKeyword": "leather sectional",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reclining-sectionals",
+  "category": "sofas-seating",
+  "mainKeyword": "reclining sectional",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-oversized-recliners",
+  "category": "sofas-seating",
+  "mainKeyword": "oversized recliner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-fainting-couches",
+  "category": "sofas-seating",
+  "mainKeyword": "fainting couch",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bergere-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "bergere chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wicker-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "wicker chair indoor",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-folding-chairs-for-guests",
+  "category": "sofas-seating",
+  "mainKeyword": "folding chair padded",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-chair-pads",
+  "category": "sofas-seating",
+  "mainKeyword": "chair pad",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-gaming-chairs-for-living-rooms",
+  "category": "sofas-seating",
+  "mainKeyword": "gaming chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-round-coffee-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "round coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-square-coffee-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "square coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-oval-coffee-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "oval coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-tables-with-storage",
+  "category": "sofas-seating",
+  "mainKeyword": "coffee table with storage",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-nesting-side-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "nesting side table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-narrow-side-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "narrow side table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tall-side-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "tall side table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-marble-side-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "marble side table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-gold-coffee-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "gold coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-black-coffee-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "black coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-white-coffee-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "white coffee table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-shoe-cabinets",
+  "category": "storage-media",
+  "mainKeyword": "shoe cabinet",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-entryway-benches",
+  "category": "storage-media",
+  "mainKeyword": "entryway bench",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coat-racks",
+  "category": "storage-media",
+  "mainKeyword": "coat rack",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-hall-trees",
+  "category": "storage-media",
+  "mainKeyword": "hall tree",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-key-holders",
+  "category": "storage-media",
+  "mainKeyword": "wall key holder",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-stackable-storage-bins",
+  "category": "storage-media",
+  "mainKeyword": "stackable storage bin",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-under-sofa-storage",
+  "category": "storage-media",
+  "mainKeyword": "under couch storage",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-shelf-dividers",
+  "category": "storage-media",
+  "mainKeyword": "shelf divider",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-tv-stands-for-small-spaces",
+  "category": "storage-media",
+  "mainKeyword": "small tv stand",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-projector-mounts",
+  "category": "storage-media",
+  "mainKeyword": "projector mount",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-projector-stands",
+  "category": "storage-media",
+  "mainKeyword": "projector stand",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-optical-audio-cables",
+  "category": "storage-media",
+  "mainKeyword": "optical audio cable",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cable-wall-plates",
+  "category": "storage-media",
+  "mainKeyword": "cable wall plate",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-screen-cleaners",
+  "category": "storage-media",
+  "mainKeyword": "tv screen cleaner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-speaker-isolation-pads",
+  "category": "storage-media",
+  "mainKeyword": "speaker isolation pad",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-dolby-atmos-soundbars",
+  "category": "storage-media",
+  "mainKeyword": "dolby atmos soundbar",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-white-noise-machines",
+  "category": "storage-media",
+  "mainKeyword": "white noise machine",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-thermostats",
+  "category": "storage-media",
+  "mainKeyword": "smart thermostat",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bladeless-fans",
+  "category": "lighting",
+  "mainKeyword": "bladeless fan",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-air-circulators",
+  "category": "lighting",
+  "mainKeyword": "air circulator fan",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-oil-filled-radiators",
+  "category": "lighting",
+  "mainKeyword": "oil filled radiator heater",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-pedestal-fans",
+  "category": "lighting",
+  "mainKeyword": "pedestal fan",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-clip-on-lamps",
+  "category": "lighting",
+  "mainKeyword": "clip on lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-desk-lamps-for-living-rooms",
+  "category": "lighting",
+  "mainKeyword": "desk lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rattan-pendant-lights",
+  "category": "lighting",
+  "mainKeyword": "rattan pendant light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-globe-pendant-lights",
+  "category": "lighting",
+  "mainKeyword": "globe pendant light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-linear-chandeliers",
+  "category": "lighting",
+  "mainKeyword": "linear chandelier",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sputnik-chandeliers",
+  "category": "lighting",
+  "mainKeyword": "sputnik chandelier",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lantern-pendant-lights",
+  "category": "lighting",
+  "mainKeyword": "lantern pendant light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-adjustable-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "adjustable floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-washer-lights",
+  "category": "lighting",
+  "mainKeyword": "wall washer light",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-3x5-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "3x5 area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-2x3-accent-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "2x3 accent rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rug-tape",
+  "category": "rugs-flooring",
+  "mainKeyword": "rug tape",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-indoor-doormats",
+  "category": "rugs-flooring",
+  "mainKeyword": "indoor doormat",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-entryway-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "entryway rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-blue-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "blue area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-gray-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "gray area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-beige-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "beige area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-green-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "green area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-red-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "red area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-pink-area-rugs",
+  "category": "rugs-flooring",
+  "mainKeyword": "pink area rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-carpet-rakes",
+  "category": "rugs-flooring",
+  "mainKeyword": "carpet rake",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-faux-monstera-plants",
+  "category": "decor-styling",
+  "mainKeyword": "faux monstera plant",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-faux-succulents",
+  "category": "decor-styling",
+  "mainKeyword": "faux succulent",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-faux-hanging-plants",
+  "category": "decor-styling",
+  "mainKeyword": "faux hanging plant",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-decorative-boxes",
+  "category": "decor-styling",
+  "mainKeyword": "decorative box",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-decals",
+  "category": "decor-styling",
+  "mainKeyword": "wall decal",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cuckoo-clocks",
+  "category": "decor-styling",
+  "mainKeyword": "cuckoo clock",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-decorative-globes",
+  "category": "decor-styling",
+  "mainKeyword": "decorative globe",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-shadow-boxes",
+  "category": "decor-styling",
+  "mainKeyword": "shadow box frame",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-letter-boards",
+  "category": "decor-styling",
+  "mainKeyword": "letter board",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-baskets",
+  "category": "decor-styling",
+  "mainKeyword": "wall basket decor",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-room-sprays",
+  "category": "decor-styling",
+  "mainKeyword": "room spray",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cooling-throw-blankets",
+  "category": "decor-textiles",
+  "mainKeyword": "cooling throw blanket",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-waffle-weave-throws",
+  "category": "decor-textiles",
+  "mainKeyword": "waffle weave throw",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sherpa-blankets",
+  "category": "decor-textiles",
+  "mainKeyword": "sherpa blanket",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-quilted-throws",
+  "category": "decor-textiles",
+  "mainKeyword": "quilted throw",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-velvet-throw-pillows",
+  "category": "decor-textiles",
+  "mainKeyword": "velvet throw pillow",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-bolster-pillows",
+  "category": "decor-textiles",
+  "mainKeyword": "bolster pillow",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-cable-management",
+  "category": "storage-media",
+  "mainKeyword": "budget cable management",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-record-storage",
+  "category": "storage-media",
+  "mainKeyword": "cheap record storage",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-arc-lamps",
+  "category": "lighting",
+  "mainKeyword": "affordable arc floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-smart-bulbs",
+  "category": "lighting",
+  "mainKeyword": "cheap smart bulb",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-ceiling-lights",
+  "category": "lighting",
+  "mainKeyword": "budget flush mount ceiling light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-wall-sconces",
+  "category": "lighting",
+  "mainKeyword": "cheap wall sconce",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-washable-rugs",
+  "category": "decor-textiles",
+  "mainKeyword": "cheap washable rug",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-throw-pillows",
+  "category": "decor-textiles",
+  "mainKeyword": "cheap throw pillow",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-faux-plants",
+  "category": "decor-textiles",
+  "mainKeyword": "cheap faux plant",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-planters",
+  "category": "decor-textiles",
+  "mainKeyword": "budget indoor planter",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-budget-laptop-tables",
+  "category": "sofas-seating",
+  "mainKeyword": "budget laptop tray table",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sectionals-under-2000",
+  "category": "sofas-seating",
+  "mainKeyword": "sectional sofa under 2000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sofas-under-2000",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa under 2000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-loveseats-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "loveseat under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-futons-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "futon sofa bed",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-accent-chairs-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "accent chair under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-swivel-chairs-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "swivel chair under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-rocking-chairs-under-200",
+  "category": "sofas-seating",
+  "mainKeyword": "rocking chair under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-chaise-lounges-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "chaise lounge under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-papasan-chairs-under-200",
+  "category": "sofas-seating",
+  "mainKeyword": "papasan chair under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-recliners-under-200",
+  "category": "sofas-seating",
+  "mainKeyword": "recliner under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-massage-chairs-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "massage chair under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-tables-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "coffee table under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lift-top-coffee-tables-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "lift top coffee table under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-nesting-tables-under-150",
+  "category": "sofas-seating",
+  "mainKeyword": "nesting table under 150",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-console-tables-under-100",
+  "category": "sofas-seating",
+  "mainKeyword": "console table under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ottomans-under-200",
+  "category": "sofas-seating",
+  "mainKeyword": "ottoman under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-under-300",
+  "category": "storage-media",
+  "mainKeyword": "tv stand under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-media-consoles-under-500",
+  "category": "storage-media",
+  "mainKeyword": "media console under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cube-storage-under-100",
+  "category": "storage-media",
+  "mainKeyword": "cube storage under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sideboards-under-500",
+  "category": "storage-media",
+  "mainKeyword": "sideboard buffet cabinet",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-wall-mounts-under-50",
+  "category": "storage-media",
+  "mainKeyword": "tv wall mount under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bar-carts-under-150",
+  "category": "storage-media",
+  "mainKeyword": "bar cart under 150",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-soundbars-under-300",
+  "category": "electronics",
+  "mainKeyword": "soundbar under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-soundbars-under-500",
+  "category": "electronics",
+  "mainKeyword": "soundbar under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-projectors-under-1000",
+  "category": "electronics",
+  "mainKeyword": "projector under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-projectors-under-200",
+  "category": "electronics",
+  "mainKeyword": "projector under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-subwoofers-under-300",
+  "category": "electronics",
+  "mainKeyword": "subwoofer under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bluetooth-speakers-under-100",
+  "category": "electronics",
+  "mainKeyword": "bluetooth speaker under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-air-purifiers-under-200",
+  "category": "electronics",
+  "mainKeyword": "air purifier under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-space-heaters-under-100",
+  "category": "electronics",
+  "mainKeyword": "space heater under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tower-fans-under-100",
+  "category": "electronics",
+  "mainKeyword": "tower fan under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-humidifiers-under-100",
+  "category": "electronics",
+  "mainKeyword": "humidifier under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-electric-fireplaces-under-500",
+  "category": "electronics",
+  "mainKeyword": "electric fireplace under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tvs-under-1000",
+  "category": "electronics",
+  "mainKeyword": "tv under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-floor-lamps-under-200",
+  "category": "lighting",
+  "mainKeyword": "floor lamp under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-table-lamps-under-100",
+  "category": "lighting",
+  "mainKeyword": "table lamp under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-chandeliers-under-300",
+  "category": "lighting",
+  "mainKeyword": "chandelier under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-area-rugs-under-300",
+  "category": "decor-textiles",
+  "mainKeyword": "area rug under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-mirrors-under-100",
+  "category": "decor-textiles",
+  "mainKeyword": "wall mirror under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-art-under-100",
+  "category": "decor-textiles",
+  "mainKeyword": "wall art under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-curtains-under-200",
+  "category": "decor-textiles",
+  "mainKeyword": "curtains under 200",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "note": "no on-topic curtain panels in candidates (rods, shower/closet curtains, string lights)"
+ },
+ {
+  "slug": "best-throw-blankets-under-50",
+  "category": "decor-textiles",
+  "mainKeyword": "throw blanket under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-throw-blankets-under-100",
+  "category": "decor-textiles",
+  "mainKeyword": "throw blanket under 100",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "note": "lineup duplicates best-throw-blankets-under-50"
+ },
+ {
+  "slug": "best-sofa-slipcovers",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa slipcover",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "note": "0 items survived the junk filter"
+ },
+ {
+  "slug": "best-recliner-slipcovers",
+  "category": "sofas-seating",
+  "mainKeyword": "recliner slipcover",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "note": "0 items survived the junk filter"
+ },
+ {
+  "slug": "best-bar-stools",
+  "category": "sofas-seating",
+  "mainKeyword": "bar stool",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-foot-massagers",
+  "category": "sofas-seating",
+  "mainKeyword": "foot massager",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cd-storage-racks",
+  "category": "storage-media",
+  "mainKeyword": "cd storage rack",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-small-desks-for-living-rooms",
+  "category": "storage-media",
+  "mainKeyword": "small desk for living room",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-star-projectors",
+  "category": "lighting",
+  "mainKeyword": "star projector",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-light-strips",
+  "category": "lighting",
+  "mainKeyword": "smart light strip",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cafe-curtains",
+  "category": "decor-textiles",
+  "mainKeyword": "cafe curtains",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-window-seat-cushions",
+  "category": "decor-textiles",
+  "mainKeyword": "window seat cushion",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-incense-holders",
+  "category": "decor-styling",
+  "mainKeyword": "incense holder",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-radiator-covers",
+  "category": "decor-styling",
+  "mainKeyword": "radiator cover",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "note": "only 1 on-topic item"
+ },
+ {
+  "slug": "best-fireplace-mantel-shelves",
+  "category": "decor-styling",
+  "mainKeyword": "fireplace mantel shelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-dog-beds-that-look-like-furniture",
+  "category": "decor-styling",
+  "mainKeyword": "dog bed furniture",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "note": "0 items survived the junk filter"
+ },
+ {
+  "slug": "best-baby-gates-for-living-rooms",
+  "category": "decor-styling",
+  "mainKeyword": "baby gate",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-furniture-corner-guards",
+  "category": "decor-styling",
+  "mainKeyword": "furniture corner guard",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-furniture-risers",
+  "category": "decor-styling",
+  "mainKeyword": "furniture riser",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "note": "only 2 on-topic items"
+ },
+ {
+  "slug": "best-ceiling-medallions",
+  "category": "decor-styling",
+  "mainKeyword": "ceiling medallion",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-fish-tanks-for-living-rooms",
+  "category": "decor-styling",
+  "mainKeyword": "fish tank aquarium",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-displays",
+  "category": "electronics",
+  "mainKeyword": "smart display",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wifi-extenders",
+  "category": "electronics",
+  "mainKeyword": "wifi extender",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-karaoke-machines",
+  "category": "electronics",
+  "mainKeyword": "karaoke machine",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-indoor-security-cameras",
+  "category": "electronics",
+  "mainKeyword": "indoor security camera",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cd-players",
+  "category": "electronics",
+  "mainKeyword": "cd player",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-evaporative-coolers",
+  "category": "electronics",
+  "mainKeyword": "evaporative cooler",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-portable-air-conditioners",
+  "category": "electronics",
+  "mainKeyword": "portable air conditioner",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wall-mounted-fans",
+  "category": "electronics",
+  "mainKeyword": "wall mounted fan",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-stands-with-mounts",
+  "category": "storage-media",
+  "mainKeyword": "tv stand with mount",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ceiling-fan-remotes",
+  "category": "lighting",
+  "mainKeyword": "ceiling fan remote",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "note": "candidate pool is mostly whole ceiling fans, too few remote kits"
+ },
+ {
+  "slug": "best-decorative-switch-plates",
+  "category": "lighting",
+  "mainKeyword": "decorative switch plate",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-umbrella-stands",
+  "category": "decor-styling",
+  "mainKeyword": "umbrella stand",
+  "title": "",
+  "asins": [],
+  "status": "skip",
+  "note": "candidates are outdoor patio umbrella bases, not indoor umbrella stands"
+ },
+ {
+  "slug": "best-self-watering-planters",
+  "category": "decor-styling",
+  "mainKeyword": "self watering planter indoor",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-window-insulation-kits",
+  "category": "decor-textiles",
+  "mainKeyword": "window insulation kit",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-boot-trays",
+  "category": "decor-styling",
+  "mainKeyword": "boot tray",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ }
 ]

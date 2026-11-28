@@ -65,3 +65,50 @@
 - Guides mix designer lounge chairs, recliners, chaises and comfy budget accent chairs; some call out sleeper chaises.
 - Splits: bedroom vs living room, all-day lounging, movie marathons, lumbar support.
 - We add the boneless vs framed tradeoff, seat-depth honesty and low-seat standing difficulty.
+
+## best-glider-chairs
+- Top guides are nursery-led: comfort, cushioning and backrest support come first, then size for the room.
+- Picks split into classic wood-frame glider with ottoman, swivel glider recliner and budget rocker.
+- Safety mentions center on flammability compliance and low-emission certifications.
+- Several lists are dated; freshness and clear dimensions are weak spots.
+- Gap: glider clearance behind the chair, hoop versus rail glide mechanics, and who should skip a glider for a plain rocker.
+
+## best-armless-chairs
+- Guides frame armless chairs as slim seats for small rooms, dens, dining and vanity use.
+- Often cited benefits: tucks under a desk or table, fewer crumb nooks, easier to rearrange.
+- Materials mentioned: velvet, leather, linen; swivel versions pitched for home offices.
+- Some "best armless chair" lists are really desk chairs, so category intent is mixed.
+- Gap: honest seat width and depth, caster-on-floor warnings, and when arms are better for long sitting.
+
+## best-chair-and-a-half
+- Guides define a chair and a half as roughly 50 percent wider than a chair, with room for curling up or sharing.
+- Selection criteria: seat depth, back height, cushion and fill quality, frame durability, solid wood frames for stability.
+- Small-space advice: look under about 50 in of width and check seat height for getting up.
+- Picks split by sleek accent, deep lounger, reading chair and recliner styles.
+- Gap: honest width versus seat width, doorway path and whether the ottoman is included.
+
+## best-accent-chairs-with-ottomans
+- Editorial roundups stress the ottoman as footrest, extra seat or coffee table, and note not every accent chair includes one.
+- Styles surfaced: tufted, barrel, Eames-style lounger, swivel, chenille and faux leather sets.
+- Retail pages dominate results; independent comparisons are sparse.
+- Guides lean on style first, dimensions second.
+- Gap: ottoman height versus seat height, honest chair footprint with the ottoman out, and whether the ottoman is movable.
+
+## best-accent-chairs-under-200
+- Roundups split picks by style (mid-century, barrel, swivel, PU leather) and warn that some listings sell a pair, so check what the price covers.
+- Comfort, lumbar pillows and small-space fit lead the advice; many pages quote ratings and sale prices.
+- Gap: seat height and depth numbers, frame wording, and PU peeling in year three.
+
+## best-accent-chairs-under-300
+- Guides at this cap lean on small-space and designer-look framing, with chenille, boucle and linen fabrics.
+- Spring and foam construction is rarely explained.
+- Gap: what the extra budget buys over the lower cap (pocket coils, solid frame, size) and pair-versus-single listing traps.
+
+## best-high-back-accent-chairs
+- Roundups tie high backs to comfort, advising deeper seats, proper arms and neck support; named picks span wingbacks and mid-century shapes.
+- Seat depth, arm height and back support are the buying checks; Houzz-style listings dominate results.
+- Gap: back height versus seat dimensions, wing shape and head support, and boucle and sherpa fabric care.
+
+## best-accent-chairs-under-500
+- Roundups show editor lists of minimalist, small-space and swivel chairs; Emily Henderson notes cheaper chairs repeat the same silhouettes.
+- We add pocket coils vs foam, stated seat dimensions, pair vs single and swivel base wear.
