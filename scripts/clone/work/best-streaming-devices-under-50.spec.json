@@ -1,0 +1,650 @@
+{
+ "guideSlug": "best-streaming-devices-under-50",
+ "categorySlug": "electronics",
+ "mainKeyword": "streaming devices under 50",
+ "guideTitle": "Best Streaming Devices Under $50 (2026)",
+ "metaTitle": "Best Streaming Devices Under $50 (2026)",
+ "metaDescription": "Seven streaming devices under $50 compared: Fire TV 4K Max, Roku sticks and Express players, with HDR formats, Wi-Fi, remotes and what the extra money buys.",
+ "lastUpdated": "2026-11-29",
+ "readTime": "14 min",
+ "expertTake": "The Fire TV Stick 4K Max is our top pick because it brings Wi-Fi 6E and the newest Fire TV software into the price cap, which is the best long-term bet here. The Roku Streaming Stick 4K with Dolby Vision is the pick for anyone who wants a neutral, simple interface. Anyone with a basic HD television should skip the 4K models and buy the cheapest HD stick.",
+ "introParagraphs": [
+  "Under this cap, nearly every option comes from one of two platforms, so the real choice is the interface, the video formats and the Wi-Fi hardware. A new stick can make an older smart TV feel fast again, but a basic HD television gains nothing from 4K.",
+  "This guide compares seven devices on resolution, HDR formats, Wi-Fi, remote type and interface. Prices move, and the cap reflects listing prices when the guide was updated, so check the current price before you buy."
+ ],
+ "products": [
+  {
+   "id": "B0BP9SNVH9",
+   "badge": "Best Overall",
+   "name": "Amazon Fire TV Stick 4K Max, Wi-Fi 6E, AI-powered Fire TV Search, newest model",
+   "specs": [
+    "4K Max",
+    "Wi-Fi 6E",
+    "AI search",
+    "Newest model"
+   ],
+   "specList": [
+    {
+     "label": "Resolution",
+     "value": "4K streaming"
+    },
+    {
+     "label": "Wi-Fi",
+     "value": "Wi-Fi 6E"
+    },
+    {
+     "label": "Search",
+     "value": "AI-powered Fire TV Search"
+    },
+    {
+     "label": "Software",
+     "value": "Newest Fire TV experience, 2026"
+    },
+    {
+     "label": "Content",
+     "value": "Free and live TV included in the interface"
+    }
+   ],
+   "description": "The Fire TV Stick 4K Max is the most advanced device in this lineup, with support for Wi-Fi 6E, AI-powered search and what the listing calls the biggest Fire TV update of 2026, with a new design. Wi-Fi 6E adds the 6 GHz band, which is less crowded than the older bands and helps with a busy home network, provided your router supports it. It is the device with the most headroom.\n\nThe tradeoff is the interface. Fire TV promotes Amazon content on its home screen, and some owners dislike the amount of advertising and sponsored rows. A 4K Max also needs a 4K TV to be worthwhile. Compared with the Roku Streaming Stick 4K, it has newer Wi-Fi hardware but a busier home page. Compared with the Roku Express, it has far more capability for a modest step in price tier.\n\nPlug it into the HDMI port and the power supply, and place it with the included extender if the port is tight. Sign in with your Amazon account to get your apps. It suits a household with a 4K TV, a good router and Alexa voice habits.",
+   "bestFor": "Households with a 4K TV and a modern router that want the newest hardware.",
+   "pros": [
+    "Wi-Fi 6E support for busy networks",
+    "AI-powered search across apps",
+    "Newest Fire TV software and design",
+    "Alexa voice remote"
+   ],
+   "cons": [
+    "Busy home screen with Amazon promotion",
+    "Needs a 4K TV to justify it",
+    "Wi-Fi 6E needs a compatible router"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0BP9SNVH9?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31UcA8Wb1BL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B09BKCDXZC",
+   "badge": "Best Dolby Vision Stick",
+   "name": "Roku Streaming Stick 4K with Voice Remote, HDR10+ and Dolby Vision, compact",
+   "specs": [
+    "4K",
+    "HDR10+",
+    "Dolby Vision",
+    "Voice remote"
+   ],
+   "specList": [
+    {
+     "label": "Resolution",
+     "value": "4K"
+    },
+    {
+     "label": "HDR",
+     "value": "HDR10+ and Dolby Vision"
+    },
+    {
+     "label": "Remote",
+     "value": "Roku Voice Remote"
+    },
+    {
+     "label": "Form",
+     "value": "Compact stick"
+    },
+    {
+     "label": "Platform",
+     "value": "Roku"
+    }
+   ],
+   "description": "The Roku Streaming Stick 4K is a compact stick with a voice remote and support for both HDR10+ and Dolby Vision, the two dynamic HDR formats that matter. Supporting both means it will pass the best picture format your TV understands, whichever it is. Roku's interface is a simple grid of apps with few distractions, and it is not tied to a retailer.\n\nThe tradeoff is that Roku's own channel and ad features still appear on the home screen, and the device lacks the newest Wi-Fi. HDR only helps if your TV supports it and your content carries it. Compared with the Fire TV Stick 4K Max, it has older Wi-Fi but a plainer interface. Compared with the Roku Streaming Stick Plus, it adds Dolby Vision for the same size.\n\nPlug it in, set it to your TV's native resolution and check the HDMI settings for HDR. It suits a household that wants a neutral platform and a 4K TV with Dolby Vision or HDR10+.",
+   "bestFor": "4K TVs that support Dolby Vision or HDR10+ and a neutral, simple interface.",
+   "pros": [
+    "Supports both HDR10+ and Dolby Vision",
+    "Simple app grid interface",
+    "Compact stick with voice remote",
+    "Platform is not tied to a retailer"
+   ],
+   "cons": [
+    "No newest Wi-Fi hardware",
+    "Home screen still has ads and promoted channels",
+    "HDR needs a compatible TV"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B09BKCDXZC?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51wGoPn3UDL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B09X5DL9S5",
+   "badge": "Best Hidden Design",
+   "name": "Roku Streaming Stick 4K, HDR and Dolby Vision, long-range Wi-Fi, hides behind your TV",
+   "specs": [
+    "4K",
+    "Dolby Vision",
+    "Long-range Wi-Fi",
+    "Hides behind TV"
+   ],
+   "specList": [
+    {
+     "label": "Resolution",
+     "value": "4K"
+    },
+    {
+     "label": "HDR",
+     "value": "HDR and Dolby Vision"
+    },
+    {
+     "label": "Wi-Fi",
+     "value": "Long-range Wi-Fi"
+    },
+    {
+     "label": "Startup",
+     "value": "Super-fast startup per the listing"
+    },
+    {
+     "label": "Design",
+     "value": "Plugs in and hides behind the TV"
+    }
+   ],
+   "description": "This Roku Streaming Stick 4K listing describes an all-new design that plugs in and hides behind the TV, with HDR and Dolby Vision support, long-range Wi-Fi and a super-fast startup. A hidden stick keeps the cabling tidy, and a long-range radio helps when the router is in another room. It is close to the other Roku Stick 4K but sold under a different listing.\n\nThe tradeoff is that the listing is less explicit about HDR10+, so check the format list before buying if your TV uses it. Startup speed is a maker claim. Compared with the previous Stick 4K entry, the two share most features, so decide on which listing gives you a better price. Compared with the Roku Express 4K, it has a voice remote and a better radio.\n\nPlace it with the extender if the HDMI port is tight, and keep the remote in line of sight or pair it as the RF remote. It suits a wall-mounted TV where nothing may dangle.",
+   "bestFor": "Wall-mounted TVs and tidy rooms where the stick must hide.",
+   "pros": [
+    "Hides behind the TV",
+    "Long-range Wi-Fi radio",
+    "HDR and Dolby Vision",
+    "Voice remote included"
+   ],
+   "cons": [
+    "HDR10+ not clearly listed",
+    "Startup speed is a maker claim",
+    "Overlaps with the other Stick 4K"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B09X5DL9S5?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31WrkBfCetL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DXY833HV",
+   "badge": "Best Mid-Tier 4K",
+   "name": "Roku Streaming Stick Plus with Voice Remote, 4K and HDR10+, compact",
+   "specs": [
+    "4K",
+    "HDR10+",
+    "Voice remote",
+    "Compact"
+   ],
+   "specList": [
+    {
+     "label": "Resolution",
+     "value": "4K"
+    },
+    {
+     "label": "HDR",
+     "value": "HDR10+"
+    },
+    {
+     "label": "Remote",
+     "value": "Roku Voice Remote"
+    },
+    {
+     "label": "Form",
+     "value": "Compact stick"
+    },
+    {
+     "label": "Platform",
+     "value": "Roku"
+    }
+   ],
+   "description": "The Roku Streaming Stick Plus is a 4K stick with HDR10+ and a voice remote, one step below the Stick 4K because it lacks Dolby Vision. HDR10+ covers most modern TVs from Samsung and others, so the missing format matters only to Dolby Vision owners. It is the most sensible mid-tier pick for a standard 4K TV.\n\nThe tradeoff is that without Dolby Vision, an LG or Sony TV that prefers it will fall back to HDR10, which looks good but is less dynamic. Compared with the Roku Streaming Stick 4K, it is the same shape with fewer formats. Compared with the Roku Stick HD, it adds 4K and HDR10+ for little more.\n\nSet the display to match your TV and check the HDMI port supports 4K at full speed. It suits a 4K TV that uses HDR10+ or standard HDR10.",
+   "bestFor": "4K TVs that use HDR10+ or standard HDR10.",
+   "pros": [
+    "4K with HDR10+",
+    "Voice remote",
+    "Compact stick",
+    "Simple Roku interface"
+   ],
+   "cons": [
+    "No Dolby Vision",
+    "Not the newest Wi-Fi",
+    "Home screen has promoted rows"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0DXY833HV?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41sOibW0LbL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CWQ649LG",
+   "badge": "Best Box-Style 4K",
+   "name": "Roku Express 4K 2022 Streaming Media Player, HD, 4K and HDR, Roku Simple Remote with TV controls",
+   "specs": [
+    "HD/4K/HDR",
+    "Simple remote",
+    "Wireless streaming",
+    "Express"
+   ],
+   "specList": [
+    {
+     "label": "Resolution",
+     "value": "HD, 4K and HDR"
+    },
+    {
+     "label": "Remote",
+     "value": "Roku Simple Remote with TV controls"
+    },
+    {
+     "label": "Streaming",
+     "value": "Smooth wireless streaming"
+    },
+    {
+     "label": "Form",
+     "value": "Small media player"
+    },
+    {
+     "label": "Year",
+     "value": "2022 model"
+    }
+   ],
+   "description": "The Roku Express 4K is a small 2022 media player with HD, 4K and HDR output and a Roku Simple Remote that includes TV power and volume controls. It uses a plain remote without voice search, which reduces cost. The listing stresses smooth wireless streaming for most homes.\n\nThe tradeoff is that the Simple Remote has no voice, so searching for shows means typing with the on-screen keyboard. The device is a small box and not a stick, so it needs a place to sit near the TV and a cable. Compared with the Roku Streaming Stick Plus, it costs less but has the simpler remote. Compared with the Express HD, it adds 4K and HDR.\n\nConnect it with the included HDMI cable and place it where the remote can see it. It suits a household that does not need voice search and wants a cheaper 4K option.",
+   "bestFor": "Households that want cheap 4K without voice search.",
+   "pros": [
+    "4K and HDR output",
+    "Simple remote with TV controls",
+    "Small box with an HDMI cable",
+    "Lower price tier than the sticks"
+   ],
+   "cons": [
+    "No voice search on the remote",
+    "Needs a spot near the TV and a cable",
+    "2022 hardware"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0CWQ649LG?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41QKkYY0LjL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DXXYS4BJ",
+   "badge": "Best HD Stick",
+   "name": "Roku Streaming Stick HD with Voice Remote, compact HD streaming, long-range Wi-Fi",
+   "specs": [
+    "HD",
+    "Voice remote",
+    "Long-range Wi-Fi",
+    "Compact"
+   ],
+   "specList": [
+    {
+     "label": "Resolution",
+     "value": "HD"
+    },
+    {
+     "label": "Remote",
+     "value": "Roku Voice Remote"
+    },
+    {
+     "label": "Wi-Fi",
+     "value": "Long-range Wi-Fi"
+    },
+    {
+     "label": "Form",
+     "value": "Compact stick"
+    },
+    {
+     "label": "Platform",
+     "value": "Roku"
+    }
+   ],
+   "description": "The Roku Streaming Stick HD is a compact HD stick with a voice remote and long-range Wi-Fi, aimed at the many homes that still have an HD television. Choosing an HD device for an HD TV saves money, and the voice remote makes the interface easy. It is the most sensible buy for a bedroom or guest room set.\n\nThe tradeoff is that an HD stick does not output 4K or HDR, so it will be a poor fit if you later upgrade the TV. Compared with the Streaming Stick Plus, it gives up 4K and HDR10+. Compared with the Roku Express HD, it is a stick and has a voice remote.\n\nPlug it in, use the supplied power adapter and set your Wi-Fi. It suits a bedroom TV, a kitchen TV or a guest room TV.",
+   "bestFor": "HD televisions in bedrooms, kitchens and guest rooms.",
+   "pros": [
+    "Voice remote at a low tier",
+    "Long-range Wi-Fi",
+    "Compact stick design",
+    "Simple Roku interface"
+   ],
+   "cons": [
+    "No 4K or HDR",
+    "Dead end if you upgrade the TV",
+    "Home screen has promoted rows"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0DXXYS4BJ?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41e-agPzh7L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B07ZQH6YGY",
+   "badge": "Cheapest Option",
+   "name": "Roku Express HD Streaming Media Player, black, renewed",
+   "specs": [
+    "HD",
+    "Renewed",
+    "Easy setup",
+    "HDMI cable"
+   ],
+   "specList": [
+    {
+     "label": "Resolution",
+     "value": "HD"
+    },
+    {
+     "label": "Condition",
+     "value": "Renewed"
+    },
+    {
+     "label": "Setup",
+     "value": "Quick, plug into the TV with the HDMI cable"
+    },
+    {
+     "label": "Content",
+     "value": "Free, live and premium TV"
+    },
+    {
+     "label": "Form",
+     "value": "Small media player"
+    }
+   ],
+   "description": "The Roku Express HD is a small HD media player sold here as renewed, which the listing says streams free, live and premium TV and sets up quickly with the included HDMI cable. It is the cheapest way into Roku, and renewed means a refurbished unit rather than new stock. For a spare HD TV it is a practical pick.\n\nThe tradeoff is condition and age. A renewed device is a used or refurbished one, so check the seller's return terms, and the player is an older HD model without 4K. Compared with the Streaming Stick HD, it has a simpler remote and a box shape. Compared with the Express 4K, it lacks 4K and HDR.\n\nTest it as soon as it arrives and keep the packaging in case you need to return it. It suits a guest room TV or a second set that rarely gets used.",
+   "bestFor": "Spare HD TVs where the lowest price matters most.",
+   "pros": [
+    "Lowest price tier in the lineup",
+    "Quick plug-in setup",
+    "Includes an HDMI cable",
+    "Free, live and premium TV apps"
+   ],
+   "cons": [
+    "Renewed unit, so check the return terms",
+    "No 4K or HDR",
+    "Older hardware"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B07ZQH6YGY?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31QSXj-CPzL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Do you need 4K and HDR",
+   "explanation": "4K only helps if your TV is 4K, and HDR only helps if the TV supports the format. A basic HD television gets nothing from a 4K stick. If your TV is 4K, a 4K stick is worth the small step up, and if it supports Dolby Vision, pick a device that passes it, such as the Roku Streaming Stick 4K."
+  },
+  {
+   "criterion": "HDR formats",
+   "explanation": "HDR10 is the base format, HDR10+ is common on Samsung and Panasonic sets, and Dolby Vision is common on LG and Sony. A device that supports both HDR10+ and Dolby Vision, like the Roku Streaming Stick 4K, avoids a mismatch. The Roku Stick Plus supports HDR10+ only."
+  },
+  {
+   "criterion": "Wi-Fi hardware",
+   "explanation": "A stick lives behind a TV, where Wi-Fi is often weak. Wi-Fi 6E on the Fire TV Stick 4K Max uses the 6 GHz band and helps a crowded network if the router matches. Long-range radios on the Roku sticks help in distant rooms. If the signal is poor, a wired Ethernet adapter or a closer router is the true fix."
+  },
+  {
+   "criterion": "Remote and voice",
+   "explanation": "A voice remote lets you search by speaking, which saves a lot of typing. The Roku Express 4K uses a Simple Remote without voice. Remotes with TV power and volume buttons save a second remote. Check the batteries and the pairing method."
+  },
+  {
+   "criterion": "Interface and ads",
+   "explanation": "Every low-cost streamer earns revenue from the home screen. Fire TV promotes Amazon content, and Roku shows ads and free channels. Neither is neutral, but Roku's grid is plainer. If you care about a clean screen, test the home screen in a demo video before buying."
+  },
+  {
+   "criterion": "Stick versus box",
+   "explanation": "A stick plugs straight into the HDMI port and hides behind the TV, but can overheat in a cramped port or have weak Wi-Fi. A box like the Roku Express sits near the TV and needs a cable. Sticks suit wall-mounted TVs, and boxes suit stands."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Wi-Fi 6E",
+   "meaning": "A Wi-Fi standard that adds the 6 GHz band for less crowded, faster links when the router supports it.",
+   "watchFor": "Only the Fire TV Stick 4K Max lists it, and the router must match."
+  },
+  {
+   "spec": "Dolby Vision",
+   "meaning": "A dynamic HDR format that adjusts brightness scene by scene when the TV supports it.",
+   "watchFor": "The Roku Streaming Stick 4K lists it, while the Stick Plus does not."
+  },
+  {
+   "spec": "HDR10+",
+   "meaning": "An open dynamic HDR format used mainly on Samsung and Panasonic TVs.",
+   "watchFor": "The Roku Stick Plus lists it, so check your TV."
+  },
+  {
+   "spec": "Voice remote",
+   "meaning": "A remote with a microphone for spoken search and commands.",
+   "watchFor": "The Roku Express 4K uses a Simple Remote without voice."
+  },
+  {
+   "spec": "Renewed",
+   "meaning": "A refurbished product that has been inspected and resold, not new stock.",
+   "watchFor": "The Roku Express HD is renewed, so read the return policy."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Listing specifications",
+   "description": "We read each listing for resolution, HDR formats, Wi-Fi, remote and condition. We treated claims as claims. We did not run speed tests."
+  },
+  {
+   "title": "Platform balance",
+   "description": "The cap is crowded with Roku and Fire TV devices, so we picked one best from each tier. We left out sibling listings that duplicate a product. We kept a renewed device but flagged it."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We researched common complaints, such as weak Wi-Fi, ads on the home screen, HDR mismatches and sticks that overheat. We rewarded better radios and wider formats. The Fire TV 4K Max and Roku Stick 4K scored well."
+  },
+  {
+   "title": "TV fit",
+   "description": "We matched each device to the TV it suits: HD sets, standard 4K and Dolby Vision sets. A device that exceeds your TV wastes money. We noted stick and box shapes."
+  },
+  {
+   "title": "Price ordering",
+   "description": "Relative price tiers were used for ordering only, and every device was under the cap at listing time. Prices move, so verify before you buy. Scores are editorial."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By TV Type",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Dolby Vision 4K TV",
+      "Roku Streaming Stick 4K",
+      "HDR10+ and Dolby Vision."
+     ],
+     [
+      "HDR10+ 4K TV",
+      "Roku Streaming Stick Plus",
+      "HDR10+."
+     ],
+     [
+      "Newest hardware",
+      "Fire TV Stick 4K Max",
+      "Wi-Fi 6E."
+     ],
+     [
+      "HD TV",
+      "Roku Streaming Stick HD",
+      "HD with voice."
+     ],
+     [
+      "Spare HD TV",
+      "Roku Express HD renewed",
+      "Cheapest."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest spend",
+      "Roku Express HD renewed",
+      "Renewed."
+     ],
+     [
+      "Low spend",
+      "Roku Streaming Stick HD",
+      "HD with voice remote."
+     ],
+     [
+      "Middle spend",
+      "Roku Express 4K",
+      "4K, simple remote."
+     ],
+     [
+      "Upper-middle spend",
+      "Roku Streaming Stick Plus",
+      "4K, HDR10+."
+     ],
+     [
+      "Highest spend",
+      "Fire TV Stick 4K Max",
+      "Newest hardware."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Roku vs Fire TV",
+   "cards": [
+    {
+     "label": "Roku",
+     "text": "The Roku devices share a plain app grid. They suit people who want a neutral platform."
+    },
+    {
+     "label": "Fire TV",
+     "text": "The Fire TV Stick 4K Max has the newest hardware and Alexa. The home screen carries more Amazon promotion."
+    }
+   ],
+   "note": "Choose Roku for simplicity and Fire TV for hardware and Alexa."
+  },
+  {
+   "subheading": "By Room",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Main living room",
+      "Fire TV Stick 4K Max",
+      "Headroom."
+     ],
+     [
+      "Dolby Vision TV",
+      "Roku Streaming Stick 4K",
+      "Both formats."
+     ],
+     [
+      "Wall-mounted TV",
+      "Roku Stick 4K hidden design",
+      "Hides behind."
+     ],
+     [
+      "Bedroom",
+      "Roku Streaming Stick HD",
+      "HD, voice."
+     ],
+     [
+      "Guest room",
+      "Roku Express HD",
+      "Cheapest."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Weak Wi-Fi Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A long-range radio, Wi-Fi 6E if your router has it, or a wired Ethernet adapter. Move the router first."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Roku sticks list long-range Wi-Fi, and the Fire TV Stick 4K Max lists Wi-Fi 6E."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want Ethernet, a faster box or Dolby Atmos. Look above this cap."
+    },
+    {
+     "label": "Save if",
+     "text": "Your TV is HD or you want a spare device. The Roku Stick HD or Express HD is enough."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Update the software",
+   "interval": "Monthly",
+   "why": "Updates fix bugs and add features. Streaming apps stop working on old software."
+  },
+  {
+   "task": "Restart the device",
+   "interval": "Every few weeks",
+   "why": "A restart clears memory and fixes slowdowns. Unplugging for 30 seconds is enough."
+  },
+  {
+   "task": "Replace remote batteries",
+   "interval": "Yearly",
+   "why": "Weak batteries cause lag and missed presses. Keep spares."
+  },
+  {
+   "task": "Check HDMI and power",
+   "interval": "Each season",
+   "why": "Loose cables cause dropouts. Heat can build behind a TV."
+  },
+  {
+   "task": "Review account and privacy settings",
+   "interval": "Every 3 months",
+   "why": "Streaming platforms collect usage data. Review the settings."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need a 4K streaming device?",
+   "a": "Only if your TV is 4K. A 4K stick on an HD TV gains nothing. If you may upgrade later, a 4K stick is a safe buy."
+  },
+  {
+   "q": "Roku or Fire TV, which is better?",
+   "a": "Roku has a plainer interface. Fire TV has newer hardware and Alexa. Choose by interface preference and ecosystem."
+  },
+  {
+   "q": "Can I use a streaming device with an older TV?",
+   "a": "Yes, if the TV has an HDMI port. Match the device to the TV resolution."
+  },
+  {
+   "q": "What is the difference between HDR10+ and Dolby Vision?",
+   "a": "Both are dynamic HDR formats. Your TV must support the one the device sends. A device with both avoids a mismatch."
+  },
+  {
+   "q": "Will a renewed device work as well?",
+   "a": "It should, but check the return policy. Test it right away."
+  },
+  {
+   "q": "How do I fix buffering?",
+   "a": "Move the router closer, use an Ethernet adapter if offered or switch Wi-Fi bands. A weak signal is the usual cause."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/31UcA8Wb1BL._SL500_.jpg"
+}

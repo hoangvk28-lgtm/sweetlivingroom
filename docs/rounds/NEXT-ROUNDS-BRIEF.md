@@ -260,3 +260,26 @@ lineup-overlap: r19 pairs top out at 0.50, none above.
 ### Still to do
 - Push r17, r18 and r19 after the user approves, then IndexNow (scripts/indexnow.mjs).
 - Next wave: r20 rows in scripts/clone/plan-500.tsv.
+
+## RESUME 2026-11-29 (round 20) - committed locally, NOT pushed
+
+r20: 41 of 50 published, two Sonnet writers (A 20, B 23), zero writer skips.
+Skips in scripts/clone/skip-r20-coord.txt: 7 before writing (thin or poisoned pools:
+lamp-shades-under-30, universal-remotes-for-seniors, entertainment-centers-under-500,
+artificial-trees-under-200, string-lights-under-20, lounge-chairs-under-500,
+media-consoles-under-1000) and 2 after writing for lineup overlap
+(himalayan-salt-lamps-under-30 0.75, smart-light-bulbs-under-30 0.67; files in
+scripts/clone/work/_dropped). Registries hold 1109 guides.
+Gates: tsc 0, lint 0 errors, build Compiled successfully + Finished TypeScript,
+asset 404 clean, no dashes, dollar figures only the slugs' own caps.
+
+### Still to do
+- Push after the user approves, then `node scripts/indexnow.mjs --diff 0ba3253`.
+- Next wave: r21 rows in scripts/clone/plan-500.tsv.
+
+### Findings
+1. Sub-$30 tiers of small items (salt lamps, smart bulbs) copy the parent guide;
+   run lineup-overlap against the parent BEFORE writing.
+2. Writer B drafts landed at about 2,700 words; push the target to about 3,600.
+3. introParagraphs must not name a brand that starts a product name; "IPX7 ratings"
+   trips the rating regex (use the singular).

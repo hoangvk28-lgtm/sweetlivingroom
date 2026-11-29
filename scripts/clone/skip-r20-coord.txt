@@ -1,0 +1,9 @@
+best-lamp-shades-under-30: only 2 items in pool
+best-universal-remotes-for-seniors: only 3 items in pool
+best-entertainment-centers-under-500: cap 500 matched speakers watts and 500 piece puzzles
+best-artificial-trees-under-200: pool is Christmas trees
+best-string-lights-under-20: half the pool is flat LED strips, 20 matched 20ft and 20 count
+best-lounge-chairs-under-500: cap matched 500 lbs zero gravity chairs, copies under-200 tier
+best-media-consoles-under-1000: thin pool with a book, duplicates best-tv-stands-under-1000
+best-himalayan-salt-lamps-under-30: lineup overlap above 0.5 with parent guide, dropped after writing
+best-smart-light-bulbs-under-30: lineup overlap above 0.5 with parent guide, dropped after writing
