@@ -5941,5 +5941,405 @@
   "title": "",
   "asins": [],
   "status": "inprogress"
+ },
+ {
+  "slug": "best-sectionals-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "sectionals under 300",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-sectionals-under-1500",
+  "category": "sofas-seating",
+  "mainKeyword": "sectionals under 1500",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-loveseats-under-200",
+  "category": "sofas-seating",
+  "mainKeyword": "loveseats under 200",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-loveseats-under-800",
+  "category": "sofas-seating",
+  "mainKeyword": "loveseats under 800",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofas-for-dogs",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa for dog owners",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-couches-for-small-apartments",
+  "category": "sofas-seating",
+  "mainKeyword": "small apartment couch",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-sofas-for-short-people",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa for short people",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-sofas-for-heavy-people",
+  "category": "sofas-seating",
+  "mainKeyword": "heavy duty sofa",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-coffee-tables-under-50",
+  "category": "storage-media",
+  "mainKeyword": "coffee tables under 50",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-round-coffee-tables-under-300",
+  "category": "storage-media",
+  "mainKeyword": "round coffee tables under 300",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-lift-top-coffee-tables-under-150",
+  "category": "storage-media",
+  "mainKeyword": "lift top coffee tables under 150",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-lift-top-coffee-tables-under-500",
+  "category": "storage-media",
+  "mainKeyword": "lift top coffee tables under 500",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-japandi-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "japandi coffee table",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-boho-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "boho coffee table",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-industrial-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "industrial coffee table",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-rustic-coffee-tables",
+  "category": "storage-media",
+  "mainKeyword": "rustic coffee table",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-tvs-under-150",
+  "category": "electronics",
+  "mainKeyword": "tvs under 150",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-tvs-under-2000",
+  "category": "electronics",
+  "mainKeyword": "tvs under 2000",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-65-inch-tvs-under-500",
+  "category": "electronics",
+  "mainKeyword": "65 inch tvs under 500",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-65-inch-tvs-under-1000",
+  "category": "electronics",
+  "mainKeyword": "65 inch tvs under 1000",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-tvs-for-bright-rooms",
+  "category": "electronics",
+  "mainKeyword": "tv for bright room",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-tvs-for-gaming",
+  "category": "electronics",
+  "mainKeyword": "gaming tv",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-oled-tvs",
+  "category": "electronics",
+  "mainKeyword": "oled tv",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-qled-tvs",
+  "category": "electronics",
+  "mainKeyword": "qled tv",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-area-rugs-under-1000",
+  "category": "rugs-flooring",
+  "mainKeyword": "area rugs under 1000",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-8x10-area-rugs-under-150",
+  "category": "rugs-flooring",
+  "mainKeyword": "8x10 area rugs under 150",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-8x10-area-rugs-under-300",
+  "category": "rugs-flooring",
+  "mainKeyword": "8x10 area rugs under 300",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-9x12-area-rugs-under-300",
+  "category": "rugs-flooring",
+  "mainKeyword": "9x12 area rugs under 300",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-rugs-for-dining-rooms",
+  "category": "rugs-flooring",
+  "mainKeyword": "rug for under dining table",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-rugs-for-sectionals",
+  "category": "rugs-flooring",
+  "mainKeyword": "rug for sectional sofa",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-rugs-for-dogs",
+  "category": "rugs-flooring",
+  "mainKeyword": "dog friendly rug",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-rugs-for-cats",
+  "category": "rugs-flooring",
+  "mainKeyword": "cat friendly rug",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-floor-lamps-under-300",
+  "category": "lighting",
+  "mainKeyword": "floor lamps under 300",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-arc-floor-lamps-under-100",
+  "category": "lighting",
+  "mainKeyword": "arc floor lamps under 100",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-arc-floor-lamps-under-200",
+  "category": "lighting",
+  "mainKeyword": "arc floor lamps under 200",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-modern-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "modern floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-mid-century-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "mid century floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-boho-floor-lamps",
+  "category": "lighting",
+  "mainKeyword": "rattan floor lamp",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wall-mirrors-under-50",
+  "category": "decor-styling",
+  "mainKeyword": "wall mirrors under 50",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wall-mirrors-under-200",
+  "category": "decor-styling",
+  "mainKeyword": "wall mirrors under 200",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-floor-mirrors-under-200",
+  "category": "decor-styling",
+  "mainKeyword": "floor mirrors under 200",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-boho-wall-decor",
+  "category": "decor-styling",
+  "mainKeyword": "boho wall decor",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-farmhouse-wall-decor",
+  "category": "decor-styling",
+  "mainKeyword": "farmhouse wall decor",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-mid-century-wall-art",
+  "category": "decor-styling",
+  "mainKeyword": "mid century wall art",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-throw-pillows-under-30",
+  "category": "decor-textiles",
+  "mainKeyword": "throw pillows under 30",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-throw-blankets-under-30",
+  "category": "decor-textiles",
+  "mainKeyword": "throw blankets under 30",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-weighted-blankets-under-100",
+  "category": "decor-textiles",
+  "mainKeyword": "weighted blankets under 100",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-boho-throw-pillows",
+  "category": "decor-textiles",
+  "mainKeyword": "boho throw pillows",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-neutral-throw-pillows",
+  "category": "decor-textiles",
+  "mainKeyword": "neutral throw pillows",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-farmhouse-throw-pillows",
+  "category": "decor-textiles",
+  "mainKeyword": "farmhouse throw pillows",
+  "title": "",
+  "asins": [],
+  "status": "skip"
  }
 ]

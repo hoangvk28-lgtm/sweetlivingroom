@@ -1,0 +1,585 @@
+{
+ "guideSlug": "best-oled-tvs",
+ "categorySlug": "electronics",
+ "mainKeyword": "oled tv",
+ "guideTitle": "Best OLED TVs (2026)",
+ "metaTitle": "Best OLED TVs (2026)",
+ "metaDescription": "Six OLED TVs across sizes: QD-OLED, LG evo, Samsung and Roku, from 48 to 77 inches. Burn-in, brightness, viewing distance and who should skip OLED.",
+ "lastUpdated": "2026-11-21",
+ "readTime": "12 min",
+ "heroImage": "https://m.media-amazon.com/images/I/41tYZvdXG6L._SL500_.jpg",
+ "expertTake": "The Sony Bravia 8 II QD-OLED is our top pick because its listing leads with the brightest OLED the maker offers and a quantum dot panel for color. The Roku 55 inch Pro is the value pick for people who want OLED contrast at a lower tier. If your room is very sunny all day, skip OLED and choose a Mini-LED set.",
+ "introParagraphs": [
+  "OLED TVs light each pixel individually, so black is a pixel that is off. That gives contrast and motion clarity that backlit LCD sets cannot match, and it explains why OLED is the usual pick for film lovers and console players.",
+  "The tradeoffs are brightness over large areas, a small burn-in risk with static content and a higher cost. This guide compares OLED sets by size, panel generation and platform, and says plainly who should skip OLED altogether."
+ ],
+ "products": [
+  {
+   "id": "B0DYK7Y2YB",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "Sony 65in BRAVIA 8 II QD-OLED 4K Google TV, XR Processor",
+   "amazonUrl": "https://www.amazon.com/dp/B0DYK7Y2YB?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41tYZvdXG6L._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "65in QD-OLED",
+    "XR processor",
+    "Quantum dot",
+    "Google TV"
+   ],
+   "specList": [
+    {
+     "label": "Screen size",
+     "value": "65 in, 4K UHD"
+    },
+    {
+     "label": "Panel",
+     "value": "QD-OLED, quantum dot"
+    },
+    {
+     "label": "Brightness",
+     "value": "Maker's highest OLED brightness"
+    },
+    {
+     "label": "Processor",
+     "value": "Cognitive Processor XR"
+    },
+    {
+     "label": "Platform",
+     "value": "Google TV"
+    }
+   ],
+   "description": "The Sony Bravia 8 II is a 65 inch QD-OLED with over 8 million self-lit pixels, a quantum dot panel for wide color and what the maker calls its highest OLED brightness. It runs Google TV and Sony's XR processing, and the listing notes it as an Amazon-selected product.\n\nThe tradeoff is cost and care. It sits at the top tier of the guide, and like all OLED it carries a small burn-in risk with static content. Compared with the LG C6, the Sony uses a quantum dot OLED panel, which tends to give more saturated color, while the LG focuses on a brightness booster and gaming features. Compared with the Sony Bravia 6, it is the higher tier with the brighter panel.\n\nSony's processing is known for motion and upscaling, which helps with cable and older streams. Keep it away from direct sun and use the eco settings. It suits a living room that is used for films in the evening.",
+   "bestFor": "Film lovers who want the brightest OLED from Sony with quantum dot color.",
+   "pros": [
+    "Quantum dot OLED panel delivers wide, saturated color along with true blacks",
+    "Maker positions it as its highest OLED brightness, which helps with HDR highlights",
+    "XR processing is aimed at motion handling and upscaling lower-quality sources",
+    "Over 8 million self-lit pixels give per-pixel contrast and wide viewing angles"
+   ],
+   "cons": [
+    "Highest cost tier in the guide, which makes it a premium purchase",
+    "Small burn-in risk with static content such as news tickers or HUDs",
+    "Still less bright over large areas than the best Mini-LED sets in sunny rooms"
+   ]
+  },
+  {
+   "id": "B0GRK913T8",
+   "rank": 2,
+   "badge": "Best Large Screen",
+   "name": "LG 77in C6 OLED evo 4K Smart TV, Brightness Booster Pro, 120Hz",
+   "amazonUrl": "https://www.amazon.com/dp/B0GRK913T8?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41JH0Nw1IjL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "77in OLED evo",
+    "Brightness Booster Pro",
+    "120Hz",
+    "a11 AI"
+   ],
+   "specList": [
+    {
+     "label": "Screen size",
+     "value": "77 in, 4K UHD"
+    },
+    {
+     "label": "Panel",
+     "value": "OLED evo, Hyper Radiant"
+    },
+    {
+     "label": "Brightness",
+     "value": "Brightness Booster Pro, up to 3.2x brighter pixels"
+    },
+    {
+     "label": "Gaming",
+     "value": "120Hz native, VRR"
+    },
+    {
+     "label": "Processor",
+     "value": "a11 AI Processor"
+    }
+   ],
+   "description": "The LG C6 at 77 inches is an OLED evo with Hyper Radiant color technology and Brightness Booster Pro, which the maker says delivers up to 3.2 times brighter pixels. It has a 120Hz native refresh rate, VRR and the a11 AI processor with webOS.\n\nThe tradeoff is the size and the claim. A 77 inch screen needs a seating distance of 9 to 12 feet and a wall that can carry the weight, and the 3.2 times figure is a maker comparison against an earlier panel, not an absolute brightness. Compared with the Sony Bravia 8 II, the LG focuses on gaming features and brightness enhancement rather than quantum dot color. Compared with the Samsung S90H 55 inch, it is far larger.\n\nThe C6 is the most common choice for console gamers who want a big OLED. Plan on a wall mount rated for the weight or a stand with a wide base. It suits a large living room with space to sit back.",
+   "bestFor": "Large living rooms and console players who want a 77 inch OLED with 120Hz and VRR.",
+   "pros": [
+    "77 inch screen gives a cinematic feel in a large living room",
+    "Brightness Booster Pro is claimed to deliver up to 3.2 times brighter pixels",
+    "120Hz native refresh with VRR suits console and PC gaming on a big screen",
+    "webOS and the a11 AI processor give a quick, well-supported interface"
+   ],
+   "cons": [
+    "Needs a seating distance of 9 to 12 feet and a sturdy wall mount or stand",
+    "The 3.2 times brightness figure is a maker comparison, not an absolute number",
+    "Very high cost tier because of the size, which suits only a large room"
+   ]
+  },
+  {
+   "id": "B0HB8PKJG4",
+   "rank": 3,
+   "badge": "Best Mid-Tier Sony",
+   "name": "Sony 65in BRAVIA 6 OLED 4K Google TV with Gemini, Dolby Vision, Atmos",
+   "amazonUrl": "https://www.amazon.com/dp/B0HB8PKJG4?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41tA+E+SPOL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "65in OLED",
+    "Triluminos Pro",
+    "Gemini",
+    "Dolby Vision"
+   ],
+   "specList": [
+    {
+     "label": "Screen size",
+     "value": "65 in, 4K UHD"
+    },
+    {
+     "label": "Panel",
+     "value": "OLED, over 8 million self-lit pixels"
+    },
+    {
+     "label": "Color",
+     "value": "Triluminos Pro"
+    },
+    {
+     "label": "Platform",
+     "value": "Google TV with Gemini"
+    },
+    {
+     "label": "Audio and HDR",
+     "value": "Dolby Vision, Dolby Atmos"
+    }
+   ],
+   "description": "The Sony Bravia 6 is a 65 inch OLED with over 8 million self-lit pixels, Triluminos Pro color, Dolby Vision, Dolby Atmos and Google TV with Gemini voice assistance. It is the more affordable of the two Sony sets here.\n\nThe tradeoff is brightness. The Bravia 6 is a standard OLED rather than a QD-OLED, so highlights are less intense than on the Bravia 8 II. Compared with the LG C6, it offers Sony's color tuning and Gemini rather than a brightness booster. Compared with the Roku Pro, it is a larger and more refined set at a higher tier.\n\nSony's picture tuning is natural and film-friendly out of the box, which suits viewers who do not want to calibrate. A 65 inch screen suits a seating distance of 7 to 10 feet. It is the pick for a household that wants an accurate-looking OLED from a major brand.",
+   "bestFor": "Viewers who want natural-looking OLED color from a major brand without the top-tier cost.",
+   "pros": [
+    "Triluminos Pro color is tuned for natural, film-friendly skin tones out of the box",
+    "Over 8 million self-lit pixels deliver pure black and strong per-pixel contrast",
+    "Google TV with Gemini adds voice search and a wide range of apps",
+    "Dolby Vision and Dolby Atmos support cover the main premium formats"
+   ],
+   "cons": [
+    "Standard OLED has lower highlight brightness than the QD-OLED Bravia 8 II",
+    "Small burn-in risk with static content, as with all OLED panels",
+    "Higher cost tier than the Roku, so it is a considered purchase"
+   ]
+  },
+  {
+   "id": "B0GPYDMBYX",
+   "rank": 4,
+   "badge": "Best Samsung",
+   "name": "Samsung 55in S90H OLED 4K Smart TV, Glare Free, NQ4 AI Gen3",
+   "amazonUrl": "https://www.amazon.com/dp/B0GPYDMBYX?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41TllHtltkL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "55in OLED",
+    "Glare Free",
+    "NQ4 AI Gen3",
+    "Gaming pack"
+   ],
+   "specList": [
+    {
+     "label": "Screen size",
+     "value": "55 in, 4K UHD"
+    },
+    {
+     "label": "Panel",
+     "value": "OLED HDR+ with Glare Free"
+    },
+    {
+     "label": "Processor",
+     "value": "NQ4 AI Gen3, 128 neural networks"
+    },
+    {
+     "label": "Gaming",
+     "value": "Ultimate Gaming Pack"
+    },
+    {
+     "label": "Platform",
+     "value": "Samsung Vision AI"
+    }
+   ],
+   "description": "The Samsung S90H at 55 inches is an OLED with Glare Free treatment, the NQ4 AI Gen3 processor with 128 neural networks and an Ultimate Gaming Pack. Glare Free is Samsung's reflection-reducing finish, which is unusual for an OLED.\n\nThe tradeoff is that the Glare Free coating softens the black slightly compared with a glossy OLED, which is the price of reducing reflections. Compared with the LG C6, the Samsung leans on its anti-glare finish and AI processing rather than a brightness booster. Compared with the 77 inch LG, it is a far more compact set for a bedroom or small living room.\n\nThe 55 inch size suits a seating distance of 5 to 8 feet. It is the OLED to pick when the room has lamps or windows that would reflect in a glossy screen.",
+   "bestFor": "Smaller rooms and rooms with lamps or windows where an anti-glare OLED helps.",
+   "pros": [
+    "Glare Free treatment reduces reflections, which is rare in an OLED panel",
+    "NQ4 AI Gen3 processor upscales and tunes the picture with little setup",
+    "Ultimate Gaming Pack groups game mode and VRR options for console players",
+    "55 inch size fits a bedroom or a small living room comfortably"
+   ],
+   "cons": [
+    "Anti-glare finish slightly softens blacks compared with a glossy OLED",
+    "Small burn-in risk with static content, as with all OLED panels",
+    "Tizen home screen carries ads and recommendations that some find busy"
+   ]
+  },
+  {
+   "id": "B0GVW1M8JF",
+   "rank": 5,
+   "badge": "Best Value",
+   "name": "Roku 55in Pro Series 4K OLED Smart TV, 120Hz, Dolby Vision",
+   "amazonUrl": "https://www.amazon.com/dp/B0GVW1M8JF?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51l6ZnjQMSL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "55in OLED",
+    "120Hz",
+    "Dolby Vision",
+    "Roku TV"
+   ],
+   "specList": [
+    {
+     "label": "Screen size",
+     "value": "55 in, 4K UHD"
+    },
+    {
+     "label": "Panel",
+     "value": "OLED"
+    },
+    {
+     "label": "Refresh",
+     "value": "120Hz"
+    },
+    {
+     "label": "HDR",
+     "value": "Dolby Vision"
+    },
+    {
+     "label": "Platform",
+     "value": "RokuTV"
+    }
+   ],
+   "description": "The Roku Pro Series is a 55 inch 4K OLED with a 120Hz panel, Dolby Vision and the Roku TV platform in an ultra-thin design. It is the lowest-tier OLED in this guide and the simplest to use.\n\nThe tradeoff is that Roku is new to OLED, and the listing gives fewer technical details than the LG or Sony, such as brightness features or port counts. Compared with the Samsung S90H, it lacks a gaming pack and an anti-glare finish. Compared with the Sony Bravia 6, it is a lower tier with a simpler interface.\n\nRoku's interface is the easiest for a household of mixed ages. It suits a first OLED purchase where cost and ease of use matter. Check the full spec page for HDMI ports before you buy if you game.",
+   "bestFor": "First-time OLED buyers who want true blacks and a simple interface at the lowest tier.",
+   "pros": [
+    "Lowest cost tier in the guide for a real OLED panel with true blacks",
+    "120Hz panel and Dolby Vision cover motion and premium HDR formats",
+    "Roku interface is simple and quick for guests and older family members",
+    "Ultra-thin design looks good on a wall or a narrow media console"
+   ],
+   "cons": [
+    "Listing gives fewer details on brightness, gaming features and port counts",
+    "No stated anti-glare finish, so reflections are a risk in lit rooms",
+    "Roku home screen still carries sponsored tiles and ads"
+   ]
+  },
+  {
+   "id": "B0GS328KP1",
+   "rank": 6,
+   "badge": "Best Compact",
+   "name": "Samsung 48in S85H OLED 4K Smart TV, NQ4 AI Gen2, Premium Gaming Pack",
+   "amazonUrl": "https://www.amazon.com/dp/B0GS328KP1?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/419NRVOroML._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "48in OLED",
+    "NQ4 AI Gen2",
+    "OLED HDR",
+    "Gaming pack"
+   ],
+   "specList": [
+    {
+     "label": "Screen size",
+     "value": "48 in, 4K UHD"
+    },
+    {
+     "label": "Panel",
+     "value": "OLED HDR"
+    },
+    {
+     "label": "Processor",
+     "value": "NQ4 AI Gen2"
+    },
+    {
+     "label": "Gaming",
+     "value": "Premium Gaming Pack"
+    },
+    {
+     "label": "Platform",
+     "value": "Samsung Vision AI"
+    }
+   ],
+   "description": "The Samsung S85H is a 48 inch OLED with the NQ4 AI Gen2 processor, OLED HDR and a Premium Gaming Pack. At 48 inches it is the smallest OLED in the guide, and one of few OLEDs that fit a desk or a small bedroom.\n\nThe tradeoff is that a small OLED costs more per inch than a large one, and the NQ4 AI Gen2 is a step below the Gen3 in the S90H. Compared with the Samsung 55 inch, it is smaller and lacks the Glare Free finish. Compared with the Roku Pro, it has a gaming pack but a smaller screen.\n\nA 48 inch OLED is popular for desk gaming and bedrooms, where its contrast and fast response are an advantage. It suits a seating distance of 3 to 6 feet. It is the pick for a gamer or a small-room film lover who wants OLED in a compact size.",
+   "bestFor": "Desk gamers and small bedrooms that want OLED contrast at 48 inches.",
+   "pros": [
+    "48 inch size is one of the few OLED options that fits a desk or small room",
+    "Fast OLED response gives clean motion for close-range gaming sessions",
+    "Premium Gaming Pack groups game mode and VRR options for console players",
+    "OLED HDR with true blacks gives strong contrast in a dim bedroom"
+   ],
+   "cons": [
+    "Small OLEDs cost more per inch than large ones, which hurts value",
+    "NQ4 AI Gen2 processor is a generation below the one in the S90H",
+    "Small burn-in risk from static content, especially with desk use"
+   ]
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "OLED type and brightness",
+   "explanation": "Standard OLED, OLED evo and QD-OLED differ in peak brightness and color. QD-OLED, as on the Sony Bravia 8 II, adds a quantum dot layer for color. Brightness boosters, as on the LG, raise highlights. All are still less bright over large areas than Mini-LED, so judge by your room light."
+  },
+  {
+   "criterion": "Burn-in risk",
+   "explanation": "Burn-in is uneven wear from static images shown for many hours, such as a news ticker or a game HUD. Normal mixed viewing keeps the risk low, and all brands include protection features. Avoid leaving a static screen on all day."
+  },
+  {
+   "criterion": "Size and viewing distance",
+   "explanation": "A 48 inch screen suits a desk, a 55 inch screen suits 5 to 8 feet, a 65 inch screen suits 7 to 10 feet and a 77 inch screen suits 9 to 12 feet. Buyers often choose too small a set for the room. Measure your sofa distance first."
+  },
+  {
+   "criterion": "Gaming features",
+   "explanation": "A 120Hz native panel, VRR and ALLM matter to console players. The Samsung sets list a gaming pack and the LG lists 120Hz with VRR. Check the number of HDMI 2.1 ports on the full spec page, since the compact listings do not give it."
+  },
+  {
+   "criterion": "Platform and ads",
+   "explanation": "Google TV, webOS, Tizen and Roku each have strengths. All carry ads or recommendations. Roku is the simplest, webOS is the most polished and Google TV is the best for search. Choose the one your household already knows."
+  },
+  {
+   "criterion": "Screen finish",
+   "explanation": "Glossy OLEDs have the deepest blacks and reflect lamps. Anti-glare finishes, as on the Samsung S90H, reduce reflections at a small cost in contrast. Choose by how much light your room has in the evening."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "QD-OLED",
+   "meaning": "An OLED panel with a quantum dot layer for wider color. It is a different structure from white OLED.",
+   "watchFor": "The Sony Bravia 8 II is QD-OLED, but brightness figures are maker claims."
+  },
+  {
+   "spec": "OLED evo",
+   "meaning": "LG's brighter generation of OLED panel with self-lit pixels.",
+   "watchFor": "The LG C6 uses it with Brightness Booster Pro."
+  },
+  {
+   "spec": "Brightness Booster",
+   "meaning": "A processing and panel feature that raises highlight brightness.",
+   "watchFor": "The up to 3.2 times claim compares against an older panel, not a fixed number."
+  },
+  {
+   "spec": "Glare Free",
+   "meaning": "A screen coating that reduces reflections.",
+   "watchFor": "The Samsung S90H uses it, so blacks are slightly softer."
+  },
+  {
+   "spec": "Self-lit pixels",
+   "meaning": "Each pixel makes its own light, so black is a pixel that is off.",
+   "watchFor": "The Sony sets list over 8 million self-lit pixels, which is the 4K count."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Panel generation",
+   "description": "We compared standard OLED, OLED evo and QD-OLED and noted the brightness features each maker lists. The Sony Bravia 8 II and LG C6 lead on stated brightness. We treated every figure as a maker claim."
+  },
+  {
+   "title": "Size range",
+   "description": "We chose sizes from 48 to 77 inches so different rooms are served. We matched each to a typical viewing distance. We did not measure any set."
+  },
+  {
+   "title": "Gaming",
+   "description": "We checked stated refresh rates and gaming packs, such as the LG's 120Hz with VRR and the Samsung packs. The compact data does not list ports, so we flagged that gap."
+  },
+  {
+   "title": "Platform",
+   "description": "We compared Google TV, webOS, Tizen and Roku and noted ads on each. Owner feedback patterns shaped these notes. The Roku earned credit for simplicity."
+  },
+  {
+   "title": "Ownership",
+   "description": "We noted burn-in risk, anti-glare tradeoffs and cost per inch. We avoided claiming figures the listings do not state. Honest gaps are flagged in each review."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Room Size",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Desk or small bedroom",
+      "Samsung S85H 48in",
+      "Compact OLED"
+     ],
+     [
+      "Bedroom or small den",
+      "Samsung S90H or Roku 55in",
+      "55 inch sizes"
+     ],
+     [
+      "Standard living room",
+      "Sony Bravia 8 II or 6 65in",
+      "65 inch OLED"
+     ],
+     [
+      "Large living room",
+      "LG C6 77in",
+      "Big screen with 120Hz"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest relative price",
+      "Roku 55in Pro",
+      "Lowest tier OLED"
+     ],
+     [
+      "Low to mid tier",
+      "Samsung S85H or S90H 55in",
+      "Compact Samsung OLEDs"
+     ],
+     [
+      "Mid tier",
+      "Sony Bravia 6",
+      "65 inch with natural color"
+     ],
+     [
+      "Highest tier",
+      "Sony Bravia 8 II or LG C6 77in",
+      "Brightness or size"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "QD-OLED vs Standard OLED",
+   "cards": [
+    {
+     "label": "QD-OLED",
+     "text": "The Sony Bravia 8 II adds a quantum dot layer for wider color and higher peak brightness. It suits viewers who want the most vivid HDR."
+    },
+    {
+     "label": "Standard or evo OLED",
+     "text": "The LG, Sony Bravia 6, Samsung and Roku sets use conventional OLED panels. They cost less and still give true blacks."
+    }
+   ],
+   "note": "Pick QD-OLED for the most vivid HDR. Pick standard OLED for the same contrast at a lower tier."
+  },
+  {
+   "subheading": "By Use",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Films in a dark room",
+      "Sony Bravia 8 II or 6",
+      "Natural color and XR processing"
+     ],
+     [
+      "Console gaming",
+      "LG C6 or Samsung S90H",
+      "120Hz, VRR and gaming packs"
+     ],
+     [
+      "Lit room with lamps",
+      "Samsung S90H",
+      "Glare Free finish"
+     ],
+     [
+      "Simple family TV",
+      "Roku Pro",
+      "Easy interface"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For OLED Buyers Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A size that matches your viewing distance, a platform you like, 120Hz and VRR if you game, and a plan for burn-in: vary content and avoid static screens."
+    },
+    {
+     "label": "In this comparison",
+     "text": "All six are OLED. The differences are panel generation, brightness features, gaming packs and platform. No set removes the burn-in risk entirely."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want the brightest OLED, quantum dot color or a very large screen. The Sony Bravia 8 II and LG 77 inch are the premium options."
+    },
+    {
+     "label": "Save if",
+     "text": "You want OLED contrast in a dark room and are happy with a standard panel. The Roku and Samsung sets deliver that at lower tiers."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Let the compensation cycle run",
+   "interval": "As prompted",
+   "why": "OLED sets run a pixel refresh when in standby. Do not unplug the TV right after use."
+  },
+  {
+   "task": "Vary content",
+   "interval": "Ongoing",
+   "why": "Static images shown for hours cause uneven wear. Mix content and use the screen saver."
+  },
+  {
+   "task": "Dust the screen gently",
+   "interval": "Monthly",
+   "why": "Use a dry microfiber cloth and never spray liquid on the screen. Coatings scratch easily."
+  },
+  {
+   "task": "Update the software",
+   "interval": "Monthly",
+   "why": "Updates improve burn-in protection and app support. Turn on automatic updates if available."
+  },
+  {
+   "task": "Check wall mount bolts",
+   "interval": "Every 6 months",
+   "why": "Large OLEDs are heavy. Check that bolts are tight and the wall plate is level."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is burn-in a real problem?",
+   "a": "It is a risk, not a certainty. Static images for many hours cause it, and normal mixed viewing rarely does. Built-in protection features help."
+  },
+  {
+   "q": "Is OLED too dim for a bright room?",
+   "a": "OLED is generally less bright over large areas than Mini-LED. Newer panels with brightness boosters help, but very sunny rooms favor Mini-LED."
+  },
+  {
+   "q": "What is QD-OLED?",
+   "a": "An OLED with a quantum dot layer for wider color and higher peak brightness. The Sony Bravia 8 II uses it."
+  },
+  {
+   "q": "Which OLED size should I choose?",
+   "a": "Match your viewing distance: 48 inches for a desk, 55 for 5 to 8 feet, 65 for 7 to 10 feet and 77 for 9 to 12 feet."
+  },
+  {
+   "q": "Do I need a soundbar with an OLED?",
+   "a": "OLEDs are thin, so their speakers are modest. A soundbar is the most useful upgrade."
+  },
+  {
+   "q": "Is OLED worth the cost?",
+   "a": "For film lovers and console players in a dim room, yes. For a sunny room or a static-heavy use, a Mini-LED set is a better fit."
+  }
+ ],
+ "relatedGuides": []
+}
