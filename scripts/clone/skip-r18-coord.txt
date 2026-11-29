@@ -1,0 +1,4 @@
+best-waterproof-couch-blankets: compact holds 1 item
+best-chandeliers-under-500: compact is all replacement bulbs, cap 500 matches 500LM
+best-subwoofers-under-200: all 3 real home subs also in best-subwoofers-under-300 (overlap 1.00)
+best-av-receivers-under-1000: 3 of 4 shared with best-av-receivers (0.75), pool thin

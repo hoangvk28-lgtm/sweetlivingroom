@@ -1,0 +1,18 @@
+# projectors cluster (portable, short throw, ultra short throw, daytime)
+- Throw ratio is distance divided by image width; standard projectors sit 1.2 to 2 or more, short throw is roughly 0.4 to 1.0, ultra short throw (UST) is under about 0.4 and sits inches from the wall.
+- A UST for a 100 in image sits roughly a foot from the wall, so it fits on a low console below the screen; a short throw needs a few feet and often a ceiling or table mount.
+- Lumens are only comparable when labelled ANSI or ISO; unlabelled lumens and numbers like 8000 or 12000 are usually LED lamp marketing, not measured output.
+- Brightness rule of thumb: dark room 1000 to 1500 ANSI lumens is fine; a room with curtains drawn wants about 2000 to 3000; a bright daytime room wants 3000 plus and still looks washed out in direct sun.
+- An ambient light rejecting (ALR) screen helps a UST or short throw in a lit room far more than extra lumens; ALR screens work with the projector's angle, so a UST needs a UST specific screen.
+- Native resolution matters: "4K support" often means the projector accepts a 4K signal while the panel is 1080p or lower; native 1080p is the honest baseline, true 4K uses a 4K chip or pixel shifting.
+- Laser light sources last tens of thousands of hours and do not need lamp changes; lamp projectors need a replacement lamp and dim over time; LED is dim but long lived.
+- Contrast and black level in a lit room are limited by the room; projectors cannot show true black against a lit wall.
+- Built in apps: Netflix needs official certification (Netflix certified) to appear in the app; cheap projectors use Android with a dongle and may not play Netflix in HD.
+- Google TV and Roku TV built in are easier than unknown launchers; check for official Netflix and streaming support in the listing.
+- Autofocus and keystone correction fix the shape on a slanted surface but can soften the image; moving the projector to square it is better than heavy keystone.
+- Portable projectors are brighter than they look in pictures only in a dark room; battery models run about 2 to 3 hours and often fall in brightness on battery.
+- Fan noise and heat vary; small projectors run their fans loud, and UST units need ventilation space.
+- Speakers inside projectors are small; many buyers add a soundbar or speaker through Bluetooth or optical, and Bluetooth adds lag.
+- Input lag matters for games: under about 20 ms (at 1080p 60) feels fine; 4K or enhanced modes can lag; low input lag modes are a gaming selling point.
+- Screens: a white wall works for a first try; a painted wall or a proper screen sharpens colour and contrast; a UST needs a flat, rigid surface.
+- Placement: keep ventilation clear, avoid dusty rooms, and store the lens cap on after use.

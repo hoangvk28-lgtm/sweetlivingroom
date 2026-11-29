@@ -225,3 +225,23 @@ lineup-overlap: 4 pairs at or above 0.5, all pre-existing, none from round 9.
    trip neardup as NEAR against the parent slug, which is expected and fine.
 3. Round 9 cost about 200k agent tokens for 78 guides with zero web searches, in
    line with round 8.
+
+## RESUME 2026-11-29 (rounds 17 + 18) - committed locally, NOT pushed
+
+r17: 47 of 50 published (skips in scripts/clone/skip-r17-b.txt: jute-rugs-under-200,
+recliners-under-700, swivel-chairs-under-500). Lineup fixes: table-lamps-under-200,
+knitted-throw-blankets, sheer-curtains-under-50 reshuffled to 0.25 or below.
+r18: 46 of 50 published (skips in scripts/clone/skip-r18-coord.txt: waterproof-couch-blankets,
+chandeliers-under-500 before writing; subwoofers-under-200 and av-receivers-under-1000
+dropped after writing for 1.00 and 0.75 lineup overlap, files kept in scripts/clone/work/_dropped).
+Registries hold 1020 guides. Gates: tsc 0, lint 0 errors, build Compiled successfully +
+Finished TypeScript, asset 404 clean, no dashes, no stray dollar figures.
+
+### Still to do
+- Push after the user approves, then IndexNow (scripts/indexnow.mjs).
+- Next wave: r19 rows in scripts/clone/plan-500.tsv.
+
+### Findings
+1. Writers drafting at 3,000 land short; draft at about 3,300.
+2. A cap that matches a spec number (500 vs 500LM) poisons Stage A again.
+3. Thin budget tiers duplicate the next tier up; check overlap before writing, not after.

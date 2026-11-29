@@ -1,0 +1,628 @@
+{
+ "guideSlug": "best-portable-projectors",
+ "categorySlug": "electronics",
+ "mainKeyword": "portable projector",
+ "guideTitle": "Best Portable Projectors (2026)",
+ "metaTitle": "Best Portable Projectors (2026)",
+ "metaDescription": "Seven portable projectors compared by battery, resolution, built in apps and brightness claims, with notes on what 4K support and bright mean in small units.",
+ "lastUpdated": "2026-11-29",
+ "readTime": "15 min",
+ "expertTake": "The NEBULA Capsule 3 is our top pick because it states a 2.5 hour battery, a 1080p panel and Netflix certification, three claims most mini projectors cannot make. The Magcubic is the value pick for a bedroom or a kids room. Anyone who wants to watch in a bright room should skip portable projectors, because none of them is bright enough to compete with daylight.",
+ "introParagraphs": [
+  "A portable projector turns a bedroom wall, a backyard sheet or a camping trip into a screen. The best ones are small, run on a battery or a USB power bank and include a streaming system. The worst ones carry big claims about resolution and brightness on a very small light engine.",
+  "This guide compares units that state a resolution, an app system and a power method. Portable projectors are dim by nature, and we say so. Many listings quote support for a high resolution signal while the panel itself is lower. Listings change often, so confirm the native resolution and the streaming support on the page before you order."
+ ],
+ "products": [
+  {
+   "id": "B0CHW11C8H",
+   "badge": "Best Overall",
+   "name": "NEBULA Capsule 3 Portable Projector, 1080p, Google TV, 2.5 Hour Battery",
+   "specs": [
+    "1080p",
+    "2.5 hour battery",
+    "Google TV",
+    "Netflix certified"
+   ],
+   "specList": [
+    {
+     "label": "Resolution",
+     "value": "1080p"
+    },
+    {
+     "label": "Battery",
+     "value": "2.5 hours, stated"
+    },
+    {
+     "label": "System",
+     "value": "Google TV, Netflix certified"
+    },
+    {
+     "label": "Image size",
+     "value": "Up to 120 in"
+    },
+    {
+     "label": "Price position",
+     "value": "10th of 10 candidates"
+    }
+   ],
+   "description": "The Capsule 3 is a can sized projector with a 1080p image, a stated 2.5 hour battery and Google TV built in. The listing says it is Netflix certified, which means the app runs in the official way, not through a workaround. It is the most expensive of the ten candidates, and the money buys those certified features.\n\nA battery of 2.5 hours covers one long film, but it will not last two. Brightness is the usual limit, so plan on a dark room and a 60 to 80 inch image for the best picture. The listing offers images up to 120 inches, which is a size ceiling, not a recommendation. Compared with the Magcubic, it is brighter in feel, cleaner in colour and easier to use.\n\nThe small speaker is good for a bedroom, but a Bluetooth speaker helps in a larger room. Charge it before a trip and keep the lens cap on. Dust is the main enemy of a portable projector, so store it in a pouch.",
+   "bestFor": "Bedrooms, camping and patios that want a battery powered 1080p projector with certified apps.",
+   "pros": [
+    "A stated 2.5 hour battery covers a full film away from a socket",
+    "A 1080p image is a real baseline, not only a signal claim",
+    "Netflix certification means the app works as intended",
+    "Google TV gives access to the main streaming apps"
+   ],
+   "cons": [
+    "Most expensive of ten, and still too dim for a bright room",
+    "A 2.5 hour battery will not last two films in a row"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0CHW11C8H?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31zseHxGUTL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FQKGS5JF",
+   "badge": "Best Sound",
+   "name": "soundcore Nebula P1i Portable Projector with Flippable Speaker, 20W",
+   "specs": [
+    "Google TV",
+    "20W Dolby audio",
+    "Flippable speaker",
+    "Autofocus"
+   ],
+   "specList": [
+    {
+     "label": "System",
+     "value": "Google TV, Wi-Fi, Bluetooth"
+    },
+    {
+     "label": "Audio",
+     "value": "20 W, Dolby Audio"
+    },
+    {
+     "label": "Design",
+     "value": "Flippable speaker"
+    },
+    {
+     "label": "Focus",
+     "value": "Autofocus"
+    },
+    {
+     "label": "Price position",
+     "value": "9th of 10 candidates"
+    }
+   ],
+   "description": "Soundcore's P1i is built around its flippable speaker, rated at 20 watts with Dolby Audio. The listing adds Google TV, Wi-Fi, Bluetooth and autofocus. It is the second most expensive in the guide.\n\nThe speaker is the best in this group, so the P1i can stand alone as a sound source for a bedroom or small living room. The flippable design folds to protect the lens in a bag. As with the Capsule 3, the compact data does not list a native resolution or a brightness figure, so confirm both on the page.\n\nUse it on a shelf or table and angle it slightly up. Autofocus saves time, but a heavy keystone correction softens the picture, so square the projector when you can. Keep the vents clear, since a small fan clogs with dust.",
+   "bestFor": "Small rooms and trips where built in sound matters as much as the image.",
+   "pros": [
+    "A 20 W speaker with Dolby Audio is the best sound in this group",
+    "A flippable design protects the lens in a bag",
+    "Google TV and Bluetooth cover streaming and speakers",
+    "Autofocus speeds up setup"
+   ],
+   "cons": [
+    "The compact data lists no native resolution or brightness",
+    "Second most expensive here, and keystone correction softens the image"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0FQKGS5JF?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41eHWvcuNZL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0F8BN226N",
+   "badge": "Best USB C Powered",
+   "name": "Aurzen BOOM Air Google TV Portable Projector, USB C Powered, Off White",
+   "specs": [
+    "Google TV",
+    "USB-C powered",
+    "Wi-Fi",
+    "Bluetooth"
+   ],
+   "specList": [
+    {
+     "label": "System",
+     "value": "Google TV"
+    },
+    {
+     "label": "Power",
+     "value": "USB-C powered"
+    },
+    {
+     "label": "Wireless",
+     "value": "Wi-Fi and Bluetooth"
+    },
+    {
+     "label": "Colour",
+     "value": "Off white"
+    },
+    {
+     "label": "Price position",
+     "value": "8th of 10 candidates"
+    }
+   ],
+   "description": "Aurzen's BOOM Air is a small Google TV projector powered over USB-C. That means it runs from a power bank, a laptop charger or a car adapter, as long as the source supplies enough power. It is the third most expensive of the ten.\n\nUSB-C power is a real convenience on a trip. It also means no internal battery, so it needs a source to run. Compared with the Capsule 3, you give up the battery and the Netflix certification, but you keep Google TV and a lighter body.\n\nCheck the wattage your power bank delivers, since a weak bank can make the picture flicker or the unit restart. The compact data lists no resolution or brightness, so confirm them on the page. Keep it in a pouch and avoid sandy beaches.",
+   "bestFor": "Travellers and renters who want a light Google TV projector powered from a bank.",
+   "pros": [
+    "USB-C power lets it run from a bank or a travel charger",
+    "Google TV gives access to the main streaming apps",
+    "Light body travels easily in a bag",
+    "Wi-Fi and Bluetooth cover streaming and speakers"
+   ],
+   "cons": [
+    "No internal battery, so it needs a power source",
+    "The compact data lists no resolution or brightness"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0F8BN226N?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/318QMGqBKWL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GSQKP7RF",
+   "badge": "Best Roku Outdoor",
+   "name": "Aurzen Roku TV D1R air USB C Powered Smart Portable Outdoor Projector",
+   "specs": [
+    "Roku TV built in",
+    "USB-C powered",
+    "Outdoor use",
+    "Wi-Fi and Bluetooth"
+   ],
+   "specList": [
+    {
+     "label": "System",
+     "value": "Roku TV built in"
+    },
+    {
+     "label": "Power",
+     "value": "USB-C powered"
+    },
+    {
+     "label": "Use",
+     "value": "Portable and outdoor"
+    },
+    {
+     "label": "Wireless",
+     "value": "Wi-Fi and Bluetooth"
+    },
+    {
+     "label": "Price position",
+     "value": "6th of 10 candidates"
+    }
+   ],
+   "description": "The D1R air is a USB-C powered projector with Roku TV built in, sold for portable and outdoor use. Roku is a simple, familiar interface, which makes it friendly for a family. It sits in the middle of the price range.\n\nRoku TV means the main streaming apps are built in, so there is no stick to plug in. As with the BOOM Air, it needs a USB-C power source, since no battery is listed. The listing gives no resolution or brightness here, so confirm both on the page.\n\nIt suits a backyard film night with a power bank and a sheet. Use a flat white sheet and darken the yard. Keep it dry, because moisture gets into small vents.",
+   "bestFor": "Families that want a simple Roku interface for backyard and bedroom films.",
+   "pros": [
+    "Roku TV is simple for a family to use",
+    "USB-C power allows a power bank in the yard",
+    "Middle price position among ten candidates",
+    "Built in apps avoid a streaming stick"
+   ],
+   "cons": [
+    "No internal battery is listed, so a power bank is required",
+    "The compact data lists no resolution or brightness"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0GSQKP7RF?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/418sG9-Rv-L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H93MFZ34",
+   "badge": "Best Wi-Fi 6",
+   "name": "Philoent Mini Projector with WiFi 6 and Bluetooth 5.4, 180 Degree Rotation",
+   "specs": [
+    "Wi-Fi 6",
+    "Bluetooth 5.4",
+    "1080P/4K support",
+    "180 degree rotation"
+   ],
+   "specList": [
+    {
+     "label": "Wireless",
+     "value": "Wi-Fi 6, Bluetooth 5.4"
+    },
+    {
+     "label": "Resolution",
+     "value": "1080P, accepts 4K signal"
+    },
+    {
+     "label": "Design",
+     "value": "180 degree rotation"
+    },
+    {
+     "label": "Apps",
+     "value": "Built in apps"
+    },
+    {
+     "label": "Price position",
+     "value": "4th of 10 candidates"
+    }
+   ],
+   "description": "Philoent's mini projector lists Wi-Fi 6, Bluetooth 5.4, built in apps and 1080P with 4K support. The 180 degree rotation lets you tilt the lens toward a wall or ceiling. It is the fourth cheapest of ten.\n\nThe 4K support wording needs care. It means the projector accepts a 4K signal, but the panel is most likely 1080p or lower. For a bedroom, 1080p is fine. Compared with the Capsule 3, you do not get the certified apps or the battery.\n\nThe tilt design suits a bed, where the projector sits on a bedside table and points to the ceiling. Check the listed apps, since cheap launchers may not stream in HD. Keep the vents clear.",
+   "bestFor": "Bedrooms and kids rooms that want a low cost projector with a tilting lens.",
+   "pros": [
+    "Wi-Fi 6 and Bluetooth 5.4 are current wireless standards",
+    "A 180 degree rotation lets it point at a wall or ceiling",
+    "Fourth cheapest of ten candidates",
+    "Built in apps remove the need for a stick"
+   ],
+   "cons": [
+    "4K support means it accepts a 4K signal, not a 4K panel",
+    "Built in apps may not stream in HD without certification"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0H93MFZ34?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51NJPWThhmL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0F7RR3YC6",
+   "badge": "Best Electric Focus",
+   "name": "YGSKK Mini Projector with Wi-Fi and Bluetooth, Electric Focus, 1080P",
+   "specs": [
+    "1080P",
+    "Electric focus",
+    "Wi-Fi",
+    "Bluetooth"
+   ],
+   "specList": [
+    {
+     "label": "Resolution",
+     "value": "1080P, per the listing"
+    },
+    {
+     "label": "Focus",
+     "value": "Electric focus"
+    },
+    {
+     "label": "Wireless",
+     "value": "Wi-Fi and Bluetooth"
+    },
+    {
+     "label": "Apps",
+     "value": "Built in apps"
+    },
+    {
+     "label": "Price position",
+     "value": "3rd of 10 candidates"
+    }
+   ],
+   "description": "YGSKK sells a mini projector with Wi-Fi, Bluetooth, built in apps and electric focus, labelled 1080P. Electric focus means a button or remote adjusts the lens, which is easier than a manual ring. It is the third cheapest of the ten.\n\nAt this price, the brightness is modest and the apps are an Android style launcher. It is best treated as a bedroom toy, not a home cinema. Compared with the Philoent, it is cheaper and simpler.\n\nPlace it on a stable shelf, dim the room and adjust the focus once. Do not expect the picture to hold up beside a window. Keep it away from dust.",
+   "bestFor": "Dark bedrooms and kids rooms that want an inexpensive, easy to focus projector.",
+   "pros": [
+    "Electric focus is easier than a manual ring",
+    "Third cheapest of ten candidates",
+    "1080P label is stated plainly in the title",
+    "Built in Wi-Fi and Bluetooth cover streaming and speakers"
+   ],
+   "cons": [
+    "Brightness is modest, so it needs a dark room",
+    "Apps are a basic launcher, with no certification stated"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DYMNJKSQ",
+   "badge": "Best Value",
+   "name": "Magcubic Mini Projector, WiFi 6, Bluetooth 5.4, 4K Support, 5W Speaker",
+   "specs": [
+    "Wi-Fi 6",
+    "Bluetooth 5.4",
+    "4K support",
+    "5W speaker"
+   ],
+   "specList": [
+    {
+     "label": "Wireless",
+     "value": "Wi-Fi 6, Bluetooth 5.4"
+    },
+    {
+     "label": "Signal",
+     "value": "4K support, accepts a 4K signal"
+    },
+    {
+     "label": "Audio",
+     "value": "5 W speaker base"
+    },
+    {
+     "label": "Focus",
+     "value": "Auto, per the listing"
+    },
+    {
+     "label": "Price position",
+     "value": "1st of 10 candidates"
+    }
+   ],
+   "description": "Magcubic is the cheapest projector in the guide. It lists Wi-Fi 6, Bluetooth 5.4, 4K support, a 5 watt speaker base and auto features. The 4K label is a signal claim, not a promise of a 4K panel.\n\nAt the lowest price, you get a small and plain light engine. It will make a watchable picture in a dark room, but it will not be bright. Compared with the Capsule 3, it lacks the battery and the certified apps, but it is a fraction of the cost.\n\nUse it on a table or a shelf and darken the room. A 5 watt speaker is weak, so pair a Bluetooth speaker. Keep expectations modest and the lens clean.",
+   "bestFor": "First time buyers and kids rooms that want to try a projector at the lowest cost.",
+   "pros": [
+    "Lowest price position of ten candidates",
+    "Wi-Fi 6 and Bluetooth 5.4 are current standards",
+    "A 5 W speaker base adds basic sound",
+    "Compact body fits a shelf or a drawer"
+   ],
+   "cons": [
+    "4K support is a signal claim, not a panel resolution",
+    "Dim and quiet, so it needs a dark room and a speaker"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31XITkJM-BL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Native resolution versus 4K support",
+   "explanation": "Many mini projectors say 4K support, which means the unit accepts a 4K signal and scales it down. The panel is often 1080p or lower. The Capsule 3 and YGSKK state 1080p plainly. For a bedroom wall, native 1080p is the honest baseline. If a listing never states a native resolution, assume it is 720p or 1080p and judge it on that basis, because a vague claim is rarely a modest one."
+  },
+  {
+   "criterion": "Brightness and room light",
+   "explanation": "Portable projectors are dim, and unlabelled lumen numbers are marketing. A dark room is a must, and a 60 to 80 inch image looks best. Curtains drawn and lights off matter more than any claim on the box. A white wall and a screen size under about 80 inches also make a dim projector look brighter, since the same light covers less area."
+  },
+  {
+   "criterion": "Battery or USB power",
+   "explanation": "Only the Capsule 3 lists a battery, at 2.5 hours. The Aurzen units run from USB-C and need a power bank. Check the bank's wattage, since a weak one makes the picture flicker. Running a projector from a battery often lowers its brightness, so a mains powered film night looks better than one on battery."
+  },
+  {
+   "criterion": "Apps and certification",
+   "explanation": "Netflix certification means the app is official and plays in HD. Google TV and Roku TV, as on the Aurzen units, are friendlier than an unknown launcher. Cheap projectors may not stream in full quality."
+  },
+  {
+   "criterion": "Sound",
+   "explanation": "Built in speakers are small. The P1i has a 20 W speaker with Dolby Audio, the best here, while the Magcubic has a 5 W base. Many buyers pair a Bluetooth speaker, which adds lag."
+  },
+  {
+   "criterion": "Focus and setup",
+   "explanation": "Autofocus and electric focus save time. Heavy keystone correction softens the picture, so it is better to square the projector to the wall. A tilting lens, like the Philoent's 180 degrees, helps on a bed. Place the projector on a stable surface at the height of the image if you can, since a unit tilted upward needs more correction."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Native resolution",
+   "meaning": "The actual pixel count of the projector's panel. It decides how sharp the image is.",
+   "watchFor": "The Capsule 3 lists 1080p, and others say 4K support."
+  },
+  {
+   "spec": "4K support",
+   "meaning": "The projector accepts a 4K signal. It does not mean the panel is 4K. It is the single most common source of disappointment with budget projectors.",
+   "watchFor": "The Philoent and Magcubic use the wording."
+  },
+  {
+   "spec": "ANSI lumens",
+   "meaning": "A standard measure of brightness. It is comparable between brands, unlike a bare lumen figure. Treat any number without that label as a marketing figure.",
+   "watchFor": "None of the portable listings here gives ANSI lumens."
+  },
+  {
+   "spec": "Netflix certified",
+   "meaning": "The projector is officially approved to run the Netflix app. It plays in full quality.",
+   "watchFor": "Only the Capsule 3 states it."
+  },
+  {
+   "spec": "Keystone correction",
+   "meaning": "A digital fix that squares a slanted image. It reduces sharpness. Heavy correction also trims the usable image.",
+   "watchFor": "Level the projector first, then use it sparingly."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Resolution honesty",
+   "description": "We separated native resolution from 4K support wording. We credited listings that state 1080p. We never treated 4K support as a 4K panel."
+  },
+  {
+   "title": "Power and portability",
+   "description": "We compared battery and USB-C power. The Capsule 3 battery set the benchmark. We noted what each unit needs to run away from a socket. Scores are editorial assessments from published specifications, never measurements."
+  },
+  {
+   "title": "Apps and sound",
+   "description": "We looked at certified apps and the quality of the speaker. The P1i's 20 W speaker earned credit. We did not assume any launcher streams in HD."
+  },
+  {
+   "title": "Brightness caution",
+   "description": "We treated every brightness claim as marketing without an ANSI figure. We noted that portable units need a dark room. No star ratings or review counts were used. We also noted that fan noise from small units is rarely stated, so we did not rank on it."
+  },
+  {
+   "title": "Price position",
+   "description": "We used price position for ordering only. We chose a range from the lowest to the highest price. No product price appears in the text."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Use",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Camping and trips",
+      "NEBULA Capsule 3",
+      "2.5 hour battery"
+     ],
+     [
+      "Bedroom ceiling",
+      "Philoent mini",
+      "180 degree rotation"
+     ],
+     [
+      "Backyard with a power bank",
+      "Aurzen D1R air",
+      "Roku TV, USB-C"
+     ],
+     [
+      "Small room with sound",
+      "soundcore P1i",
+      "20 W speaker"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest price",
+      "Magcubic",
+      "Cheapest of ten"
+     ],
+     [
+      "Low price, electric focus",
+      "YGSKK",
+      "Third cheapest"
+     ],
+     [
+      "Mid band",
+      "Aurzen D1R air",
+      "Sixth cheapest"
+     ],
+     [
+      "Upper band",
+      "Capsule 3 or P1i",
+      "Certified apps or best sound"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Battery vs USB C Power",
+   "cards": [
+    {
+     "label": "Battery",
+     "text": "The Capsule 3 runs for about 2.5 hours on its own. It suits camping and rooms without a nearby socket."
+    },
+    {
+     "label": "USB C power",
+     "text": "The Aurzen units run from a power bank or a charger. They are lighter, but need a source."
+    }
+   ],
+   "note": "Pick battery for freedom. Pick USB C for a lighter, cheaper unit."
+  },
+  {
+   "subheading": "By Software",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Certified Netflix",
+      "NEBULA Capsule 3",
+      "Netflix certified"
+     ],
+     [
+      "Google TV",
+      "soundcore P1i or BOOM Air",
+      "Google TV built in"
+     ],
+     [
+      "Roku interface",
+      "Aurzen D1R air",
+      "Roku TV built in"
+     ],
+     [
+      "Basic launcher",
+      "Magcubic or Philoent",
+      "Built in apps, no certification"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Bedrooms Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A tilting lens or a flexible stand, a quiet fan and a dark room. A 60 to 80 inch image on a white wall is plenty."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Philoent suits a bed best with its tilt. The Capsule 3 suits a bedroom that also travels. A tiny table stand or a flexible tripod gives more aiming freedom than any built in feature."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want a brighter image, a real 4K panel or a lamp free laser. Those belong in a fixed home projector, not a portable one. Those start with lamp or laser engines that run into the thousands of lumens and need a power cord."
+    },
+    {
+     "label": "Save if",
+     "text": "You only need a dark room screen for a kid or a guest room. A basic mini does that."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Wipe the lens",
+   "interval": "Monthly",
+   "why": "Dust and fingerprints soften the picture. Use a microfibre cloth and a lens brush."
+  },
+  {
+   "task": "Clear the vents",
+   "interval": "Every 2 months",
+   "why": "Small fans clog with dust and run loud. A soft brush or a puff of air keeps them clear. Heat from a clogged fan shortens the life of the light source and the board."
+  },
+  {
+   "task": "Charge or cycle the battery",
+   "interval": "Every few weeks",
+   "why": "A battery left empty ages faster. Keep it between a quarter and a full charge when stored. Do not leave a lithium battery in a hot car, since heat is the fastest way to age it."
+  },
+  {
+   "task": "Update the firmware",
+   "interval": "Every few months",
+   "why": "Updates can fix app and Wi-Fi bugs. They can also reset settings, so note your picture mode."
+  },
+  {
+   "task": "Store with the lens cap on",
+   "interval": "After every use",
+   "why": "Dust is the main enemy of a small projector. A pouch protects the lens in a bag."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are portable projectors bright enough for daytime?",
+   "a": "No. They are dim and need a dark room. Even a bright model washes out in daylight, so close the curtains for a good picture. A heavy blackout curtain makes a bigger difference than any step up in lumens."
+  },
+  {
+   "q": "What does 4K support mean?",
+   "a": "It usually means the projector accepts a 4K signal, but the panel is 1080p or lower. Native 1080p is the honest baseline for these units. If you can, check the panel size on the product page under technical details."
+  },
+  {
+   "q": "How long do battery projectors run?",
+   "a": "The Capsule 3 states 2.5 hours. Many others have no battery and need a power bank over USB-C."
+  },
+  {
+   "q": "Do I need a speaker?",
+   "a": "For a bedroom, the built in speaker is fine. In a larger room or outdoors, pair a Bluetooth speaker, though it adds some lag."
+  },
+  {
+   "q": "Can I stream Netflix on a cheap projector?",
+   "a": "Only an officially certified unit, like the Capsule 3, runs the app in full quality. Cheap launchers may not play in HD. A streaming stick plugged into the HDMI port is a reliable workaround on units that have one."
+  },
+  {
+   "q": "What screen should I use?",
+   "a": "A smooth white wall or a white sheet works. A proper screen sharpens contrast and colour, and matters more as the image gets bigger. Avoid a textured or patterned wall, which shows through the image."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/31zseHxGUTL._SL500_.jpg"
+}
