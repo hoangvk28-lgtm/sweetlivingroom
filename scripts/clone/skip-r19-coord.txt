@@ -1,0 +1,3 @@
+best-oversized-chairs-under-500: cap 500 matched 500 lbs office chairs
+best-club-chairs-under-500: cap 500 matched 500 lbs office and camping chairs
+best-record-players-under-500: compact is record player stands, no turntables

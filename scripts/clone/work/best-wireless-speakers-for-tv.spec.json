@@ -1,0 +1,600 @@
+{
+ "guideSlug": "best-wireless-speakers-for-tv",
+ "categorySlug": "electronics",
+ "mainKeyword": "wireless tv speakers",
+ "guideTitle": "Best Wireless Speakers for TV (2026)",
+ "metaTitle": "Best Wireless Speakers for TV (2026)",
+ "metaDescription": "Six wireless TV speakers compared on Bluetooth versus RF links, lip sync, wired TV inputs, wireless subwoofers and what actually travels without a cable.",
+ "lastUpdated": "2026-11-29",
+ "readTime": "13 min",
+ "expertTake": "The Bose TV Speaker is our top pick because it combines HDMI ARC for a clean TV link with Bluetooth for music in a compact bar with a dialogue focus. The Assistrust 90W soundbar is the value pick for a cheap Bluetooth bar with three EQ modes. Anyone who wants true wireless rear speakers should skip this category and look at a 5.1 kit.",
+ "introParagraphs": [
+  "Wireless TV speakers sound simple, but the word covers several things. Some use Bluetooth, some use a dedicated radio link, some only send bass to a wireless subwoofer and almost all still need a power cord and a wired connection to the TV for the best sound.",
+  "This guide separates what is truly wireless from what is only marketed that way. It compares six speakers on how they connect to the TV, how they handle lip sync, what is wireless and what is not, and how they sit in a living room."
+ ],
+ "products": [
+  {
+   "id": "B088KRPCQJ",
+   "badge": "Best Overall",
+   "name": "Bose TV Speaker, compact soundbar with Bluetooth and HDMI ARC, dialogue focus",
+   "specs": [
+    "HDMI ARC",
+    "Bluetooth",
+    "2 angled drivers",
+    "Compact"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "All-in-one compact soundbar"
+    },
+    {
+     "label": "TV link",
+     "value": "HDMI ARC"
+    },
+    {
+     "label": "Wireless",
+     "value": "Bluetooth for music"
+    },
+    {
+     "label": "Drivers",
+     "value": "2 angled full-range drivers"
+    },
+    {
+     "label": "Focus",
+     "value": "Clarifying vocals and dialogue"
+    }
+   ],
+   "description": "The Bose TV Speaker is an all-in-one compact soundbar with Bluetooth and HDMI ARC, two angled full-range drivers and a design focus on clarifying dialogue. The listing says the angled drivers give a wider, more natural sound. It includes a remote.\n\nThe tradeoff is bass. A compact bar with two full-range drivers does not reach deep, and the listing does not mention a subwoofer. It also sits in the highest price tier of the group. Compared with the Assistrust and TOVZAIX, it has fewer features on paper but better known tuning. The Bluetooth link is for music, and the TV connection is best made through HDMI ARC.\n\nSet it on the stand in front of the screen, below the bottom edge of the TV. Connect it by HDMI ARC for the best lip sync. It suits a living room where dialogue clarity matters more than bass.",
+   "bestFor": "Living rooms that want clearer dialogue from a compact bar with a clean HDMI ARC link.",
+   "pros": [
+    "HDMI ARC gives a one-cable TV link with no wireless delay",
+    "Bluetooth lets the bar play music from a phone",
+    "Angled drivers give a wider sound than a flat bar",
+    "Design focus on dialogue clarity suits talk and drama"
+   ],
+   "cons": [
+    "No subwoofer, so bass is limited",
+    "Highest price tier among the six",
+    "Fewer ports than the Assistrust or TOVZAIX"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B088KRPCQJ?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/21fIMvG+eQL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DY1Z934F",
+   "badge": "Best One-Remote Pick",
+   "name": "Samsung B-Series HW-B400F 2.0 Soundbar with built-in subwoofer, one remote control",
+   "specs": [
+    "2.0 channel",
+    "Built-in subwoofer",
+    "TV remote control",
+    "Surround expansion"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "2.0 channel soundbar"
+    },
+    {
+     "label": "Bass",
+     "value": "Built-in subwoofer"
+    },
+    {
+     "label": "Control",
+     "value": "Works with the Samsung TV remote"
+    },
+    {
+     "label": "Model year",
+     "value": "2025"
+    },
+    {
+     "label": "Sound",
+     "value": "Surround expansion, per the listing"
+    }
+   ],
+   "description": "The Samsung B-Series HW-B400F is a 2.0 channel soundbar with a built-in subwoofer, the 2025 model, that works with the Samsung TV remote to control power, volume and input. The listing says it expands the listening zone so you can feel the sound all around you. It is the only bar here that pairs with a TV brand remote.\n\nThe tradeoff is that a built-in subwoofer in a slim bar is limited in bass, and the surround expansion is processing, not real rear speakers. The one-remote convenience mostly works with a Samsung TV. Compared with the Bose, it has a bass section but less specific dialogue tuning. The listing does not describe wireless connectivity in detail in the lines we reviewed.\n\nUse HDMI ARC or optical for the cleanest link and enable the TV remote control in the menu. It suits a Samsung TV owner who wants one remote and modest bass.",
+   "bestFor": "Samsung TV owners who want one remote and a single-bar solution with some bass.",
+   "pros": [
+    "Controls power, volume and input through the Samsung TV remote",
+    "Built-in subwoofer adds bass without a separate box",
+    "2025 model with current connections",
+    "Surround expansion widens the sound"
+   ],
+   "cons": [
+    "Surround expansion is processing, not real rear speakers",
+    "TV remote control works best with a Samsung TV",
+    "Built-in subwoofer is limited in a slim bar"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0DY1Z934F?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/21CCvOexYdL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H93DKF1H",
+   "badge": "Best Flexible Connections",
+   "name": "TOVZAIX 100W Sound Bar for Smart TV, Bluetooth 5.3, ARC, optical, AUX, 2-in-1 detachable",
+   "specs": [
+    "100W",
+    "Bluetooth 5.3",
+    "ARC, optical, AUX",
+    "2-in-1 detachable"
+   ],
+   "specList": [
+    {
+     "label": "Power",
+     "value": "100W"
+    },
+    {
+     "label": "Wireless",
+     "value": "Bluetooth 5.3"
+    },
+    {
+     "label": "Inputs",
+     "value": "ARC, optical, AUX"
+    },
+    {
+     "label": "Design",
+     "value": "2-in-1 detachable soundbar"
+    },
+    {
+     "label": "EQ",
+     "value": "Movie, Music and News modes"
+    }
+   ],
+   "description": "The TOVZAIX is a 100W soundbar with Bluetooth 5.3 and ARC, optical and AUX inputs, a 2-in-1 detachable design and Movie, Music and News EQ modes. The listing says the two halves can separate for flexible placement. It offers the widest range of connections in the group.\n\nThe tradeoff is that 100W is a listing figure and does not say whether it is peak or continuous. A detachable design adds a connection point that can come loose. Compared with the Assistrust, it has newer Bluetooth and a detachable body but less brand history. The two halves are small, so bass is limited without a subwoofer.\n\nUse ARC or optical for the TV and Bluetooth for the phone. Keep the halves together for the best stereo image. It suits a household that wants to move the speaker between a TV and a desk.",
+   "bestFor": "Households that want to use one speaker with a TV and a phone or a desk.",
+   "pros": [
+    "ARC, optical and AUX inputs cover most TVs",
+    "Bluetooth 5.3 is the newest version in the group",
+    "Detachable design allows flexible placement",
+    "Movie, Music and News EQ modes help with different content"
+   ],
+   "cons": [
+    "100W is not stated as RMS or peak",
+    "Detachable join can loosen",
+    "Small drivers limit bass"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0H93DKF1H?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41hXrD8PQJL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HHF1NFB1",
+   "badge": "Best Value",
+   "name": "Assistrust 90W Sound Bar for Smart TV, Bluetooth, ARC, optical, AUX, 3 EQ modes",
+   "specs": [
+    "90W",
+    "Bluetooth",
+    "ARC, optical, AUX",
+    "3 EQ modes"
+   ],
+   "specList": [
+    {
+     "label": "Power",
+     "value": "90W"
+    },
+    {
+     "label": "Wireless",
+     "value": "Bluetooth"
+    },
+    {
+     "label": "Inputs",
+     "value": "ARC, optical, AUX"
+    },
+    {
+     "label": "Modes",
+     "value": "Movie, Music and News on one button"
+    },
+    {
+     "label": "Placement",
+     "value": "Tabletop or standing"
+    }
+   ],
+   "description": "The Assistrust is a 90W soundbar with Bluetooth, ARC, optical and AUX inputs and three presets, Movie, Music and News, on a single button with no app. The listing says it is made for clear dialogue and natural voices. It is among the lowest price tiers in the lineup.\n\nThe tradeoff is that the 90W figure is not described as RMS or peak. The single-button presets are simple but cannot be tuned. Compared with the TOVZAIX, it is plainer and lacks the detachable design. Bass is limited without a subwoofer, though the listing talks about deep bass and clear highs.\n\nUse ARC or optical, and place the bar on the TV stand below the screen. It suits a bedroom or small living room that wants a cheap wireless bar with simple controls.",
+   "bestFor": "Bedrooms and small living rooms that want a simple, inexpensive bar with Bluetooth.",
+   "pros": [
+    "Three presets on one button need no app",
+    "ARC, optical and AUX inputs cover most TVs",
+    "Bluetooth lets the bar play music from a phone",
+    "One of the lowest price tiers in the group"
+   ],
+   "cons": [
+    "90W is not stated as RMS or peak",
+    "Presets cannot be tuned",
+    "Limited bass without a subwoofer"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0HHF1NFB1?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/317zFKMzveL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HC39KSTS",
+   "badge": "Best True Wireless Pick",
+   "name": "Evinof 2.4G Wireless TV Speaker, Bluetooth mode, voice enhancement, 164 ft range",
+   "specs": [
+    "2.4GHz RF",
+    "164 ft range",
+    "TV mode",
+    "Bluetooth mode"
+   ],
+   "specList": [
+    {
+     "label": "Link",
+     "value": "2.4GHz zero-latency RF"
+    },
+    {
+     "label": "Range",
+     "value": "164 ft"
+    },
+    {
+     "label": "Modes",
+     "value": "TV Mode and Bluetooth mode"
+    },
+    {
+     "label": "Voice",
+     "value": "Voice Enhancement Technology"
+    },
+    {
+     "label": "Price tier",
+     "value": "Lowest in the lineup"
+    }
+   ],
+   "description": "The Evinof is the most truly wireless product in this guide: a speaker that receives TV audio over a 2.4GHz RF link with a stated range of 164 feet and a TV Mode with voice enhancement. The listing says it also switches to Bluetooth mode for music. It is the lowest price tier here.\n\nThe tradeoff is that the transmitter plugs into the TV, so you still need a free audio output, and the speaker is small with limited bass. The 164 foot range is a best-case figure. Compared with the soundbars, it is a different tool: a portable speaker you place near the listener. It is designed for clearer speech rather than movie sound.\n\nPut the speaker within a couple of metres of your seat and use the TV mode for dialogue. It suits a viewer who wants to hear the TV while someone else sleeps or reads in the same room.",
+   "bestFor": "Viewers who want a speaker beside their chair without a cable to the TV.",
+   "pros": [
+    "2.4GHz RF link is described as zero latency",
+    "164 foot stated range lets the speaker move around the home",
+    "Voice Enhancement TV Mode helps dialogue",
+    "Bluetooth mode doubles as a music speaker"
+   ],
+   "cons": [
+    "Transmitter needs a free audio output on the TV",
+    "Small speaker has limited bass",
+    "Not a soundbar for movies"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0HC39KSTS?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41j8UD0RdKL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DFM4PG23",
+   "badge": "Best Wireless Subwoofer",
+   "name": "ULTIMEA 7.1ch Surround Sound System for TV, 410W peak, 6.5 in wireless subwoofer, 4 surrounds",
+   "specs": [
+    "7.1ch virtual",
+    "410W peak",
+    "6.5 in wireless sub",
+    "4 wired surrounds"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "7.1 with virtual surround"
+    },
+    {
+     "label": "Power",
+     "value": "410W peak"
+    },
+    {
+     "label": "Subwoofer",
+     "value": "6.5 in, wireless"
+    },
+    {
+     "label": "Surrounds",
+     "value": "4 wired surround speakers"
+    },
+    {
+     "label": "Type",
+     "value": "Soundbar with subwoofer and surrounds"
+    }
+   ],
+   "description": "The ULTIMEA 7.1 system is a soundbar with a 6.5 inch wireless subwoofer and four wired surround speakers, rated at 410W peak. The listing calls it a 7.1 channel virtual surround system. The subwoofer is the only wireless part of the surround setup.\n\nThe tradeoff is that the surrounds are wired, so you must run cable around the room, and peak watts do not describe continuous output. Compared with a simple bar, it needs far more setup. Compared with the 5.1 systems in our other guide, it is a larger, more complicated kit. The wireless sub removes the longest cable run to the corner.\n\nPlace the sub near an outlet and run the surround cables along the wall. Use the app or the remote to balance levels. It suits a large living room that wants a surround kit with a wireless subwoofer.",
+   "bestFor": "Large living rooms that want a surround kit with at least a wireless subwoofer.",
+   "pros": [
+    "6.5 inch wireless subwoofer gives deeper bass and easy placement",
+    "Four surround speakers fill a larger room",
+    "7.1 channel virtual surround widens the sound",
+    "Wide range of features for the price"
+   ],
+   "cons": [
+    "Surround speakers are wired, not wireless",
+    "410W is a peak rating",
+    "Setup is more complex than a simple bar"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0DFM4PG23?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/21Y6oeM0LnL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "What is actually wireless",
+   "explanation": "The word covers four things: Bluetooth from a phone, a radio link from the TV, a wireless subwoofer and wireless rear speakers. Most products here offer only one or two. The Evinof is a true wireless TV link, the ULTIMEA has a wireless subwoofer and the soundbars use Bluetooth for music. Almost all still need a power cord. If you stream a lot of music from a phone, a Bluetooth input is a bonus, but it should not be the main route for the TV picture."
+  },
+  {
+   "criterion": "Bluetooth lag and the TV link",
+   "explanation": "Bluetooth adds a delay that can put dialogue behind the picture. HDMI ARC, optical or a 2.4GHz RF link avoid most of it. Lip sync problems start above about 40 milliseconds. Use a wired or RF link for TV and Bluetooth for music. Some TVs send only stereo over ARC, which is fine for a two-channel bar but limits what a surround kit can do, so check the TV manual."
+  },
+  {
+   "criterion": "TV ports",
+   "explanation": "Check for HDMI ARC or optical on the back of your TV. The Bose uses ARC, the TOVZAIX and Assistrust offer ARC, optical and AUX. A TV with none of these needs an adapter or a transmitter like the Evinof's. If your TV has only one optical port and a game console uses it, an HDMI switch or a bar with a second input saves swapping cables."
+  },
+  {
+   "criterion": "Bass and subwoofer",
+   "explanation": "A compact bar rarely has deep bass. A built-in subwoofer, as on the Samsung, helps a little, while a separate wireless sub, as on the ULTIMEA, helps more. A 6.5 inch driver reaches deeper than a built-in one. A wireless subwoofer still needs a wall socket, so place it near an outlet and away from the bar to avoid a boomy corner."
+  },
+  {
+   "criterion": "Power claims",
+   "explanation": "Peak watts, such as 410W, tell you little about loudness. A listing that says RMS or continuous is more honest. For a living room, a clear, undistorted sound matters more than a big number. Soundbars can block a TV's remote sensor, so check where the sensor sits before you push the bar against the screen."
+  },
+  {
+   "criterion": "Placement and size",
+   "explanation": "A bar should sit below the screen, not block the TV's remote sensor and be shorter than the TV. Leave an inch or two between the TV foot and the bar, and check the stand depth. Think about how often you move the speaker, because a portable model with a charging cradle suits a household that moves rooms more than a mains bar does."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Bluetooth 5.3",
+   "meaning": "The latest common Bluetooth version with better range and stability. It does not remove lag.",
+   "watchFor": "TOVZAIX lists 5.3. It is the reliable choice for a TV that has one."
+  },
+  {
+   "spec": "HDMI ARC",
+   "meaning": "An HDMI port that sends TV audio to a bar over one cable with no delay.",
+   "watchFor": "Bose, TOVZAIX and Assistrust list it. Look for the unit in the spec box, not the headline."
+  },
+  {
+   "spec": "2.4GHz RF",
+   "meaning": "A short-range radio link that keeps audio in step with video.",
+   "watchFor": "Evinof uses it. Latency is not stated on most listings, so test it."
+  },
+  {
+   "spec": "Peak power",
+   "meaning": "A short-burst power figure that does not describe continuous output.",
+   "watchFor": "ULTIMEA quotes 410W, TOVZAIX 100W and Assistrust 90W without a type. Compare the figure with your room size rather than the headline number."
+  },
+  {
+   "spec": "Virtual surround",
+   "meaning": "Processing that simulates side and rear sound from front speakers.",
+   "watchFor": "ULTIMEA lists 7.1 virtual surround. Test with a film that has side effects, such as rain or crowd noise."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Listing specifications",
+   "description": "We evaluated each speaker from its stated connections, wireless type, power and drivers. We did not handle any of them. The Evinof's RF range and the ULTIMEA's wireless subwoofer anchor the wireless comparison. We also noted which listings mention a remote and which need an app."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We looked at the kinds of issues owners raise about wireless TV speakers, such as lip sync delay, pairing loss and weak bass. We do not publish ratings or review counts. Lag and pairing came up often in the patterns we reviewed."
+  },
+  {
+   "title": "Wireless honesty",
+   "description": "We separated products that are truly wireless from those that only offer Bluetooth for music. The Evinof and ULTIMEA subwoofer are the only truly wireless parts."
+  },
+  {
+   "title": "Soundbar and speaker mix",
+   "description": "We kept soundbars, a surround kit and a wireless speaker so each style has a pick. We kept the verdicts tied to the connection list on each listing."
+  },
+  {
+   "title": "Connection check",
+   "description": "We favoured listings that state ARC, optical and AUX inputs. We checked each listing for the inputs a TV is likely to offer."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Wireless Type",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "True wireless to a chair",
+      "Evinof 2.4G",
+      "RF link with 164 ft range."
+     ],
+     [
+      "Wireless bass",
+      "ULTIMEA 7.1",
+      "6.5 inch wireless subwoofer."
+     ],
+     [
+      "Bluetooth for music",
+      "Assistrust or TOVZAIX",
+      "Bluetooth bars."
+     ],
+     [
+      "Clean TV link",
+      "Bose TV Speaker",
+      "HDMI ARC."
+     ],
+     [
+      "One remote",
+      "Samsung HW-B400F",
+      "TV remote control."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest spend",
+      "Evinof",
+      "Lowest tier."
+     ],
+     [
+      "Low spend",
+      "Assistrust",
+      "Simple bar."
+     ],
+     [
+      "Low-mid spend",
+      "TOVZAIX",
+      "Detachable and flexible."
+     ],
+     [
+      "Mid spend",
+      "Samsung HW-B400F",
+      "Built-in subwoofer."
+     ],
+     [
+      "Upper spend",
+      "Bose or ULTIMEA 7.1",
+      "Tuning or a full kit."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Soundbar vs Speaker Beside the Chair",
+   "cards": [
+    {
+     "label": "Soundbar",
+     "text": "The Bose, Samsung, TOVZAIX and Assistrust sit under the TV and serve the room. They connect by ARC or optical."
+    },
+    {
+     "label": "Speaker beside the chair",
+     "text": "The Evinof is a portable speaker near the listener. It needs a transmitter and suits one viewer."
+    }
+   ],
+   "note": "Choose a bar for the whole room and a chair speaker for a single viewer."
+  },
+  {
+   "subheading": "By TV Connection",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "HDMI ARC TV",
+      "Bose TV Speaker",
+      "One cable."
+     ],
+     [
+      "Optical only",
+      "TOVZAIX or Assistrust",
+      "Optical input."
+     ],
+     [
+      "Samsung TV",
+      "Samsung HW-B400F",
+      "Remote control."
+     ],
+     [
+      "No audio port",
+      "Evinof",
+      "Check the transmitter."
+     ],
+     [
+      "Headphone jack only",
+      "Evinof",
+      "Analog input."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Movies Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A wired TV link, a subwoofer, a dialogue mode and surround speakers if the room is large."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The ULTIMEA 7.1 has a wireless sub and surrounds, the Samsung has a built-in sub and the Bose has a dialogue focus."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want better tuning, bass or a full surround kit. Choose the Bose or ULTIMEA 7.1."
+    },
+    {
+     "label": "Save if",
+     "text": "You only want clearer TV sound in a bedroom. The Assistrust or Evinof cover that."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Re-pair Bluetooth",
+   "interval": "If sound drops",
+   "why": "Bluetooth can lose pairing after a power cut. Follow the maker's steps."
+  },
+  {
+   "task": "Check HDMI ARC and optical cables",
+   "interval": "Every 6 months",
+   "why": "Plugs loosen and cause dropouts. A snug connection prevents it. Keep any dongle or transmitter plugged firmly into its port."
+  },
+  {
+   "task": "Dust the grille",
+   "interval": "Monthly",
+   "why": "Dust dulls the highs. A soft brush keeps drivers clear."
+  },
+  {
+   "task": "Update firmware",
+   "interval": "Every 6 months",
+   "why": "Updates fix pairing and lag. Check the maker's page."
+  },
+  {
+   "task": "Check wireless subwoofer link",
+   "interval": "Every 3 months",
+   "why": "A drop in bass can mean a lost link. Re-pair the subwoofer if needed. Move the subwoofer away from walls if bass sounds boomy."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Are wireless TV speakers really wireless?",
+   "a": "Mostly not. They still need power, and the best TV link is wired by HDMI ARC or optical. Only some use a radio link or a wireless subwoofer. The cord from the wall is the part that is never wireless."
+  },
+  {
+   "q": "Why is my Bluetooth speaker out of sync?",
+   "a": "Bluetooth adds delay. Use HDMI ARC, optical or an RF link for TV and keep Bluetooth for music. Switching the TV audio setting to external speakers is the usual fix."
+  },
+  {
+   "q": "Do I need a subwoofer?",
+   "a": "For movies, yes. For news and dialogue, a bar with a built-in sub is enough. A bar with a built-in subwoofer is a good middle path."
+  },
+  {
+   "q": "Will it work with my TV remote?",
+   "a": "Many bars can learn the TV remote through ARC or CEC. The Samsung is designed to work with Samsung remotes."
+  },
+  {
+   "q": "How much do wireless TV speakers cost?",
+   "a": "Prices vary by type. Prices move, so check Amazon on the day you buy. Compare returns before you buy so you can test the lag."
+  },
+  {
+   "q": "Can I use two Bluetooth speakers?",
+   "a": "Only if the TV supports it, and lag grows. A bar with a subwoofer is a simpler solution. Two Bluetooth speakers rarely stay in sync with a picture."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/21fIMvG+eQL._SL500_.jpg"
+}

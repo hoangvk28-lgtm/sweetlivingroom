@@ -245,3 +245,18 @@ Finished TypeScript, asset 404 clean, no dashes, no stray dollar figures.
 1. Writers drafting at 3,000 land short; draft at about 3,300.
 2. A cap that matches a spec number (500 vs 500LM) poisons Stage A again.
 3. Thin budget tiers duplicate the next tier up; check overlap before writing, not after.
+
+## RESUME 2026-11-29 (round 19) - committed locally, NOT pushed
+
+r19: 47 of 50 published. Skips before writing in scripts/clone/skip-r19-coord.txt
+(oversized-chairs-under-500, club-chairs-under-500: cap matched 500 lbs load ratings;
+record-players-under-500: pool was stands only). best-robot-vacuums-under-500 was
+finished by the coordinator (draft landed at 2,924 words, FAQ answers extended).
+Registries hold 1068 guides. source-index rows for r19 marked done/skip.
+Gates: tsc 0, lint 0 errors, build Compiled successfully + Finished TypeScript,
+asset 404 clean, no dashes, dollar figures only the slugs' own caps.
+lineup-overlap: r19 pairs top out at 0.50, none above.
+
+### Still to do
+- Push r17, r18 and r19 after the user approves, then IndexNow (scripts/indexnow.mjs).
+- Next wave: r20 rows in scripts/clone/plan-500.tsv.
