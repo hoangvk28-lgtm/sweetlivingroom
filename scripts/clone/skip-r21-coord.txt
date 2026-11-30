@@ -1,0 +1,2 @@
+best-air-purifiers-under-300: pool tops out at $169.98, so the tier does not separate from best-air-purifiers-under-50; lineup overlap 0.70 with under-50 and 0.70 with for-smoke before writing. Replaced by best-toy-storage-cabinets.
+best-ladder-shelves-under-50: only 5 distinct under-cap products in the pool (two ASINs are the same Lavish Home shelf) and 3 of them are already the lineup of the live best-ladder-shelves-under-100; overlap 0.60 could not be reshuffled below 0.5. Dropped after writing, spec kept in scripts/clone/work/_dropped.

@@ -283,3 +283,60 @@ asset 404 clean, no dashes, dollar figures only the slugs' own caps.
 2. Writer B drafts landed at about 2,700 words; push the target to about 3,600.
 3. introParagraphs must not name a brand that starts a product name; "IPX7 ratings"
    trips the rating regex (use the singular).
+
+## RESUME 2026-11-30 (round 21, 48 of 50) - committed locally, NOT pushed
+
+Wave r21 of docs/rounds/PLAN-500.md. Topics: `scripts/clone/list-r21.tsv` / `.txt`.
+Stage A is DONE for all of them, do NOT rerun next-batch.mjs or compact.mjs.
+Two Sonnet writers per docs/AGENT-WRITER-PLAYBOOK.md section 3:
+A = `scripts/clone/list-r21-A.txt` (25: chairs, recliners, shelving, TV stands, rugs),
+B = `scripts/clone/list-r21-B.txt` (25: air purifiers, air comfort, ceiling fans,
+lighting, wall decor, candles, window treatments). Both registries hold 1156 guides.
+
+### Dropped (2, reasons in scripts/clone/skip-r21-coord.txt and skip-r21-b.txt)
+- best-air-purifiers-under-300: dropped BEFORE writing. Pool topped out at $169.98,
+  so the tier did not separate from best-air-purifiers-under-50; pool overlap was
+  0.70 with under-50 and 0.70 with for-smoke. Replaced by the spare
+  best-toy-storage-cabinets, which sourced clean.
+- best-smart-displays-under-100: writer B skip, pool held zero smart displays
+  (smartwatches, phones, a soundbar, voltage protectors, a baby monitor screen).
+- best-ladder-shelves-under-50: dropped AFTER writing. Only 5 distinct under-cap
+  products in the pool (two ASINs are the same Lavish Home shelf) and 3 of them are
+  the live best-ladder-shelves-under-100 lineup, so 0.60 could not be reshuffled
+  below 0.5. Spec kept in `scripts/clone/work/_dropped`.
+
+### Coordinator fix cycle (one, sent back to both writers, they kept their context)
+Four r21 pairs were above 0.5 against ALREADY PUBLISHED siblings:
+floating-shelves-under-100 vs under-50 (0.75 to 0.25), smart-light-switches-under-50
+vs the parent (0.67 to 0.33), wall-clocks-under-100 vs under-50 (0.60 to 0.17), and
+ladder-shelves-under-50 (dropped). After the fix every r21 pair tops out at exactly
+0.50; 59 pairs at or above 0.5 site-wide, the rest pre-existing.
+
+### Gates at commit time
+tsc 0 errors, lint 0 errors (4 pre-existing warnings), `npx next build`
+Compiled successfully + Finished TypeScript, 1195 static pages generated,
+12366 files in out/, all 48 new pages present in out/guide, asset 404 check clean,
+no em/en dashes, no brackets, no testing claims, no rating schema, meta lengths ok,
+and the only dollar figures are the slugs' own caps.
+
+### Still to do
+- Push after the user approves, then `node scripts/indexnow.mjs --diff 857c822`.
+- Next wave: r22 rows in scripts/clone/plan-500.tsv.
+
+### Findings worth carrying forward
+1. **The writer prompt must carry the lineups of the already published siblings,
+   not just a carve within the round.** Writers cannot see data/guides/, so all four
+   over-threshold pairs this round were new guide vs live guide. Generate the live
+   sibling lineups for every candidate slug at Stage A and paste them in.
+2. **Run lineup-overlap against live siblings BEFORE writing, not after.** The
+   ladder-shelves topic would have been dropped at zero writing cost; instead it cost
+   a full article.
+3. `node scripts/clone/compact.mjs --all` returned a different item count than
+   compacting a single slug (cuddle-chairs: 4 items vs 13 on a rerun). Compact the
+   round's own slug list explicitly, then eyeball counts.
+4. Prices live in `price_internal_only`, and `compact.mjs` strips it, leaving only
+   `underCap` and `priceTier`. Judge a cap-poisoned pool from the input.json, not the
+   compact file, or a real tier looks fake.
+5. First drafts still land short: writer A had 20 of 25 under the 3,000 floor even
+   when told to aim at 3,600. Product descriptions are capped at 6 to 11 sentences,
+   so the extra length has to be budgeted into the other sections up front.

@@ -1,0 +1,604 @@
+{
+ "guideSlug": "best-smart-light-switches-under-50",
+ "categorySlug": "lighting",
+ "mainKeyword": "smart light switches under 50",
+ "guideTitle": "Best Smart Light Switches Under $50 (2026)",
+ "metaTitle": "Best Smart Light Switches Under $50 (2026)",
+ "metaDescription": "Six smart light switches under $50 for single pole, 3-way and two-gang boxes, compared on neutral wire needs, dimming and voice assistant support.",
+ "lastUpdated": "2026-11-30",
+ "readTime": "14 min",
+ "expertTake": "The Kasa HS200 is the best overall pick: a plain single pole smart switch with app-guided install and voice control, and nothing extra to go wrong. The GHome four-pack is the value pick for a whole floor of single pole lights. Anyone whose switch box has no neutral wire should skip most of this list and check the wiring first, because nearly every switch here needs one.",
+ "introParagraphs": [
+  "A smart switch replaces the wall switch itself, so the lights keep working for guests and for anyone who reaches for the wall, and the smart features sit on top. That is the main reason many owners prefer a switch to smart bulbs: the control survives a power cut and nobody has to learn to say a phrase.",
+  "The cap here is a ceiling and listing prices move, so the cap reflects Amazon prices when we updated this page. We evaluated each switch on wiring needs, dimming, ecosystem support and the honest limits of Wi-Fi switches, and we treat compatibility claims as a checklist to verify before you buy."
+ ],
+ "products": [
+  {
+   "id": "B01EZV35QU",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "Kasa Smart Light Switch HS200, Single Pole, Neutral Wire Required",
+   "specs": [
+    "Single pole",
+    "Needs neutral",
+    "App-guided install",
+    "Alexa and Google"
+   ],
+   "specList": [
+    {
+     "label": "Function",
+     "value": "On and off smart switch"
+    },
+    {
+     "label": "Wiring",
+     "value": "Single pole, neutral wire required"
+    },
+    {
+     "label": "Network",
+     "value": "2.4 GHz Wi-Fi"
+    },
+    {
+     "label": "Voice",
+     "value": "Alexa, Google Assistant"
+    },
+    {
+     "label": "Install",
+     "value": "Kasa or Tapo app guides setup"
+    }
+   ],
+   "description": "The Kasa HS200 is the plain single pole smart switch that most of the range is built on. The Kasa or Tapo app walks you through the install step by step, you can control the light from anywhere and by voice, and the listing states clearly that a neutral wire and 2.4 GHz Wi-Fi are required.\n\nIts virtue is that it does one job without fuss. It has no dimming, no Matter support and no hub, so there is little to configure, and the physical rocker keeps working if the network drops. The tradeoff is ecosystem breadth: it is built around Alexa and Google, and it will not appear in every smart home app. Compared with the HS220 dimmer, the HS200 is the right choice for hallways, bathrooms and closets where the light is either on or off.\n\nTurn off the breaker, open the box and confirm a white neutral wire before you buy. Photograph the old wiring, fit the switch, name it for the room and test a schedule. Keep the wall plate on, and re-check the Wi-Fi band if the app cannot find the switch during setup.",
+   "bestFor": "A single pole light in a hallway, bathroom or closet that only needs on and off control.",
+   "pros": [
+    "Plain on and off switch with nothing extra to configure",
+    "App-guided install walks you through the wiring",
+    "Voice control through Alexa and Google",
+    "Physical rocker still works if the network drops"
+   ],
+   "cons": [
+    "Needs a neutral wire, which older boxes often lack",
+    "No dimming and no Matter support"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B01EZV35QU?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41eXMRv7wzL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D3KP68S7",
+   "rank": 2,
+   "badge": "Best for Double Switch Boxes",
+   "name": "Kasa Smart Switch 2-Gang HS200-2, Single Pole, Neutral Required",
+   "specs": [
+    "2-gang",
+    "Single pole",
+    "Needs neutral",
+    "2.4 GHz Wi-Fi"
+   ],
+   "specList": [
+    {
+     "label": "Function",
+     "value": "Two smart switches in one set"
+    },
+    {
+     "label": "Wiring",
+     "value": "Single pole, neutral wire required"
+    },
+    {
+     "label": "Network",
+     "value": "2.4 GHz Wi-Fi"
+    },
+    {
+     "label": "Control",
+     "value": "Each switch controls a separate light"
+    },
+    {
+     "label": "Install",
+     "value": "App-guided setup"
+    }
+   ],
+   "description": "The Kasa HS200-2 is aimed at a two-gang box, where two switches sit side by side under one plate. The listing says fitting two switches is now made possible, that each controls a different light, and that a neutral wire is required.\n\nA double box is where smart switch upgrades often stall, because two switches in a narrow space are tight to wire. A matched pair solves the look and the app naming in one go. The tradeoff is the wiring effort: you need a neutral in the box, enough room for two devices and patience with the wire nuts. Compared with the single HS200, you pay for two switches and gain a tidy matched plate.\n\nTurn off the breaker, label which wire belongs to which switch and photograph the box. Fit one switch at a time, name each light in the app and test both before you close the plate. If the box is crowded, ask an electrician to check that it is deep enough.",
+   "bestFor": "A two-gang box in a kitchen or living room where two lights share one plate.",
+   "pros": [
+    "Two matched switches suit a double switch box",
+    "Each switch controls its own light from the app",
+    "App-guided setup helps with the wiring",
+    "Voice and schedule control through the Kasa app"
+   ],
+   "cons": [
+    "Two devices in one box can be tight to wire",
+    "Needs a neutral wire and 2.4 GHz Wi-Fi"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0D3KP68S7?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41gXuVUyBtL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GR1TR26Y",
+   "rank": 3,
+   "badge": "Best Decora Style",
+   "name": "Leviton Decora Smart Switch D315S Wi-Fi, Matter, Alexa, Google, Siri",
+   "specs": [
+    "Decora rocker",
+    "Wi-Fi and Matter",
+    "Alexa Google Siri",
+    "Schedules"
+   ],
+   "specList": [
+    {
+     "label": "Style",
+     "value": "Decora rocker"
+    },
+    {
+     "label": "Protocol",
+     "value": "Wi-Fi, works with Matter"
+    },
+    {
+     "label": "Voice",
+     "value": "Alexa, Google Assistant, Siri"
+    },
+    {
+     "label": "App",
+     "value": "My Leviton"
+    },
+    {
+     "label": "Features",
+     "value": "Schedules including sunset"
+    }
+   ],
+   "description": "The Leviton D315S is a Decora style Wi-Fi smart switch that works with Matter, the My Leviton app, Alexa, Google Assistant and Siri, and supports schedules including exterior lights that come on at sunset. The Decora rocker is the wide, flat style used in most modern wall plates.\n\nLeviton is a long-established wiring brand, and that matters for a device that lives in a wall. The tradeoff is that the Wi-Fi version needs your 2.4 GHz network and the neutral wire, and the listing does not mention dimming, so check the product page if you need it. Compared with the Kasa switches, the Leviton has a more traditional switch feel and a more conventional plate fit.\n\nUse it where the look of the rocker matters, such as a hallway or an entry, and set a sunset schedule for an outdoor light. Confirm your box has a neutral, and use a wall plate that matches your other switches.",
+   "bestFor": "A hallway or entry where a Decora rocker and sunset schedules matter.",
+   "pros": [
+    "Decora rocker matches most modern wall plates",
+    "Works with Matter, Alexa, Google Assistant and Siri",
+    "Schedules include sunset for exterior lights",
+    "Made by a long-established wiring brand"
+   ],
+   "cons": [
+    "Needs a 2.4 GHz network and, typically, a neutral wire",
+    "No dimming described on the listing"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GR1TR26Y?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41bjM2VkhbL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B079775ZZQ",
+   "rank": 4,
+   "badge": "Best Dimmer",
+   "name": "Kasa Smart Dimmer Switch HS220, Single Pole, Neutral Required",
+   "specs": [
+    "Dimmer",
+    "Single pole",
+    "Needs neutral",
+    "Alexa and Google"
+   ],
+   "specList": [
+    {
+     "label": "Function",
+     "value": "Smart dimmer"
+    },
+    {
+     "label": "Wiring",
+     "value": "Single pole, neutral needed"
+    },
+    {
+     "label": "Network",
+     "value": "2.4 GHz Wi-Fi"
+    },
+    {
+     "label": "Voice",
+     "value": "Alexa and Google Assistant"
+    },
+    {
+     "label": "Install",
+     "value": "App-guided setup"
+    }
+   ],
+   "description": "The Kasa HS220 is a single pole smart dimmer that needs a neutral wire and a 2.4 GHz Wi-Fi network. The Kasa or Tapo app guides the install step by step, and you can control the light from anywhere with the app or by voice through Alexa or Google.\n\nA dimmer is the better pick for a living room, where you want a bright evening for cleaning and a low glow for a film. The tradeoff is bulb compatibility: not every LED bulb dims smoothly on every dimmer, and a mismatch shows as flicker or buzzing, so check that your bulbs are dimmable and keep the minimum load in mind. Compared with the HS200, the HS220 adds dimming at the same wiring needs.\n\nSwitch off the breaker, wire the neutral, set the minimum brightness in the app and test with the actual bulbs. If a bulb flickers, raise the minimum level.",
+   "bestFor": "A living room or dining room where dimming matters more than Matter support.",
+   "pros": [
+    "Smart dimming suits a living room used for several activities",
+    "App-guided install walks you through the wiring",
+    "Control from anywhere and by Alexa or Google voice",
+    "Schedules and timers through the Kasa app"
+   ],
+   "cons": [
+    "Needs a neutral wire and a 2.4 GHz network",
+    "Some LED bulbs flicker or buzz on a dimmer"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B079775ZZQ?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41HLBubaRxL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B07724HNTX",
+   "rank": 5,
+   "badge": "Best for 3-Way Circuits",
+   "name": "Kasa Smart 3-Way Switch Kit HS210, Neutral Required, 2.4 GHz Wi-Fi",
+   "specs": [
+    "3-way kit",
+    "Single pole too",
+    "Needs neutral",
+    "Alexa and Google"
+   ],
+   "specList": [
+    {
+     "label": "Circuit",
+     "value": "3-way or single pole"
+    },
+    {
+     "label": "Kit",
+     "value": "Two switches"
+    },
+    {
+     "label": "Wiring",
+     "value": "Neutral wire required"
+    },
+    {
+     "label": "Network",
+     "value": "2.4 GHz Wi-Fi"
+    },
+    {
+     "label": "Install",
+     "value": "App-guided setup"
+    }
+   ],
+   "description": "The Kasa HS210 kit is the one for a 3-way circuit, where a light is controlled from two places such as the top and bottom of a staircase or two doors of a living room. It can also be used as a single pole switch, the app guides setup and it needs a neutral wire and 2.4 GHz Wi-Fi.\n\n3-way wiring is where smart switch installs go wrong. The kit pairs two switches that talk to each other and replace the existing pair, so you control the light from either location, from the app and by voice. The tradeoff is more wiring than a single pole job, and an older house may have unusual 3-way arrangements. Compared with single pole switches, this kit is the only one here that solves the two-location problem directly.\n\nPhotograph the existing wiring before you remove anything, label the travellers and the common, and turn off the breaker. If the box layout does not match the guide, stop and call an electrician.",
+   "bestFor": "A staircase, hallway or living room with a light controlled from two switches.",
+   "pros": [
+    "Kit covers both ends of a 3-way circuit",
+    "Can be used as a single pole switch if needed",
+    "App-guided setup helps with the wiring",
+    "Voice, app and schedule control"
+   ],
+   "cons": [
+    "3-way wiring is more complex and can be confusing in older houses",
+    "Needs a neutral wire and 2.4 GHz Wi-Fi"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B07724HNTX?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41ZE0ksVsRL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B09JZ6W1BH",
+   "rank": 6,
+   "badge": "Best Multi-Pack Value",
+   "name": "GHome Smart 4-Pack Wi-Fi Light Switches, Single Pole, Alexa, Google",
+   "specs": [
+    "4-pack",
+    "Single pole",
+    "Alexa and Google",
+    "App schedules"
+   ],
+   "specList": [
+    {
+     "label": "Quantity",
+     "value": "4 switches"
+    },
+    {
+     "label": "Wiring",
+     "value": "Single pole"
+    },
+    {
+     "label": "Voice",
+     "value": "Alexa and Google"
+    },
+    {
+     "label": "Control",
+     "value": "GHome app, remote and schedules"
+    },
+    {
+     "label": "Install",
+     "value": "DIY with app guidance"
+    }
+   ],
+   "description": "The GHome is a four-pack of single pole Wi-Fi smart switches that works with Alexa and Google Home, with the GHome app walking you through wiring and setup and offering remote control and schedules. The listing describes a DIY install that needs no electrician.\n\nA four-pack is the value route for a floor of single pole lights, since the per-switch cost is lowest here. The tradeoffs are brand and ecosystem: the listing names Alexa and Google but not Apple Home or Matter, and a lesser-known app is a longer-term risk if the maker stops updating it. Compared with the Kasa and Leviton switches, the GHome is less proven and cheaper.\n\nUse it for lights where a failure would not matter much, such as a utility room, and prefer a proven brand for the lights you use most. Confirm the neutral wire, match the app to your assistant and keep the receipt.",
+   "bestFor": "A set of single pole lights where the lowest cost per switch matters most.",
+   "pros": [
+    "Four-pack brings the cost per switch down",
+    "Works with Alexa and Google voice assistants",
+    "App guides wiring and offers schedules",
+    "Single pole switches fit most basic circuits"
+   ],
+   "cons": [
+    "No Apple Home or Matter support listed",
+    "Less established brand and app than Kasa or Leviton"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B09JZ6W1BH?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41-C5S+4vBL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Neutral wire requirement",
+   "explanation": "Most smart switches need a neutral wire, usually white, in the switch box, because the electronics need power even when the light is off. Older houses often have switch boxes with only a line and a load wire. Check before you buy by turning off the breaker and looking in the box, because a switch that needs a neutral cannot be installed without one."
+  },
+  {
+   "criterion": "Single pole, 3-way or more",
+   "explanation": "A single pole switch controls one light from one place. A 3-way circuit controls a light from two places and needs a matching pair, such as the Kasa HS210 kit. Pick the wrong type and the light will not work as expected, so count the switches that control the light before you shop."
+  },
+  {
+   "criterion": "Matter versus single ecosystem",
+   "explanation": "Matter is a cross-platform standard, so a Matter switch such as the Leviton D315S works with Apple Home, Alexa and Google Home. A single-ecosystem switch, such as the Kasa HS200 or the GHome, is fine until you change assistants. If you expect to switch phone or speaker brand, Matter is the safer choice."
+  },
+  {
+   "criterion": "Dimming and bulb compatibility",
+   "explanation": "A smart dimmer, such as the Kasa HS220, needs dimmable bulbs, and cheap LEDs can flicker or buzz on any dimmer. An on and off switch avoids the problem. Check the minimum load, and prefer bulbs that name a compatible dimmer."
+  },
+  {
+   "criterion": "Local control and the cloud",
+   "explanation": "Some Wi-Fi switches depend on the maker's cloud, so a server outage or a discontinued service can break them. Matter devices on the same network can talk locally, which is a point in the Leviton's favour. A physical rocker that still works is the safety net."
+  },
+  {
+   "criterion": "Wall plate fit and feel",
+   "explanation": "Decora style switches have a wide flat rocker, and toggle style ones a small lever. Pick a style that matches your existing plates. A switch that does not fit the plate looks wrong forever."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Neutral wire",
+   "meaning": "A neutral wire completes the circuit back to the panel and gives the switch constant power. Most smart switches need one.",
+   "watchFor": "The Kasa HS200, HS200-2, HS220 and HS210 state that a neutral is needed, so check your box first."
+  },
+  {
+   "spec": "Matter",
+   "meaning": "Matter is a cross-platform smart home standard. A Matter device works with several assistants and can talk locally.",
+   "watchFor": "The Leviton lists Matter, and the Kasa and GHome switches here do not."
+  },
+  {
+   "spec": "Single pole vs 3-way",
+   "meaning": "Single pole means one switch controls the light. 3-way means two switches control it.",
+   "watchFor": "The Kasa HS210 is the 3-way kit, and the others are single pole."
+  },
+  {
+   "spec": "2.4 GHz Wi-Fi",
+   "meaning": "Many smart switches connect only to the 2.4 GHz band, not 5 GHz. Your router must offer it.",
+   "watchFor": "The Kasa HS210 and HS220 list 2.4 GHz, and you may need to separate bands during setup."
+  },
+  {
+   "spec": "Gang",
+   "meaning": "A gang is one switch position in a wall box. A two-gang box holds two switches under one plate.",
+   "watchFor": "The Kasa HS200-2 is built for a two-gang box, and the others suit a single position."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Wiring and circuit fit",
+   "description": "We evaluated each switch on the wiring it needs, including the neutral wire and single pole or 3-way support. We treated unclear wiring information as a risk."
+  },
+  {
+   "title": "Ecosystem support",
+   "description": "We compared Matter, Apple Home, Alexa and Google support, because a switch outlives a phone. The Leviton was the only Matter listing, and the Kasa switches were clear about Alexa and Google. This is an editorial assessment based on published specifications."
+  },
+  {
+   "title": "Dimming and features",
+   "description": "We looked at dimming, schedules and sunset functions, and gave credit to features that solve a real problem."
+  },
+  {
+   "title": "Brand and longevity",
+   "description": "We considered the maker's track record and app support, since a switch lives in the wall for years."
+  },
+  {
+   "title": "Value",
+   "description": "We compared pack sizes and features against the cap. Scores are editorial assessments, never measurements."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Circuit Type",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Plain single pole light",
+      "Kasa HS200",
+      "Simple on and off with app guide"
+     ],
+     [
+      "Two lights in one box",
+      "Kasa HS200-2",
+      "Matched two-gang pair"
+     ],
+     [
+      "Entry or hallway rocker",
+      "Leviton D315S",
+      "Decora style with Matter"
+     ],
+     [
+      "Living room dimming",
+      "Kasa HS220",
+      "Smart dimmer"
+     ],
+     [
+      "Two-switch staircase",
+      "Kasa HS210 kit",
+      "3-way kit"
+     ],
+     [
+      "Many single pole lights",
+      "GHome 4-pack",
+      "Lowest cost per switch"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost per switch",
+      "GHome 4-pack",
+      "Multi-pack value"
+     ],
+     [
+      "Low outlay for one light",
+      "Kasa HS200",
+      "Plain single pole"
+     ],
+     [
+      "Mid-range dimming",
+      "Kasa HS220",
+      "Dimming included"
+     ],
+     [
+      "Mid-range double box",
+      "Kasa HS200-2",
+      "Two switches"
+     ],
+     [
+      "Higher outlay for brand and Matter",
+      "Leviton D315S",
+      "Wiring brand"
+     ],
+     [
+      "Higher outlay for a 3-way kit",
+      "Kasa HS210",
+      "Two switches"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Matter vs Wi-Fi Only",
+   "cards": [
+    {
+     "label": "Matter",
+     "text": "The Leviton D315S works with Apple Home, Alexa and Google Home through Matter. It suits a home that may change assistants."
+    },
+    {
+     "label": "Wi-Fi only",
+     "text": "The Kasa HS200, HS200-2, HS220 and HS210 work with Alexa and Google through the Kasa app. They suit a home that has settled on one or two assistants."
+    }
+   ],
+   "note": "Choose Matter for flexibility and a Wi-Fi switch for the feature, such as dimming or a 3-way kit."
+  },
+  {
+   "subheading": "By Room",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Living room",
+      "Kasa HS220",
+      "Dimming for different uses"
+     ],
+     [
+      "Staircase or long hall",
+      "Kasa HS210 kit",
+      "Two-location control"
+     ],
+     [
+      "Entry with outdoor light",
+      "Leviton D315S",
+      "Sunset schedule"
+     ],
+     [
+      "Kitchen with two lights",
+      "Kasa HS200-2",
+      "Two-gang pair"
+     ],
+     [
+      "Utility rooms",
+      "GHome 4-pack",
+      "Low-cost switches"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Renters and Older Homes Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Check for a neutral wire first. If the box has none, a smart switch will not work, and smart bulbs may be easier. A renter should ask permission before swapping a switch."
+    },
+    {
+     "label": "In this comparison",
+     "text": "Every switch here needs a neutral or lists it as required for most models. The Kasa switches state it clearly."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You use more than one assistant or want a proven wiring brand. The Leviton and the Kasa dimmer fit that."
+    },
+    {
+     "label": "Save if",
+     "text": "You have a floor of simple lights and use one assistant. The GHome four-pack covers it."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Check the Wi-Fi connection",
+   "interval": "Monthly",
+   "why": "A switch that drops off the network stops responding to voice. Check the app for an offline status."
+  },
+  {
+   "task": "Update the app and firmware",
+   "interval": "Twice a year",
+   "why": "Updates fix bugs and security issues. Check that schedules still run after an update."
+  },
+  {
+   "task": "Test the schedules",
+   "interval": "Seasonally",
+   "why": "Sunrise and sunset times shift. Confirm that your lights follow them."
+  },
+  {
+   "task": "Inspect the wall plate and rocker",
+   "interval": "Yearly",
+   "why": "A loose plate or a warm switch is a warning sign. Turn off the breaker and have a qualified person check it."
+  },
+  {
+   "task": "Keep the wiring photo",
+   "interval": "At install",
+   "why": "A photo of the original wiring helps if you replace the switch later. Store it with the manual."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need a neutral wire?",
+   "a": "For most smart switches, yes. Open the box with the breaker off and look for a white wire. If there is none, consider smart bulbs or a switch made for no-neutral boxes."
+  },
+  {
+   "q": "Can I install a smart switch myself?",
+   "a": "Many people do, with the breaker off and the app guide. If anything looks unusual, call a qualified electrician."
+  },
+  {
+   "q": "Will it work if the internet is down?",
+   "a": "The physical rocker still works. Matter devices can also work locally on your network."
+  },
+  {
+   "q": "Do smart switches work with any bulb?",
+   "a": "On and off switches do. A dimmer needs dimmable bulbs, and some LEDs flicker."
+  },
+  {
+   "q": "What is the difference between a smart switch and a smart bulb?",
+   "a": "A switch controls the circuit and works with any bulb. A bulb controls one lamp and fails if someone turns off the wall switch."
+  },
+  {
+   "q": "What is Matter?",
+   "a": "A cross-platform standard so a device works with Apple Home, Alexa and Google Home. It also allows local control."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41eXMRv7wzL._SL500_.jpg"
+}
