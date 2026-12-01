@@ -340,3 +340,74 @@ and the only dollar figures are the slugs' own caps.
 5. First drafts still land short: writer A had 20 of 25 under the 3,000 floor even
    when told to aim at 3,600. Product descriptions are capped at 6 to 11 sentences,
    so the extra length has to be budgeted into the other sections up front.
+
+## RESUME 2026-12-01 (round 22, 45 of 50) - committed locally, NOT pushed
+
+Wave r22 of docs/rounds/PLAN-500.md. Topics: `scripts/clone/list-r22.tsv` / `.txt`.
+Stage A is DONE, do NOT rerun next-batch.mjs or compact.mjs for these slugs.
+Commits: `376d0c4` (Stage A + siblings.mjs), `1f9b60e` (the 45 guides).
+Two Sonnet writers, zero writer skips: A = `scripts/clone/list-r22-A.txt` (22:
+rattan and wicker chairs, recliners, accent chairs, sideboards and cabinets,
+storage benches, TV furniture), B = `scripts/clone/list-r22-B.txt` (23: media
+consoles, dehumidifier, portable AC, electric fireplaces, tower fans, space
+heaters, rug pads, wet dry vacuums, wall sconces, reed diffusers, tapestries,
+shades, faux plants, entryway shoe storage). Both registries hold 1201 guides.
+
+### New tool (round 21 lesson 1, now standard)
+`node scripts/clone/siblings.mjs <slug list> [minOverlap]` prints the product
+lineups (ASIN + name) of the ALREADY PUBLISHED sibling guides for each candidate
+slug. Run it at Stage A, split it per writer into
+`scripts/clone/work/siblings-<round>-<A|B>.md` and name the file in the writer
+prompt as mandatory reading before any lineup is chosen. It worked: no r22 pair
+reaches 0.5 overlap, where r21 had four to fix after writing.
+
+### Dropped (5, reasons in scripts/clone/skip-r22-coord.txt)
+Before Stage A, at neardup:
+- best-smart-led-strip-lights: 1.00 against live best-smart-light-strips.
+- best-non-slip-rug-pads: 1.00 against live best-rug-pads, and would have cloned
+  best-rug-pads-for-hardwood-floors in the same wave.
+After Stage A, from the input.json prices (compact strips them):
+- best-portable-air-conditioners-under-500: pool tops at $369.99, live under-400
+  owns that band.
+- best-electric-fireplaces-under-1000: every "1000" is a 1,000 sq ft heating
+  claim, top price $239.99.
+- best-sideboards-under-1000: pool tops at $399.99, repeats the under-300 lineup.
+After writing:
+- best-wall-hugger-recliners-under-400: only 3 items under the cap, 2 of them the
+  live best-wall-hugger-recliners lineup, so 0.67 with no fourth product to
+  reshuffle. Spec and guide file in `scripts/clone/work/_dropped`.
+Replacement: best-entryway-shoe-storage, the only spare row still unpublished.
+**The spare pool is now empty.** A later round that loses slugs has no refill, so
+r23 should pick replacements from the unused rows of plan-500.tsv instead.
+
+### Gates at commit time
+tsc 0 errors, lint 0 errors (4 pre-existing warnings), `npm run build`
+Compiled successfully + Finished TypeScript, 1240 static pages, 1207 files in
+out/guide, all 45 new pages present, asset 404 check clean, audit-guides ok for
+all 45, no em/en dashes, no brackets, no testing claims, no rating or review
+data. In visible prose the only dollar figures are each guide's own cap; the
+`$1`/`$14`-style hits in out/*.html are React Flight payload references, so grep
+the data files or strip `<script>` blocks before judging that check.
+
+### Still to do
+- Push after the user approves, then `node scripts/indexnow.mjs --diff d2780fd`.
+- Next wave: r23 rows in scripts/clone/plan-500.tsv (`awk -F'\t' '$5=="r23"'`).
+- Unfinished r22 slugs (should print nothing):
+  `for s in $(cat scripts/clone/list-r22.txt); do [ -f data/guides/$s.ts ] || echo $s; done`
+
+### Findings worth carrying forward
+1. siblings.mjs before writing removed the whole r21 fix cycle. Keep it in the
+   per-wave checklist, and keep the per-writer split so the file stays readable.
+2. Judge a price tier from `input.json`, not the compact file, and do it right
+   after next-batch. Three tiers died at zero writing cost this round that way.
+   A "1000" in a heater or fireplace pool is almost always sq ft, not dollars.
+3. A tier whose pool has exactly 3 under-cap items is still a trap: if 2 of them
+   are the live parent's picks, the overlap cannot be fixed. Check the 3 against
+   siblings.mjs output before handing the topic to a writer.
+4. Writer B put "We do not publish ratings or review counts." in all 23 guides.
+   It is honest and allowed, but it is identical boilerplate; tell the next
+   writers to vary that line or leave it out.
+5. "weight ratings" and "pint ratings" are legitimate and must not be confused
+   with star ratings when grepping for `ratings`.
+6. Writer drafts still land at 3,000 to 3,400 with the 3,400 target, so keep
+   asking for 3,400.
