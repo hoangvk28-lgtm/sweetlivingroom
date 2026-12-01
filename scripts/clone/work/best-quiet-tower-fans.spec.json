@@ -1,0 +1,588 @@
+{
+ "guideSlug": "best-quiet-tower-fans",
+ "categorySlug": "electronics",
+ "mainKeyword": "quiet tower fan",
+ "guideTitle": "Best Quiet Tower Fans (2026)",
+ "metaTitle": "Best Quiet Tower Fans (2026)",
+ "metaDescription": "Quiet tower fans compared on stated decibels, DC motors, speed steps, sleep modes and airflow reach, with notes on how loud low and high speeds really are.",
+ "lastUpdated": "2026-12-01",
+ "readTime": "13 min",
+ "heroImage": "https://m.media-amazon.com/images/I/4132PDi5bAL._SL500_.jpg",
+ "expertTake": "The DREO 519 is the best overall pick because it pairs a brushless DC motor with nine speeds and a 42 inch bladeless body that sits low in noise at the bottom of its range. The Levoit 28 dB model is the value pick for a bedroom with auto mode. Skip the quietest claims on any listing, because the decibel figure is always the lowest speed in a lab, not the speed you will actually use.",
+ "introParagraphs": [
+  "A tower fan earns its place by being the quiet one in the room, standing narrow, oscillating gently and fading into the background at night. Whether it does that depends on three things the box rarely explains: the type of motor, the number of speed steps, and how the noise rises as you move up the dial.",
+  "This guide ranks tower fans by how they behave at low and medium speed, where you will use them for sleeping and reading, rather than by headline airflow. We compare stated decibel figures, DC and AC motors, speed counts, timers and modes, and we say plainly when the quiet claim covers only the lowest setting."
+ ],
+ "products": [
+  {
+   "id": "B08P4Z3B5X",
+   "badge": "Best Overall",
+   "name": "DREO Tower Fan 519, 42 Inch Bladeless, DC Motor, 9 Speeds, 28 ft/s",
+   "specs": [
+    "42 in bladeless",
+    "9 speeds",
+    "DC motor"
+   ],
+   "specList": [
+    {
+     "label": "Height",
+     "value": "42 in"
+    },
+    {
+     "label": "Motor",
+     "value": "Brushless DC"
+    },
+    {
+     "label": "Speeds",
+     "value": "9, with 4 modes"
+    },
+    {
+     "label": "Airflow",
+     "value": "Up to 28 ft/s stated"
+    },
+    {
+     "label": "Oscillation",
+     "value": "90 degrees"
+    }
+   ],
+   "description": "The DREO 519 is a 42 inch bladeless tower with a brushless DC motor tuned for low noise. It offers nine speeds and four modes, a stated airflow of up to 28 feet per second and 90 degree oscillation. The long run of speed steps is the real quiet feature: you can sit between two steps instead of jumping from whisper to gale.\n\nThe tradeoff is price tier, which is near the upper end of this group. Compared with the Levoit 28 dB tower, it offers more speed steps and a taller body that reaches a sofa or a bed more evenly. Against the cheaper DREO models, it is the more adjustable of the line. A DC motor draws less power at low speed than an AC motor, which also helps a fan that runs overnight.\n\nSet it a few feet from the bed or sofa and aim the oscillation across the sleeping area rather than at your face. Wipe the vents with a damp cloth every few weeks, since dust on the intake adds a whisper to the airflow. Keep the cord clear of the base to avoid a trip.",
+   "bestFor": "A bedroom or living room fan that you run all night at low speed.",
+   "pros": [
+    "Nine speeds let you pick a quiet in-between setting",
+    "Brushless DC motor tuned for low noise",
+    "42 inch height reaches a sofa or a bed evenly",
+    "Four modes include a sleep-friendly setting"
+   ],
+   "cons": [
+    "Higher price tier than the cheaper DREO models",
+    "Quiet claim applies to low speeds only"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B08P4Z3B5X?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/4132PDi5bAL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0BVZFQ4DF",
+   "badge": "Best Value",
+   "name": "Levoit 28 dB Tower Fan, 28 ft/s, 90 Degree Oscillation, Auto Mode and Remote",
+   "specs": [
+    "28 dB stated",
+    "Auto mode",
+    "Remote"
+   ],
+   "specList": [
+    {
+     "label": "Noise",
+     "value": "28 dB stated"
+    },
+    {
+     "label": "Airflow",
+     "value": "Up to 28 ft/s"
+    },
+    {
+     "label": "Oscillation",
+     "value": "90 degrees"
+    },
+    {
+     "label": "Modes",
+     "value": "Auto, sleep and others"
+    },
+    {
+     "label": "Control",
+     "value": "Remote"
+    }
+   ],
+   "description": "The Levoit lists a 28 decibel noise figure, an airflow of up to 28 feet per second and 90 degree oscillation. Its Auto mode adjusts the fan speed to the room temperature, which suits an overnight run where you do not want to wake and tweak the dial. A remote and a sleep mode are included.\n\nThe quiet figure is the lowest speed in a lab, so expect more sound as you climb. It is the second cheapest in this group by price tier, which makes it the value choice. Compared with the DREO 519, it has fewer speed steps and a shorter body, but the Auto mode is a real convenience. Against the Honeywell, it has a more modern DC feel and a stated noise figure.\n\nPlace it on a hard floor and keep the rear intake a few inches from the wall. Vacuum the grille and the intake each month, because dust adds noise and cuts airflow. Replace the remote battery before it fails, since the unit is far less pleasant without it.",
+   "bestFor": "A bedroom where auto mode and a low price matter more than speed steps.",
+   "pros": [
+    "Stated noise figure of 28 dB at the lowest setting",
+    "Auto mode adjusts speed to the room",
+    "Remote and sleep mode included",
+    "Second lowest price tier of the group"
+   ],
+   "cons": [
+    "Fewer speed steps than the nine-speed DREO",
+    "Quiet figure applies to the lowest speed only"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0BVZFQ4DF?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31lXmYJeMpL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DZ6VRPT7",
+   "badge": "Best for Small Bedrooms",
+   "name": "DREO Bedroom Tower Fan, 26 ft/s, 33 Foot Reach, 28 dB, 8 Hour Timer",
+   "specs": [
+    "28 dB stated",
+    "8 hour timer",
+    "4 speeds"
+   ],
+   "specList": [
+    {
+     "label": "Noise",
+     "value": "28 dB stated"
+    },
+    {
+     "label": "Airflow",
+     "value": "26 ft/s, reach to 33 ft"
+    },
+    {
+     "label": "Speeds",
+     "value": "4, with 3 modes"
+    },
+    {
+     "label": "Timer",
+     "value": "8 hours"
+    },
+    {
+     "label": "Oscillation",
+     "value": "90 degrees"
+    }
+   ],
+   "description": "This is the cheapest tower in the group. It lists 26 feet per second of airflow, a reach of up to 33 feet, four speeds, three modes, an 8 hour timer and a stated noise of 28 decibels. The listing leans on a hypersilent design for night use.\n\nFour speeds is the compromise. You get fewer in-between settings than the DREO 519, so the step from low to medium is bigger and the noise rises more abruptly. For a small bedroom that is fine, since you rarely need the top speed. Against the Levoit, it has a timer and a similar noise claim, but no Auto mode.\n\nUse the timer to turn it off after you fall asleep, since a fan running all night in a cool room is wasted. Dust the intake and grille every couple of weeks. A small tower like this is easy to move between rooms, which makes it the sensible second fan.",
+   "bestFor": "A small bedroom where you want a timer and the lowest price.",
+   "pros": [
+    "Lowest price tier of the group",
+    "8 hour timer to switch off after sleep",
+    "Stated noise of 28 dB at the lowest setting",
+    "33 foot reach for a small room"
+   ],
+   "cons": [
+    "Only four speeds, so bigger steps in noise",
+    "No auto mode"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0DZ6VRPT7?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31MyHN2nQ3L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B08P5NNNL5",
+   "badge": "Best Remote Control",
+   "name": "DREO Quiet Tower Fan, 26 ft/s, 28 dB, 5 Speeds, 4 Modes and Remote",
+   "specs": [
+    "28 dB stated",
+    "5 speeds",
+    "4 modes"
+   ],
+   "specList": [
+    {
+     "label": "Noise",
+     "value": "28 dB stated"
+    },
+    {
+     "label": "Airflow",
+     "value": "26 ft/s"
+    },
+    {
+     "label": "Speeds",
+     "value": "5"
+    },
+    {
+     "label": "Modes",
+     "value": "4"
+    },
+    {
+     "label": "Control",
+     "value": "Remote"
+    }
+   ],
+   "description": "This DREO adds a remote to the basic bedroom tower. It has five speeds, four modes, a 90 degree oscillation, a stated airflow of 26 feet per second and a 28 decibel noise figure with TurboSilent technology. The listing says it delivers a gentle breeze at the low end.\n\nThe step from the four-speed bedroom model is small but worth it, because a fifth speed gives a smoother ramp. It sits in the middle of the price tiers, so the cost is modest. Compared with the DREO 519, it has fewer speeds and a lower height, but a remote makes it easy to adjust from bed.\n\nPlace the remote on the nightstand and keep a spare battery in the drawer. Wipe the front vents with a soft cloth. Keep the fan on a flat surface so the oscillation does not walk it across the floor.",
+   "bestFor": "A bedroom where you want a remote and five speed steps.",
+   "pros": [
+    "Five speeds and four modes",
+    "Remote for adjusting from bed",
+    "Stated noise of 28 dB at low speed",
+    "Mid price tier"
+   ],
+   "cons": [
+    "Fewer speeds than the nine-speed DREO",
+    "Remote is the only extended control"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B08P5NNNL5?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/315ub4z9dYL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GVD6D2KL",
+   "badge": "Best Adjustable Height",
+   "name": "Levoit Bladeless Tower Fan, 36 to 47 Inch Adjustable Height, 28 dB, 23 ft/s",
+   "specs": [
+    "36 to 47 in tall",
+    "28 dB stated",
+    "23 ft/s"
+   ],
+   "specList": [
+    {
+     "label": "Height",
+     "value": "36 to 47 in adjustable"
+    },
+    {
+     "label": "Noise",
+     "value": "28 dB stated"
+    },
+    {
+     "label": "Airflow",
+     "value": "Up to 23 ft/s"
+    },
+    {
+     "label": "Design",
+     "value": "Bladeless, removable lower section"
+    },
+    {
+     "label": "Oscillation",
+     "value": "90 degrees"
+    }
+   ],
+   "description": "The adjustable Levoit is built for different beds and sofas. The height moves from 36 to 47 inches, which suits a high bed, and the lower section can be removed to convert it to a shorter tower. The listing states 28 decibels, up to 23 feet per second and 90 degree oscillation.\n\nThe lower airflow figure compared with the 28 feet per second towers is the tradeoff, but a fan aimed correctly at a bed needs less speed. Compared with the DREO 519, the adjustable height gives more control over where the air lands. It sits in the upper middle of the price tiers.\n\nSet the height so the air passes over your torso rather than your face. Keep the removed section somewhere safe, since the fan is less useful if you lose it. Clean the vents monthly and wipe the telescoping section.",
+   "bestFor": "A tall bed or a sofa where you want to set where the air lands.",
+   "pros": [
+    "36 to 47 inch adjustable height",
+    "Lower section removes for a shorter fan",
+    "Stated noise of 28 dB at low speed",
+    "Bladeless design is easy to wipe"
+   ],
+   "cons": [
+    "23 ft/s is lower than the other towers",
+    "Extra section is easy to misplace"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0GVD6D2KL?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31DHmpkkdHL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B01N0LQJN6",
+   "badge": "Best Established Brand",
+   "name": "Honeywell QuietSet Whole Room Tower Fan HYF290B with Remote, Black",
+   "specs": [
+    "Whole room",
+    "Remote nests in back",
+    "Black"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "HYF290B"
+    },
+    {
+     "label": "Design",
+     "value": "Oscillating tower"
+    },
+    {
+     "label": "Control",
+     "value": "Remote stored in the fan"
+    },
+    {
+     "label": "Finish",
+     "value": "Black"
+    },
+    {
+     "label": "Positioning",
+     "value": "Whole room circulation"
+    }
+   ],
+   "description": "The Honeywell QuietSet is the established-name pick: a whole-room oscillating tower with a remote that nests in the back of the housing. The listing frames it as a way to improve air circulation and give an air conditioner a break. It does not state a decibel figure in the details we reviewed.\n\nThat missing figure is the point of comparison. Against the DREO and Levoit models, it gives you less noise data, so you rely on the brand and the QuietSet label. It sits in the middle of the price tiers, and the remote storage is a small practical advantage. A black finish blends with a TV console or a dark bedroom.\n\nPlace it with a few inches behind it for the intake and wipe the vents every few weeks. Keep the remote in its slot so it is not lost. If you are sensitive to noise, check how it sounds in the first night and be ready to return it.",
+   "bestFor": "A buyer who wants a familiar brand and does not need a stated decibel figure.",
+   "pros": [
+    "Remote stores in the back of the unit",
+    "Whole-room circulation positioning",
+    "Black finish suits a dark room",
+    "Mid price tier"
+   ],
+   "cons": [
+    "No stated noise figure in the details reviewed",
+    "Less feature data than the DC motor models"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B01N0LQJN6?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41aHp+MyIVL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Decibels and what they hide",
+   "explanation": "A 28 decibel claim is a whisper, but it is measured at the lowest speed in a quiet lab. The Levoit and DREO towers state 28, and the sound rises at medium and high speed. Look for a long run of speed steps, such as the DREO 519's nine, so you can stay low and still feel air."
+  },
+  {
+   "criterion": "DC motor versus AC motor",
+   "explanation": "A brushless DC motor changes speed smoothly and uses less power at low speed, and it tends to be quieter. An AC motor is simpler and cheaper but hums more. The DREO 519 uses DC, while many budget towers use AC, so the motor type is a good clue when no decibel figure is listed."
+  },
+  {
+   "criterion": "Speed steps and modes",
+   "explanation": "More speed steps give a smoother ramp. Four speeds, as on the small DREO, means bigger jumps, while nine, as on the 519, lets you sit between steps. Sleep, auto and natural modes vary the speed or slow the fan overnight."
+  },
+  {
+   "criterion": "Height and airflow reach",
+   "explanation": "A taller tower sends air higher, which suits a bed. A 42 inch tower like the DREO 519 reaches a bed and a sofa, while a 36 to 47 inch adjustable tower like the Levoit lets you choose. A stated airflow in feet per second matters less than aim and distance."
+  },
+  {
+   "criterion": "Timer and remote",
+   "explanation": "An 8 hour timer, as on the small DREO, means the fan switches off after you sleep. A remote lets you adjust from bed, and the Honeywell stores it in the back. Both reduce the number of times you get up."
+  },
+  {
+   "criterion": "Footprint and placement",
+   "explanation": "A tower is narrow, but it needs a few inches behind it for the intake and a clear path for the oscillation. Place it away from curtains, and check that the base is stable on a rug. A wide base is steadier than a narrow one."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Stated dB",
+   "meaning": "The noise level at the lowest speed in a lab. It is a best case, not the level at medium or high speed.",
+   "watchFor": "The Levoit and the bedroom DREO state 28 decibels, while the Honeywell lists none."
+  },
+  {
+   "spec": "Brushless DC motor",
+   "meaning": "A motor that adjusts speed smoothly and uses less energy at low speed. It is usually quieter than an AC motor.",
+   "watchFor": "The DREO 519 lists a brushless DC motor."
+  },
+  {
+   "spec": "Feet per second",
+   "meaning": "Air velocity at the fan face, not the cooling distance. Higher numbers mean a stronger stream near the fan.",
+   "watchFor": "The DREO 519 and Levoit 28 dB list 28, while the adjustable Levoit lists 23."
+  },
+  {
+   "spec": "Oscillation angle",
+   "meaning": "How far the fan sweeps from side to side. A wider angle covers more of the room but weakens the airflow in any one spot.",
+   "watchFor": "Most of these list 90 degrees."
+  },
+  {
+   "spec": "Bladeless",
+   "meaning": "A tower with an enclosed impeller rather than visible blades. It is easier to wipe and safer around children.",
+   "watchFor": "The DREO 519 and adjustable Levoit are listed as bladeless."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Stated noise and motor",
+   "description": "We evaluated each fan on the decibel figure and motor type in its listing. The Levoit and DREO towers state 28 decibels, and the DREO 519 lists a DC motor. We have not handled any of these fans."
+  },
+  {
+   "title": "Speed steps and modes",
+   "description": "We compared the number of speeds and the sleep and auto modes. The DREO 519 has nine speeds and the small DREO has four. Owner feedback patterns often mention fans that are quiet on low and loud at the middle."
+  },
+  {
+   "title": "Height and reach",
+   "description": "We looked at body height, airflow reach and oscillation angle. The adjustable Levoit and the DREO 519 reach the furthest."
+  },
+  {
+   "title": "Distinct from our other tower fan guides",
+   "description": "We avoided repeating the under 50, 100 and 150 lineups, and picked towers for noise rather than price. Where a model overlaps, we say why it earns a place. We do not publish ratings or review counts."
+  },
+  {
+   "title": "Value and price tier",
+   "description": "We used price tier only to order the picks, from the small DREO at the low end to the DREO 519 at the high end. Prices move, so the buy button shows the current figure. Editorial scores are assessments, not measurements."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Noise Sensitivity",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lightest sleeper",
+      "DREO 519",
+      "Nine speeds, DC motor"
+     ],
+     [
+      "Sleeper wanting auto mode",
+      "Levoit 28 dB",
+      "Auto adjusts to the room"
+     ],
+     [
+      "Small bedroom",
+      "DREO bedroom 4-speed",
+      "Timer, 28 dB stated"
+     ],
+     [
+      "Remote from bed",
+      "DREO 5-speed",
+      "Remote and 4 modes"
+     ],
+     [
+      "No decibel data needed",
+      "Honeywell QuietSet",
+      "Familiar brand"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest price tier",
+      "DREO bedroom 4-speed",
+      "Cheapest of 10 candidates"
+     ],
+     [
+      "Lower tier",
+      "Levoit 28 dB",
+      "Second cheapest"
+     ],
+     [
+      "Lower-middle",
+      "DREO 5-speed",
+      "Fifth cheapest"
+     ],
+     [
+      "Middle",
+      "Honeywell or adjustable Levoit",
+      "Sixth and seventh of 10"
+     ],
+     [
+      "Upper",
+      "DREO 519",
+      "Eighth, most speed steps"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Fixed Height vs Adjustable Height",
+   "cards": [
+    {
+     "label": "Fixed, like DREO 519",
+     "text": "Simple and stable, with no parts to lose. The air lands where the height puts it."
+    },
+    {
+     "label": "Adjustable, like the Levoit 36 to 47 inch",
+     "text": "You can set the height for a high bed or a sofa. It adds a joint and a section to manage."
+    }
+   ],
+   "note": "Choose fixed for most rooms. Choose adjustable if the bed is high or the fan serves several spots."
+  },
+  {
+   "subheading": "By Control Style",
+   "table": {
+    "headers": [
+     "Control",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Auto mode",
+      "Levoit 28 dB",
+      "Adjusts speed to the room"
+     ],
+     [
+      "Timer",
+      "DREO bedroom 4-speed",
+      "8 hour timer"
+     ],
+     [
+      "Remote",
+      "DREO 5-speed",
+      "Remote with 4 modes"
+     ],
+     [
+      "Remote stored on unit",
+      "Honeywell",
+      "Nests in the back"
+     ],
+     [
+      "Most granular",
+      "DREO 519",
+      "Nine speeds"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Bedrooms Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A stated low-speed noise figure, a DC motor, a timer or sleep mode, and a body that clears the headboard."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The DREO 519 and the Levoit 28 dB are the closest to those requirements, with the DREO leading on speed steps."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You sleep lightly, run the fan all night or want a long run of speed steps. The DREO 519 is the model for that."
+    },
+    {
+     "label": "Save if",
+     "text": "You need a fan for a short season or a small room. The bedroom DREO does the basics for less."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Wipe the vents and grille",
+   "interval": "Every 2 to 4 weeks",
+   "why": "Dust on the intake adds noise and cuts airflow. A damp cloth or a vacuum brush works."
+  },
+  {
+   "task": "Vacuum the rear intake",
+   "interval": "Monthly in use",
+   "why": "Dust builds behind the fan where you rarely look. Clean it with the unit off."
+  },
+  {
+   "task": "Check the base and cord",
+   "interval": "Every 3 months",
+   "why": "A loose base wobbles and adds noise. A frayed cord is a hazard."
+  },
+  {
+   "task": "Replace the remote battery",
+   "interval": "Once a year",
+   "why": "A dead remote makes the fan awkward to use. Keep a spare in a drawer."
+  },
+  {
+   "task": "Store covered in winter",
+   "interval": "End of season",
+   "why": "A cover keeps dust out of the impeller and vents. Store upright to protect the base."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How quiet is a quiet tower fan?",
+   "a": "At the lowest speed the best ones state about 28 decibels, which is a whisper. At medium and high speed they are louder, so check how far up the dial you will need to go."
+  },
+  {
+   "q": "Is a DC motor really quieter?",
+   "a": "Generally yes. A brushless DC motor changes speed smoothly and hums less than an AC motor, and it uses less power at low speed."
+  },
+  {
+   "q": "Does a tower fan cool the room?",
+   "a": "No. It cools people by moving air across skin. Turn it off when you leave the room."
+  },
+  {
+   "q": "Which is better for sleeping, more speeds or a timer?",
+   "a": "More speeds give a quieter in-between setting, and a timer switches the fan off after you sleep. Ideally you want both."
+  },
+  {
+   "q": "Are bladeless towers safer?",
+   "a": "The impeller is enclosed, so fingers cannot reach a blade. They are also easier to wipe."
+  },
+  {
+   "q": "Do prices change for tower fans?",
+   "a": "Yes. We order by price tier only, and the buy button shows the current figure. Prices rise in summer and fall in winter."
+  }
+ ],
+ "relatedGuides": []
+}
