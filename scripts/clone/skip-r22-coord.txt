@@ -1,0 +1,8 @@
+# r22 coordinator skips (decided before Stage A, 2026-12-01)
+best-smart-led-strip-lights	neardup 1.00 against live best-smart-light-strips and led-strip-lights-living-room; same intent, no separating angle
+best-non-slip-rug-pads	neardup 1.00 against live best-rug-pads and best-non-slip-rugs; rug pads are non-slip by definition and the lineup would clone best-rug-pads-for-hardwood-floors in this same wave
+# Replacement pulled from the spare pool: best-entryway-shoe-storage (the only spare still unpublished)
+# Dropped after Stage A, from the input.json prices (compact strips them)
+best-portable-air-conditioners-under-500	pool tops out at $369.99 and is the same lineup as under-300; live best-portable-air-conditioners-under-400 already owns that band, so the tier cannot separate
+best-electric-fireplaces-under-1000	cap poisoned: every "1000" in the pool is a 1,000 sq ft heating claim, top price $239.99, so the tier is indistinguishable from best-electric-fireplaces-under-200
+best-sideboards-under-1000	pool tops out at $399.99 and repeats the under-300 lineup; no items in the upper band
