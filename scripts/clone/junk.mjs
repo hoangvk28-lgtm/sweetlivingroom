@@ -51,6 +51,6 @@ const SOFT = [/\badapter\b/, /\bcompatible with\b/];
 const MACHINE = /\b(inverters?|power stations?)\b/;
 export function isJunk(title = "") {
   const t = title.toLowerCase();
-  if (PHRASES.some((re) => re.test(t)) || PET_FURNITURE.some((re) => re.test(t)) || LEADING.test(title)) return true;
+  if (PHRASES.some((re) => re.test(t)) || PET_FURNITURE.some((re) => re.test(t)) || LEADING.test(title.replace(/\bbean ?bags?\b/gi, "beanbag"))) return true; // "Bean Bag Chair" is furniture, not a bag
   return !MACHINE.test(t) && SOFT.some((re) => re.test(t));
 }
