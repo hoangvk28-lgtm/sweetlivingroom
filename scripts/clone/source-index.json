@@ -9141,5 +9141,461 @@
   "title": "",
   "asins": [],
   "status": "inprogress"
+ },
+ {
+  "slug": "best-faux-bonsai-trees",
+  "category": "decor-styling",
+  "mainKeyword": "faux bonsai tree",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-large-floor-planters",
+  "category": "decor-styling",
+  "mainKeyword": "large floor planter",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ceramic-planters",
+  "category": "decor-styling",
+  "mainKeyword": "ceramic planter",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-modern-vases",
+  "category": "decor-styling",
+  "mainKeyword": "modern vase",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-ceramic-vases",
+  "category": "decor-styling",
+  "mainKeyword": "ceramic vase",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-glass-vases",
+  "category": "decor-styling",
+  "mainKeyword": "glass vase",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-wall-mounts-under-30",
+  "category": "electronics",
+  "mainKeyword": "tv wall mounts under 30",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-full-motion-tv-mounts-under-100",
+  "category": "electronics",
+  "mainKeyword": "full motion tv mounts under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-surge-protectors-under-30",
+  "category": "electronics",
+  "mainKeyword": "surge protectors under 30",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-universal-remotes-under-100",
+  "category": "electronics",
+  "mainKeyword": "universal remotes under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-digital-photo-frames-under-50",
+  "category": "electronics",
+  "mainKeyword": "digital photo frames under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-indoor-security-cameras-under-50",
+  "category": "electronics",
+  "mainKeyword": "indoor security cameras under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-karaoke-machines-under-100",
+  "category": "electronics",
+  "mainKeyword": "karaoke machines under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-large-room-humidifiers",
+  "category": "electronics",
+  "mainKeyword": "large room humidifier",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cool-mist-humidifiers",
+  "category": "electronics",
+  "mainKeyword": "cool mist humidifier",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-quiet-dehumidifiers",
+  "category": "electronics",
+  "mainKeyword": "quiet dehumidifier",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-realistic-electric-fireplaces",
+  "category": "electronics",
+  "mainKeyword": "realistic electric fireplace",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-corner-electric-fireplaces",
+  "category": "electronics",
+  "mainKeyword": "corner electric fireplace",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-infrared-electric-fireplaces",
+  "category": "electronics",
+  "mainKeyword": "infrared electric fireplace",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cove-lighting-kits",
+  "category": "lighting",
+  "mainKeyword": "cove lighting led strip",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-smart-wall-lights",
+  "category": "lighting",
+  "mainKeyword": "smart wall light",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reclining-loveseats-under-700",
+  "category": "sofas-seating",
+  "mainKeyword": "reclining loveseats under 700",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reclining-sectionals-under-1500",
+  "category": "sofas-seating",
+  "mainKeyword": "reclining sectionals under 1500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-leather-sectionals-under-1500",
+  "category": "sofas-seating",
+  "mainKeyword": "leather sectionals under 1500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-u-shaped-sectionals-under-1500",
+  "category": "sofas-seating",
+  "mainKeyword": "u shaped sectionals under 1500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-l-shaped-sectionals-under-800",
+  "category": "sofas-seating",
+  "mainKeyword": "l shaped sectionals under 800",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-modular-sofas-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "modular sofas under 500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-modular-sofas-under-2000",
+  "category": "sofas-seating",
+  "mainKeyword": "modular sofas under 2000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-boucle-sofas-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "boucle sofas under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-linen-sofas-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "linen sofas under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-performance-fabric-sofas-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "performance fabric sofas under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-teddy-accent-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "teddy sherpa accent chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cane-accent-chairs",
+  "category": "sofas-seating",
+  "mainKeyword": "cane accent chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-reading-chairs-for-adults",
+  "category": "sofas-seating",
+  "mainKeyword": "comfy reading chair",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-chairs-for-elderly",
+  "category": "sofas-seating",
+  "mainKeyword": "chair for elderly",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-storage-baskets-under-30",
+  "category": "storage-media",
+  "mainKeyword": "storage baskets under 30",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-magazine-racks-under-30",
+  "category": "storage-media",
+  "mainKeyword": "magazine racks under 30",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-vinyl-record-storage-under-100",
+  "category": "storage-media",
+  "mainKeyword": "vinyl record storage under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-shoe-cabinets-under-200",
+  "category": "storage-media",
+  "mainKeyword": "shoe cabinets under 200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bar-carts-under-100",
+  "category": "storage-media",
+  "mainKeyword": "bar carts under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-tray-tables-under-50",
+  "category": "storage-media",
+  "mainKeyword": "tv tray tables under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-lap-desks-under-30",
+  "category": "storage-media",
+  "mainKeyword": "lap desks under 30",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-plant-stands-under-50",
+  "category": "storage-media",
+  "mainKeyword": "plant stands under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bookshelves-for-small-spaces",
+  "category": "storage-media",
+  "mainKeyword": "narrow bookshelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-industrial-bookshelves",
+  "category": "storage-media",
+  "mainKeyword": "industrial bookshelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-corner-bookshelves",
+  "category": "storage-media",
+  "mainKeyword": "corner bookshelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-barrister-bookcases",
+  "category": "storage-media",
+  "mainKeyword": "barrister bookcase",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-kids-bookshelves",
+  "category": "storage-media",
+  "mainKeyword": "kids bookshelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tall-bookshelves",
+  "category": "storage-media",
+  "mainKeyword": "tall bookshelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-cube-bookshelves",
+  "category": "storage-media",
+  "mainKeyword": "cube bookshelf",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-boho-vases",
+  "category": "decor-styling",
+  "mainKeyword": "boho vase",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-deep-seat-sofas-under-1000",
+  "category": "sofas-seating",
+  "mainKeyword": "deep seat sofas under 1000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-display-cabinets-with-glass-doors",
+  "category": "storage-media",
+  "mainKeyword": "display cabinet glass doors",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-fluted-sideboards",
+  "category": "storage-media",
+  "mainKeyword": "fluted sideboard",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-mid-century-sideboards",
+  "category": "storage-media",
+  "mainKeyword": "mid century sideboard",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tv-backlights",
+  "category": "lighting",
+  "mainKeyword": "tv backlight",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-high-seat-chairs-for-seniors",
+  "category": "sofas-seating",
+  "mainKeyword": "high seat chair for elderly",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
  }
 ]
