@@ -35,3 +35,4 @@ best-wall-art-sets-of-3-under-75: no or too few real items in the tier price ban
 best-wood-slat-wall-panels-under-150: no or too few real items in the tier price band at Stage A (under-cap below 4 or in-band below 3)
 best-wood-wall-art-under-50: no or too few real items in the tier price band at Stage A (under-cap below 4 or in-band below 3)
 best-fleece-throw-blankets-under-30: no or too few real items in the tier price band at Stage A (under-cap below 4 or in-band below 3)
+best-drum-coffee-tables-under-200: both products in live best-drum-coffee-tables-under-300 (overlap 1.00), no other real drum table under cap
