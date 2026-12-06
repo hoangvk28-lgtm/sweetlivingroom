@@ -1,0 +1,643 @@
+{
+ "guideSlug": "best-43-inch-tvs",
+ "categorySlug": "electronics",
+ "mainKeyword": "43 inch tvs",
+ "guideTitle": "Best 43 Inch TVs (2026)",
+ "metaTitle": "Best 43 Inch TVs for Small Living Rooms (2026)",
+ "metaDescription": "Seven 43 inch 4K TVs compared by smart platform, panel type, ports and processing, for small living rooms, bedrooms and secondary screens.",
+ "lastUpdated": "2026-12-06",
+ "readTime": "14 min",
+ "expertTake": "The Sony BRAVIA 3 II is the best overall pick for picture processing and Dolby Vision and Atmos support. The Roku Select is the value pick for simple, dependable streaming. Skip the category if you want a main living room screen: this size suits a bedroom, a desk or a small apartment, and a larger set will serve a lounge better.",
+ "introParagraphs": [
+  "A compact television is bought for a small room, a bedroom or a second screen, and the right one depends less on headline picture claims than on the operating system, the number of inputs and how it looks from a short distance. A screen of this size is easy to place, but compromises hide in the details.",
+  "We compared seven models on smart platform, panel and backlight type, processing, audio features and ports, using the listing specifications and patterns in owner feedback. We did not rank by marketing names, because labels such as mini LED and QLED mean less on a small panel than on a large one."
+ ],
+ "products": [
+  {
+   "id": "B0GM2DPGNT",
+   "badge": "Best Overall",
+   "name": "Sony 43 Inch BRAVIA 3 II 4K HDR Google TV with XR Processor",
+   "specs": [
+    "43 inch 4K",
+    "XR processor",
+    "Dolby Vision and Atmos",
+    "Google TV"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "43 inch LED, 4K HDR"
+    },
+    {
+     "label": "Processor",
+     "value": "XR processor with AI scene recognition"
+    },
+    {
+     "label": "HDR audio",
+     "value": "Dolby Vision and Dolby Atmos"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Google TV with Gemini"
+    },
+    {
+     "label": "Extras",
+     "value": "Sony Pictures Core and IMAX Enhanced access"
+    }
+   ],
+   "description": "The BRAVIA 3 II is a 43 inch LED 4K television with Sony's XR processor, support for Dolby Vision and Dolby Atmos, and Google TV with Gemini. The listing says the processor uses AI scene recognition to adjust colour, contrast and clarity, and that the set supports a large collection of IMAX Enhanced titles. For a compact set, the Dolby Vision and Atmos support is the distinctive detail, since many small TVs stop at basic HDR.\n\nAt this size the processor matters more than the backlight claims. Small panels have limited room for dimming zones, so processing, upscaling and motion handling carry most of the picture quality. Compared with the BRAVIA 2 II, it moves from the X1 processor to the XR processor, a tier above in Sony's own line up.\n\nA 43 inch screen is about 37.5 inches wide and 21 inches tall, so it fits a dresser or a narrow media console. Plan the wall mount or the stand width, check which ports you need before you buy, and leave a few inches behind it for ventilation.",
+   "bestFor": "Buyers who want the strongest picture processing in a compact set.",
+   "pros": [
+    "XR processor and AI scene recognition named in the listing",
+    "Dolby Vision and Atmos support on a small screen",
+    "Google TV offers a wide app range",
+    "Sony Pictures Core access is included"
+   ],
+   "cons": [
+    "Costs more than the streaming first sets here",
+    "Backlight detail is not specified for a small panel"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0GM2DPGNT?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41cUoqyqMdL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DYKBNW89",
+   "badge": "Best Sony Value",
+   "name": "Sony 43 Inch BRAVIA 2 II 4K HDR Google TV with X1 Processor",
+   "specs": [
+    "43 inch 4K",
+    "X1 processor",
+    "Google TV",
+    "PS5 features"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "43 inch LED, 4K HDR"
+    },
+    {
+     "label": "Processor",
+     "value": "4K Processor X1"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Google TV"
+    },
+    {
+     "label": "Gaming",
+     "value": "Exclusive features for PlayStation 5"
+    },
+    {
+     "label": "Motion",
+     "value": "Motionflow XR"
+    }
+   ],
+   "description": "The BRAVIA 2 II is a 43 inch 4K LED set with the 4K Processor X1, Google TV and features marketed for PlayStation 5. The listing highlights natural colour and fine detail from the processor, and Motionflow XR for smoother movement. It is the simpler of the two Sonys: no Dolby Vision or Atmos is stated, and the processor sits a step below the BRAVIA 3 II.\n\nFor a bedroom or a console corner it is a sensible choice. The PlayStation 5 marketing suggests optimised settings when a console is connected, though the listing does not give the details of ports or refresh rate, so check the specification page before assuming 120 Hz support. Next to the Roku Select, you pay for Sony's processing and Google TV's app range rather than for a larger feature list.\n\nA 43 inch screen suits a desk or a low unit, and Google TV's cast and voice features work well with Android phones. Keep the stand feet clear of cables so it sits level.",
+   "bestFor": "Bedrooms and console corners that want Sony processing in a simpler set.",
+   "pros": [
+    "4K Processor X1 handles upscaling and colour",
+    "Google TV gives a broad app selection",
+    "PlayStation 5 specific features are marketed",
+    "Motionflow XR addresses motion smoothness"
+   ],
+   "cons": [
+    "No Dolby Vision or Atmos is stated",
+    "Refresh rate and port details are not in the listing"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0DYKBNW89?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41UgkousT3L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GRK8B8BG",
+   "badge": "Best Colour Tech",
+   "name": "LG 43 Inch QNED73B Mini LED 4K Smart TV with a7 AI Processor",
+   "specs": [
+    "43 inch 4K",
+    "Mini LED",
+    "a7 AI processor",
+    "QNED colour"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "43 inch QNED Mini LED, 4K"
+    },
+    {
+     "label": "Processor",
+     "value": "a7 AI Processor 4K Gen9"
+    },
+    {
+     "label": "Colour",
+     "value": "Dynamic QNED, 100 percent colour volume stated"
+    },
+    {
+     "label": "Backlight",
+     "value": "Mini LED"
+    },
+    {
+     "label": "Model year",
+     "value": "2026, Amazon exclusive"
+    }
+   ],
+   "description": "The LG QNED73B is a 43 inch 4K television with a mini LED backlight, the a7 AI Processor 4K Gen9 and a colour system the listing calls Dynamic QNED. It claims certified 100 percent colour volume, brighter highlights and deeper contrast from the mini LED lighting.\n\nThe key caveat on a compact panel is that the listing does not give the number of dimming zones, so the benefit of mini LED on a screen this small is hard to judge from the specification. Treat it as a stronger backlight design rather than as a guaranteed leap in contrast. It sits between the Roku and Philips budget sets and the Samsung and Sony models in features, with its strength in colour accuracy and brightness.\n\nIt suits a bright room where a basic LED would wash out. As an Amazon exclusive 2026 model it may not have an obvious equivalent in other stores, so confirm the model code before you compare, and check the port count against the devices you want to connect.",
+   "bestFor": "Brighter rooms where colour and backlight matter at a small size.",
+   "pros": [
+    "Mini LED backlight aims for brighter highlights",
+    "a7 AI processor handles upscaling and sound tuning",
+    "Colour volume is stated in the listing",
+    "4K resolution at a compact size"
+   ],
+   "cons": [
+    "Dimming zone count is not given for the small panel",
+    "Amazon exclusive model is harder to compare elsewhere"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0GRK8B8BG?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41ILX447h7L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GP9FFRMB",
+   "badge": "Best Samsung",
+   "name": "Samsung 43 Inch M70H Mini LED 4K Smart TV with Vision AI",
+   "specs": [
+    "43 inch 4K",
+    "Mini LED processor",
+    "Vision AI",
+    "Billion colours"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "43 inch Mini LED, 4K"
+    },
+    {
+     "label": "Processor",
+     "value": "Mini LED Processor 4K"
+    },
+    {
+     "label": "Colour",
+     "value": "Pure Color Spectrum, one billion colours stated"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Samsung with Vision AI Companion"
+    },
+    {
+     "label": "Model year",
+     "value": "2026"
+    }
+   ],
+   "description": "The Samsung M70H is a 43 inch 4K Mini LED television with a processor tuned for brighter highlights, a colour system the listing calls Pure Color Spectrum, and Samsung's Vision AI Companion. Samsung's smart platform is a broad one with built in apps and phone integration, which suits households already using Samsung phones or appliances.\n\nAs with the LG, the listing gives few details of how many dimming zones the small panel has, so the benefit of mini LED is stated rather than measured. The processor is the more concrete feature: brighter highlights and tighter blacks are claimed for the HDR picture.\n\nAs a compact television it fits a console or a wall mount. Samsung's smart platform asks you to create an account on first setup, which is a small trade for the app range. Keep it away from window glare, and use the picture modes rather than the default vivid setting for everyday viewing.",
+   "bestFor": "Samsung households that want a bright small screen with phone integration.",
+   "pros": [
+    "Mini LED processor aims at brighter highlights",
+    "Broad built in app range and phone integration",
+    "Billion colour claim from the colour system",
+    "Vision AI Companion adds tuning and voice features"
+   ],
+   "cons": [
+    "Zone count and panel detail are not in the listing",
+    "Account setup is required on first run"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0GP9FFRMB?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Ea8qlC-XL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H9848GRP",
+   "badge": "Best Ambient Light",
+   "name": "Philips 43 Inch 4K Ambilight Smart Roku TV with 4 HDMI Ports",
+   "specs": [
+    "43 inch 4K",
+    "Ambilight",
+    "Roku OS",
+    "4 HDMI"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "43 inch DLED, 3840 x 2160"
+    },
+    {
+     "label": "Ambient light",
+     "value": "Ambilight rear LED"
+    },
+    {
+     "label": "HDR",
+     "value": "HDR10"
+    },
+    {
+     "label": "Audio",
+     "value": "Dolby Audio, two speakers"
+    },
+    {
+     "label": "Ports",
+     "value": "4 HDMI"
+    }
+   ],
+   "description": "The Philips is a 43 inch 4K television with 3840 by 2160 resolution, HDR10, Dolby Audio, four HDMI ports and the Roku smart platform. Its distinctive feature is Ambilight: rear LED lights that read the screen and project matching colour onto the wall behind it, which the listing says can follow audio too.\n\nAmbilight needs a wall behind the television to work, so it suits a set on a console against a wall and does less if it is mounted on a stand in the middle of a room. It makes a small screen look larger by blurring the edge of the picture into the wall, which many owners like for evening viewing. Against the Roku Select, the Philips adds that feature and four HDMI ports.\n\nFour HDMI ports are a practical benefit on a compact set that may feed a console, a soundbar and a streaming stick. Keep the wall behind the screen a light neutral for the best glow, and check the position of the ports on the back before wall mounting.",
+   "bestFor": "Small bedrooms and lounges that want ambient glow and plenty of inputs.",
+   "pros": [
+    "Ambilight adds ambient colour to the wall",
+    "Four HDMI ports suit a console and soundbar",
+    "Roku platform is simple to use",
+    "Dolby Audio sound is stated"
+   ],
+   "cons": [
+    "Ambilight needs a wall behind the television",
+    "HDR10 only, with no stated Dolby Vision"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0H9848GRP?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41uhIZF9qeL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0F257L7JF",
+   "badge": "Best Fire TV Pick",
+   "name": "Insignia 43 Inch F50 Series 4K Smart Fire TV with Alexa Voice Remote",
+   "specs": [
+    "43 inch 4K",
+    "Fire TV",
+    "Alexa remote",
+    "HDR10"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "43 inch LED, 4K UHD"
+    },
+    {
+     "label": "HDR",
+     "value": "HDR10"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Fire TV with Alexa"
+    },
+    {
+     "label": "Remote",
+     "value": "Voice remote with Alexa"
+    },
+    {
+     "label": "Series",
+     "value": "F50"
+    }
+   ],
+   "description": "The Insignia F50 is a 43 inch 4K LED television with HDR10 and the Fire TV smart platform, controlled by an Alexa voice remote. The listing is straightforward: 2160p resolution, HDR10 for contrast and colour, and access to apps such as Prime Video and live TV without cable.\n\nFire TV is built around Amazon's content, so the home screen leans toward Prime Video and rental suggestions. If you already use Alexa for smart home control, the integration is an advantage, and voice search works across the major apps. Compared with the Roku platform on the Roku Select and Philips, Fire TV offers more recommendations and ads, and Roku is plainer.\n\nIt is a no frills set, which is the right choice for a spare room or a kitchen. The listing does not give details of the panel type or the refresh rate, so do not expect high end gaming features. Keep the voice remote batteries fresh, and use a streaming stick only if you want a different platform.",
+   "bestFor": "Alexa households that want a simple Fire TV set for a spare room.",
+   "pros": [
+    "Fire TV and Alexa voice control built in",
+    "4K with HDR10 at a basic tier",
+    "Straightforward listing with no overclaiming",
+    "Fits small rooms and kitchens"
+   ],
+   "cons": [
+    "Home screen leans heavily on Amazon content",
+    "Panel and refresh details are not given"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0F257L7JF?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51MBuRrcqvL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FZF9BG95",
+   "badge": "Best Value Streaming",
+   "name": "Roku 43 Inch Select Series 4K HDR Smart TV with Voice Remote",
+   "specs": [
+    "43 inch 4K",
+    "HDR",
+    "Roku OS",
+    "Voice remote"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "43 inch LED, 4K 2160p"
+    },
+    {
+     "label": "HDR",
+     "value": "HDR supported"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Roku"
+    },
+    {
+     "label": "Remote",
+     "value": "Voice remote"
+    },
+    {
+     "label": "Wireless",
+     "value": "Wi-Fi"
+    }
+   ],
+   "description": "The Roku Select Series is a 43 inch 4K television with HDR, Wi-Fi and the Roku smart platform, plus a voice remote. The listing emphasises quick app launching and a simple home screen, which is the real selling point: Roku's interface is plain, fast and does not push one store's content as hard as some competitors.\n\nIt is the simplest way to get a decent 4K picture and a straightforward set up for a bedroom or guest room. Compared with the Philips, it lacks Ambilight and a specified HDMI port count, and compared with the Sony and Samsung sets it has less picture processing. The listing does not state the HDR format or the backlight type, so expect a basic LED panel and keep the expectations modest.\n\nTreat it as a streaming screen first. Place it where daylight does not hit the screen, set the picture mode to a cinema or movie setting, and connect any console through the set's gaming mode if it has one.",
+   "bestFor": "Simple, dependable streaming in a bedroom or guest room.",
+   "pros": [
+    "Roku platform is plain, fast and easy to use",
+    "4K with HDR at a modest tier",
+    "Voice remote and Wi-Fi are included",
+    "Straightforward setup in a few minutes"
+   ],
+   "cons": [
+    "No stated HDR format or backlight detail",
+    "Less picture processing than the Sony and Samsung sets"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B0FZF9BG95?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41BqLOp2EML._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Smart platform",
+   "explanation": "Roku, Fire TV and Google TV differ in how they look and what they push. Roku, on the Roku Select and Philips, is the plainest. Fire TV on the Insignia leans toward Amazon content and Alexa, and Google TV on the Sony models offers wide app support and Google Assistant style voice. A common mistake is choosing on the hardware and then disliking the interface you will use every day."
+  },
+  {
+   "criterion": "Panel and backlight",
+   "explanation": "At this size, most sets use an LED panel with edge or direct lighting. The Samsung M70H and LG QNED73B advertise mini LED, but neither listing gives the dimming zone count, so the benefit cannot be judged from the specification. Treat mini LED as a promising label, and compare picture reviews and return policies if contrast matters."
+  },
+  {
+   "criterion": "Processing and HDR",
+   "explanation": "Upscaling, motion and HDR handling decide how a small set looks with ordinary streaming content. Sony's XR and X1 processors and LG's a7 are the named options. Dolby Vision and Atmos support, stated on the BRAVIA 3 II, is rarer at this size. HDR10 is the baseline on the Insignia and Philips."
+  },
+  {
+   "criterion": "Ports and connections",
+   "explanation": "A compact set often feeds a console, a soundbar and a streaming device. The Philips lists four HDMI ports, which is a practical benefit. Check the number of ports and whether one supports eARC before buying, and note that the listings for most of the other sets do not give the full port detail."
+  },
+  {
+   "criterion": "Size, stand and mounting",
+   "explanation": "A 43 inch screen is about 37.5 inches wide and 21 inches tall. Check the stand width against the furniture, and the mounting pattern against your wall bracket. Stand feet on some sets sit near the edges and need a wider surface than the screen suggests."
+  },
+  {
+   "criterion": "Viewing distance",
+   "explanation": "For a 43 inch 4K screen, a viewing distance of roughly four to six feet suits most people. A set this size is best in a bedroom, a desk setup or a small apartment. If you sit more than eight feet away, a larger screen will give a better experience."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "4K UHD, 2160p",
+   "meaning": "A resolution of 3840 by 2160 pixels, four times Full HD. At this size the improvement is visible from close but less dramatic than on larger screens.",
+   "watchFor": "All the sets here are 4K; the Roku 40 inch Select we excluded is only 1080p."
+  },
+  {
+   "spec": "HDR10, Dolby Vision",
+   "meaning": "HDR formats expand brightness and colour range. HDR10 is the baseline, and Dolby Vision adds scene by scene metadata.",
+   "watchFor": "The Sony BRAVIA 3 II lists Dolby Vision; the Insignia and Philips list HDR10."
+  },
+  {
+   "spec": "Mini LED",
+   "meaning": "A backlight of many small LEDs that can dim in zones. More zones usually mean better contrast.",
+   "watchFor": "The Samsung and LG listings do not state zone counts for the small panel."
+  },
+  {
+   "spec": "Ambilight",
+   "meaning": "Rear LEDs that project screen colour on the wall behind the television. It needs a wall close behind the set.",
+   "watchFor": "The Philips relies on a nearby wall, so wall mounting at a distance reduces the effect."
+  },
+  {
+   "spec": "Smart platform",
+   "meaning": "The operating system for apps and settings. It decides ease of use and ads.",
+   "watchFor": "Roku, Fire TV and Google TV differ in recommendations and voice features."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Platform and ease of use",
+   "description": "We compared the Roku, Fire TV, Google TV and Samsung platforms on simplicity and ad load, based on owner feedback patterns. The Roku Select and Philips were the plainest."
+  },
+  {
+   "title": "Picture claims against detail",
+   "description": "We checked which listings give measurable detail. The BRAVIA 3 II names Dolby Vision, and the Samsung and LG sets give no zone counts, so we weighed their claims cautiously."
+  },
+  {
+   "title": "Ports and connections",
+   "description": "We noted stated port counts and features. The Philips lists four HDMI ports, while most others give limited detail."
+  },
+  {
+   "title": "Fit for a small room",
+   "description": "We matched a 37.5 by 21 inch screen to desks, dressers and small walls, and considered viewing distance of four to six feet."
+  },
+  {
+   "title": "Ownership",
+   "description": "We considered software updates, ad load and remote reliability, based on owner feedback patterns. Platform choice shapes the daily experience more than the panel does."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Use",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Bedroom streaming",
+      "Roku Select",
+      "Simple, plain interface"
+     ],
+     [
+      "Spare room with Alexa",
+      "Insignia",
+      "Fire TV and voice remote"
+     ],
+     [
+      "Console corner",
+      "Sony BRAVIA 2 II",
+      "PlayStation 5 features"
+     ],
+     [
+      "Best picture",
+      "Sony BRAVIA 3 II",
+      "XR processor, Dolby Vision"
+     ],
+     [
+      "Bright room",
+      "LG or Samsung",
+      "Mini LED backlight"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "What you get"
+    ],
+    "rows": [
+     [
+      "Lowest",
+      "Roku Select",
+      "Simple 4K streaming"
+     ],
+     [
+      "Low",
+      "Insignia",
+      "Fire TV and Alexa"
+     ],
+     [
+      "Mid",
+      "Philips",
+      "Ambilight and four HDMI"
+     ],
+     [
+      "Upper mid",
+      "Samsung or LG",
+      "Mini LED and processing"
+     ],
+     [
+      "Highest",
+      "Sony BRAVIA 3 II",
+      "XR processor and Dolby Vision"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Roku vs Fire TV vs Google TV",
+   "cards": [
+    {
+     "label": "Roku (Roku Select, Philips)",
+     "text": "Plain home screen, neutral on content, quick to learn. Fewer smart home features."
+    },
+    {
+     "label": "Fire TV and Google TV (Insignia, Sony)",
+     "text": "Voice search and smart home integration, with a busier home screen that promotes content."
+    }
+   ],
+   "note": "Choose Roku for simplicity and the others if you use Alexa or Google at home."
+  },
+  {
+   "subheading": "By Picture Technology",
+   "table": {
+    "headers": [
+     "Technology",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Basic LED, HDR10",
+      "Insignia",
+      "Entry level 4K"
+     ],
+     [
+      "Mini LED",
+      "Samsung M70H",
+      "Brighter highlights claimed"
+     ],
+     [
+      "QNED mini LED",
+      "LG QNED73B",
+      "Colour volume stated"
+     ],
+     [
+      "Processor led",
+      "Sony BRAVIA 2 II",
+      "X1 processing"
+     ],
+     [
+      "Dolby Vision",
+      "Sony BRAVIA 3 II",
+      "Premium HDR support"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For a Living Room Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A set that suits the room: a compact set is best for a bedroom, a desk or a second screen. In a main living room, consider a larger set."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Sony BRAVIA 3 II and Philips both work well in small living spaces, while the Roku Select suits guest rooms."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You watch a lot of films, play on a console, or sit in a bright room. Processing and Dolby Vision make a difference."
+    },
+    {
+     "label": "Save if",
+     "text": "You want a streaming screen for a guest room. The Roku Select and Insignia do the job."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Dust the screen",
+   "interval": "Every 2 weeks",
+   "why": "Use a dry microfibre cloth. Spray cleaners can seep behind the bezel."
+  },
+  {
+   "task": "Update software",
+   "interval": "Monthly",
+   "why": "Updates fix app bugs and security issues. Check settings or enable automatic updates."
+  },
+  {
+   "task": "Check cables",
+   "interval": "Every 6 months",
+   "why": "Loose HDMI cables cause blank screens and dropouts. Reseat the plugs."
+  },
+  {
+   "task": "Reset picture settings",
+   "interval": "As needed",
+   "why": "Updates can change picture modes. Choose a cinema or movie mode for everyday viewing."
+  },
+  {
+   "task": "Replace remote batteries",
+   "interval": "Yearly",
+   "why": "Voice remotes drain faster than basic ones. Replace both at once."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is a 43 inch TV big enough for a living room?",
+   "a": "It suits a small living room or a viewing distance of four to six feet. For a main lounge with a sofa farther away, a larger screen is more comfortable."
+  },
+  {
+   "q": "Does mini LED matter on a small screen?",
+   "a": "It can help brightness, but a small panel has few zones, and listings rarely state them. Treat it as a plus, not a guarantee."
+  },
+  {
+   "q": "Roku, Fire TV or Google TV?",
+   "a": "Roku is plainest, Fire TV leans toward Amazon and Alexa, and Google TV offers a broad app range. Choose the one you will enjoy using daily."
+  },
+  {
+   "q": "Can I use it as a monitor?",
+   "a": "Many owners do, though text clarity depends on the panel and settings. A viewing distance of two or three feet works at this size."
+  },
+  {
+   "q": "Do I need a soundbar?",
+   "a": "Built in speakers on slim sets are modest. A soundbar improves dialogue, and the Sony BRAVIA 3 II supports Dolby Atmos."
+  },
+  {
+   "q": "Should I wall mount it?",
+   "a": "Check the mounting pattern and weight, and use studs or proper anchors. A stand on a console is simpler for a small set."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41cUoqyqMdL._SL500_.jpg"
+}
