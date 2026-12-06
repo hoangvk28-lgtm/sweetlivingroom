@@ -1,0 +1,658 @@
+{
+ "guideSlug": "best-air-purifiers-for-allergies",
+ "categorySlug": "air-comfort",
+ "mainKeyword": "air purifiers for allergies",
+ "guideTitle": "Best Air Purifiers for Allergies (2026)",
+ "metaTitle": "Best Air Purifiers for Allergies (2026)",
+ "metaDescription": "Seven HEPA air purifiers for allergy-minded homes, compared on filter grade, verified or stated CADR, air changes, noise and filter cost, no medical claims.",
+ "lastUpdated": "2026-12-06",
+ "readTime": "13 min",
+ "expertTake": "The Winix 5520 is our top pick because its coverage is backed by an AHAM Verifide rating at a stated smaller room size and it adds an air quality monitor. The VOOPNU is the value pick for a compact, low-cost HEPA unit. Skip a purifier as your only measure if allergens come from a source you can remove, such as a damp wall or a dusty rug.",
+ "introParagraphs": [
+  "An air purifier for allergies is a fan pulling room air through a HEPA filter that traps fine particles such as dust, pollen and pet dander. It cannot cure an allergy and we make no medical claims, but it can lower the amount of particles that float in the room you sit in.",
+  "For this job the comparison is mostly arithmetic: filter grade, how much air the unit really moves compared with the room, how often it changes the air, how loud it is and what the filters cost. Square footage on the box is rarely the number to trust."
+ ],
+ "products": [
+  {
+   "id": "B0DT4F8T4L",
+   "badge": "Best Overall",
+   "name": "Winix 5520 True HEPA Air Purifier, AHAM Verifide, Air Quality Monitor",
+   "specs": [
+    "True HEPA",
+    "AHAM Verifide",
+    "Air quality monitor",
+    "Stated 1,882 sq ft"
+   ],
+   "specList": [
+    {
+     "label": "Filter",
+     "value": "True HEPA with carbon"
+    },
+    {
+     "label": "AHAM listing",
+     "value": "Verifide at 392 sq ft"
+    },
+    {
+     "label": "Coverage claim",
+     "value": "1,882 sq ft in one hour"
+    },
+    {
+     "label": "Sensor",
+     "value": "Air quality monitor"
+    },
+    {
+     "label": "Best for",
+     "value": "Living rooms and bedrooms"
+    }
+   ],
+   "description": "The Winix 5520 is a True HEPA purifier with a carbon layer, an air quality monitor and an AHAM Verifide listing at 392 square feet. The listing also says it cleans rooms up to 1,882 square feet in one hour, which is the smaller coverage claim at one air change per hour. The AHAM figure is the more honest one for a normal allergy-minded home.\n\nIt sits in the upper price range for the group, and it is bigger than a compact unit. Compared with the Levoit Vital 200S-P, it gives a similar verified standard and a sensor, but without the app control. Remember that the 392 square foot number means a comfortable room fit for several air changes per hour, not 1,882.\n\nIn ownership terms, the filter is the cost to plan for, with a change about every 6 to 12 months. Keep several inches around the intake and run it all day on a low setting. It suits a bedroom or a living room of roughly 300 to 400 square feet.",
+   "bestFor": "Allergy-minded homes that want a verified figure and an air quality display.",
+   "pros": [
+    "AHAM Verifide at 392 square feet gives an honest room size",
+    "True HEPA filter with a carbon layer for odours",
+    "Air quality monitor shows what the room is doing",
+    "Suits a bedroom or living room of normal size"
+   ],
+   "cons": [
+    "Upper price tier with a larger body",
+    "Replacement filters are a recurring cost"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0BGPF71Q6",
+   "badge": "Best Smart Pick",
+   "name": "Levoit Vital 200S-P Smart Air Purifier, 27 dB Quiet, AHAM Verifide",
+   "specs": [
+    "AHAM Verifide",
+    "Stated 27 dB",
+    "Smart app",
+    "Stated 1,875 sq ft"
+   ],
+   "specList": [
+    {
+     "label": "Filter",
+     "value": "HEPA with carbon"
+    },
+    {
+     "label": "Coverage claim",
+     "value": "Up to 1,875 square feet"
+    },
+    {
+     "label": "Noise claim",
+     "value": "27 dB on low"
+    },
+    {
+     "label": "Control",
+     "value": "App and display"
+    },
+    {
+     "label": "Verification",
+     "value": "AHAM Verifide"
+    }
+   ],
+   "description": "The Levoit Vital 200S-P is a smart purifier with a HEPA filter, a stated noise level of 27 dB on its quietest setting and an AHAM Verifide listing. The listing claims coverage up to 1,875 square feet, a one-air-change-per-hour figure. App control adds scheduling and monitoring, and the unit is built for a quiet bedroom.\n\nIt is the most expensive purifier here, sitting at the top of the price tiers. The tradeoff is cost against the Winix, which has a verified figure and no app. Compared with the Winix 5520, you pay extra for the app and the quiet rating, and the filter cost is similar. Treat the 1,875 figure as a ceiling.\n\nIt suits a bedroom where nighttime noise matters. Replace the filter on the maker's schedule and keep clear space around it. The app is a convenience, not a cleaning feature.",
+   "bestFor": "Bedrooms where a quiet, verified, smart purifier matters.",
+   "pros": [
+    "Stated 27 dB on the lowest setting suits a bedroom",
+    "AHAM Verifide listing backs the performance",
+    "App scheduling and monitoring",
+    "HEPA filter with a carbon layer"
+   ],
+   "cons": [
+    "Highest price tier in this group",
+    "The app adds convenience but not filtration"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H699TJC3",
+   "badge": "Best Compact Verified",
+   "name": "Dreo 338 Air Purifier, HEPA, Sleep Mode, AHAM Verifide, 14 Inch",
+   "specs": [
+    "14-inch body",
+    "HEPA filter",
+    "AHAM Verifide",
+    "Sleep mode"
+   ],
+   "specList": [
+    {
+     "label": "Height",
+     "value": "14 inches"
+    },
+    {
+     "label": "Filter",
+     "value": "HEPA"
+    },
+    {
+     "label": "Verification",
+     "value": "AHAM Verifide"
+    },
+    {
+     "label": "Mode",
+     "value": "Sleep mode"
+    },
+    {
+     "label": "Use",
+     "value": "Bedroom, pets, smoke"
+    }
+   ],
+   "description": "The Dreo 338 is a 14-inch tall purifier with a HEPA filter, a sleep mode and AHAM Verifide performance. The listing talks about refreshing air faster and about use in a bedroom with pets, smoke or dust. A compact body means it fits on a dresser or the floor beside a bed.\n\nIt is in the lower-middle price tier and sized for a bedroom, not a large living room. Compared with the Winix 5520, you give up the air quality monitor and a larger-room capability, but you save money and floor space. Check the stated CADR against your room before buying.\n\nIt is a good tool for a bedroom where you want the air changed several times an hour. Replace the filter on the maker's schedule and keep the intake clear. It suits a small room of about 150 to 250 square feet.",
+   "bestFor": "Bedrooms that want a compact, verified unit at a moderate price.",
+   "pros": [
+    "AHAM Verifide listing at a compact size",
+    "14-inch body fits a dresser or nightstand",
+    "Sleep mode quiets the unit overnight",
+    "Lower-middle price tier"
+   ],
+   "cons": [
+    "Sized for bedrooms, not large living rooms",
+    "No air quality display to track results"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0H699TJC3?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/3153CRlUAHL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CXJ97TV1",
+   "badge": "Best Large Coverage",
+   "name": "MOOKA Air Purifier, HEPA, Stated 2,200 Sq Ft, Washable Pre-Filter, PM2.5 Display",
+   "specs": [
+    "Stated 2,200 sq ft",
+    "HEPA filter",
+    "PM2.5 display",
+    "Auto mode"
+   ],
+   "specList": [
+    {
+     "label": "Coverage claim",
+     "value": "Up to 2,200 square feet"
+    },
+    {
+     "label": "Filter",
+     "value": "HEPA with washable pre-filter"
+    },
+    {
+     "label": "Sensor",
+     "value": "PM2.5 display"
+    },
+    {
+     "label": "Mode",
+     "value": "Auto mode"
+    },
+    {
+     "label": "Finish",
+     "value": "White"
+    }
+   ],
+   "description": "The MOOKA is a HEPA purifier with a stated coverage of up to 2,200 square feet, a washable pre-filter, a PM2.5 AQI display and an auto mode. The auto mode lets the unit speed up when the sensor reads dusty air and slow down when it clears. A washable pre-filter saves money by catching hair and large dust before the HEPA layer.\n\nThe brand is less established than Levoit or Winix, and the stated coverage has no AHAM listing on the page. It sits in the middle of the price range. Compared with the Levoit Vital 200S-P, you get a similar coverage claim, a PM2.5 display and auto mode, but less verification and no app.\n\nIn ownership terms, wash the pre-filter monthly and replace the HEPA filter on the maker's schedule. Check that replacement filters are easy to find. It suits a large room where you want automatic control and a visible readout.",
+   "bestFor": "Large rooms that want auto mode and a PM2.5 display at a moderate price.",
+   "pros": [
+    "Auto mode adjusts speed to the sensor reading",
+    "PM2.5 display shows what the room is doing",
+    "Washable pre-filter cuts running costs",
+    "Mid-range price tier for a large-room claim"
+   ],
+   "cons": [
+    "No AHAM listing on the product page",
+    "Less established brand than Levoit or Winix"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0CXJ97TV1?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/513g5N3vvpL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DSC36LB6",
+   "badge": "Best for Pet Dander",
+   "name": "HEAPETS Pet Air Purifier, H13 HEPA Double-Sided Filter, Stated 2,500 Sq Ft",
+   "specs": [
+    "H13 HEPA",
+    "Double-sided filter",
+    "Washable pre-filter",
+    "Stated 2,500 sq ft"
+   ],
+   "specList": [
+    {
+     "label": "Filter",
+     "value": "H13 HEPA, double-sided"
+    },
+    {
+     "label": "Pre-filter",
+     "value": "Washable, pet-specific"
+    },
+    {
+     "label": "Inlets",
+     "value": "Dual-sided U-shaped"
+    },
+    {
+     "label": "Carbon",
+     "value": "Activated carbon layer"
+    },
+    {
+     "label": "Coverage claim",
+     "value": "Up to 2,500 square feet"
+    }
+   ],
+   "description": "The HEAPETS is a pet-focused purifier with an H13 HEPA double-sided filter, dual-sided U-shaped air inlets, a washable pre-filter and an activated carbon layer. The design targets airborne pet hair and dander, with the pre-filter catching larger strands before the HEPA. The stated coverage is up to 2,500 square feet, a best-case figure.\n\nThe brand is the least known here, so ownership history and filter supply are less proven. It is in the middle of the price range. Compared with the VOOPNU, you get an H13 grade filter and a larger intake design, but a heavier and bigger body. The odour claim rests on the carbon layer, which is thin on most home units.\n\nWash the pre-filter monthly if you have pets and replace the main filter on the maker's schedule. Keep the intake clear of furniture. It suits a living room shared with a shedding dog or cat.",
+   "bestFor": "Pet owners who want a large pre-filter and an H13 grade filter.",
+   "pros": [
+    "H13 HEPA double-sided filter targets fine particles",
+    "Pet-specific washable pre-filter catches hair",
+    "Dual-sided intake draws air from two directions",
+    "Mid-range price tier"
+   ],
+   "cons": [
+    "Least known brand in the group",
+    "Large body and thin carbon layer"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0DSC36LB6?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41D0CuPjWgL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H98XSLQV",
+   "badge": "Best Budget Pick",
+   "name": "FreAire KN6391RGB HEPA Air Purifier, 360 Degree Airflow, Stated 1,086 Sq Ft",
+   "specs": [
+    "Stated 1,086 sq ft",
+    "HEPA filter",
+    "360 degree airflow",
+    "3-level filtration"
+   ],
+   "specList": [
+    {
+     "label": "Coverage claim",
+     "value": "Up to 1,086 square feet"
+    },
+    {
+     "label": "Filter",
+     "value": "HEPA, 3 levels"
+    },
+    {
+     "label": "Airflow",
+     "value": "360 degree intake"
+    },
+    {
+     "label": "Lights",
+     "value": "RGB night light"
+    },
+    {
+     "label": "Finish",
+     "value": "Black"
+    }
+   ],
+   "description": "The FreAire KN6391RGB is a budget HEPA purifier with a three-level filtration system, 360 degree airflow, a stated coverage of up to 1,086 square feet and a coloured light feature. It targets a bedroom or small living room. The 360 degree intake lets you place it in the middle of a room.\n\nIt is one of the cheapest units here, and the compromises follow: there is no AHAM listing on the page, no app and no air quality display. The coloured lights are a gimmick that you can switch off. Compared with the Dreo 338, you give up verification but save money.\n\nIt works as a low-cost way to move air through a HEPA filter in a bedroom. Replace the filter on the maker's schedule and keep the intake clear. Check the filter price before you buy, since a cheap unit with expensive filters costs more over time.",
+   "bestFor": "Small rooms on a tight budget where verification is not the priority.",
+   "pros": [
+    "One of the lowest price tiers in this group",
+    "HEPA filter with three levels of filtration",
+    "360 degree intake allows central placement",
+    "Compact enough for a bedroom"
+   ],
+   "cons": [
+    "No AHAM listing or sensor",
+    "Coloured lights are a gimmick"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0H98XSLQV?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41dQIHqbl2L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DY4S3HP2",
+   "badge": "Best Compact Value",
+   "name": "VOOPNU Air Purifier, High Efficiency Filter, Stated 1,076 Sq Ft, 6.69 Inch Body",
+   "specs": [
+    "Stated 1,076 sq ft",
+    "6.69-inch body",
+    "Pet hair and pollen",
+    "Simple controls"
+   ],
+   "specList": [
+    {
+     "label": "Coverage claim",
+     "value": "Up to 1,076 square feet"
+    },
+    {
+     "label": "Body width",
+     "value": "6.69 inches"
+    },
+    {
+     "label": "Filter",
+     "value": "High efficiency"
+    },
+    {
+     "label": "Targets",
+     "value": "Pet hair, odours, pollen"
+    },
+    {
+     "label": "Finish",
+     "value": "White"
+    }
+   ],
+   "description": "The VOOPNU is a compact purifier about 6.69 inches wide, with a stated coverage up to 1,076 square feet and a simplified control panel. The listing says it targets pet hair, odours and pollen. It is the lowest-price unit in the group and the easiest to place.\n\nA small, cheap unit has a small fan, so airflow is modest and the coverage claim is a best case. It sits at the bottom of the price tiers, and the filter type is described less precisely than on the Winix or Dreo. Compared with the FreAire, it is smaller and simpler, but with less filtration detail.\n\nIt suits a nightstand or a desk where you want a little extra air cleaning. Replace the filter on the maker's schedule and check the filter price. Do not expect it to handle a large room.",
+   "bestFor": "Small rooms and desks where size and cost matter most.",
+   "pros": [
+    "Compact 6.69-inch body fits almost anywhere",
+    "Lowest price tier in this lineup",
+    "Simple controls with no learning curve",
+    "Stated coverage suits a small room"
+   ],
+   "cons": [
+    "Small fan means modest airflow",
+    "Filter details are less specific than on other listings"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41BE3lVftQL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Filter grade",
+   "explanation": "True HEPA captures a very high share of particles around 0.3 micrometres, and H13 is a stricter grade often used in medical-style claims. Washable and HEPA-type filters are not the same thing. The Winix 5520 lists True HEPA, the HEAPETS lists H13, and some budget units use vaguer wording."
+  },
+  {
+   "criterion": "CADR vs square feet",
+   "explanation": "CADR is the comparable figure, and a rule of thumb is a CADR of at least two thirds of the room's square footage. Coverage in square feet is often one air change per hour, while allergy-minded households want four to five. The Winix 5520 shows this gap: AHAM verified at 392 square feet but with a claim of 1,882 in one hour."
+  },
+  {
+   "criterion": "Air changes per hour",
+   "explanation": "Air changes per hour tell you how often the room's volume passes through the filter. At four to five changes an hour, a 150 CFM purifier suits a room of roughly 150 to 200 square feet. A large claim on the box means few changes in a smaller room."
+  },
+  {
+   "criterion": "Noise at night",
+   "explanation": "Allergy-minded households often run the unit all night. The Levoit Vital 200S-P states 27 dB on low, and the Dreo and Winix offer sleep modes. High speed is always louder, so size the unit so you can live at a lower setting."
+  },
+  {
+   "criterion": "Filter cost and supply",
+   "explanation": "Filters last about 6 to 12 months and are the real running cost. A cheap unit with expensive or hard-to-find filters costs more over time. Washable pre-filters, as on the MOOKA and HEAPETS, extend the main filter life."
+  },
+  {
+   "criterion": "Ozone and extras",
+   "explanation": "Avoid any unit that produces ozone, since ozone irritates lungs. Ionisers, UV and coloured lights add little. Treat air quality sensors as a trend, not a lab reading."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "True HEPA vs H13",
+   "meaning": "True HEPA means at least 99.97 percent of particles of 0.3 micrometres are trapped under the standard. H13 is a European grade with similar performance.",
+   "watchFor": "The Winix lists True HEPA and the HEAPETS lists H13, while some units say only high efficiency."
+  },
+  {
+   "spec": "AHAM Verifide",
+   "meaning": "The maker has had the unit's CADR and room size verified under a standard test programme. It is a more reliable figure than a claim by the seller alone.",
+   "watchFor": "The Winix, Levoit and Dreo carry it, while the MOOKA, FreAire and HEAPETS pages do not mention it."
+  },
+  {
+   "spec": "CADR",
+   "meaning": "Clean air delivery rate is the volume of filtered air per minute for dust, pollen and smoke. It is the best single number for comparing units.",
+   "watchFor": "Several listings give square feet and not CADR, which makes comparison harder."
+  },
+  {
+   "spec": "Coverage in square feet",
+   "meaning": "This is the maker's estimate of room size at about one air change per hour. It assumes standard ceilings and open space.",
+   "watchFor": "The HEAPETS claims 2,500 and the MOOKA 2,200, both ceilings."
+  },
+  {
+   "spec": "Activated carbon",
+   "meaning": "A carbon layer adsorbs some odours and gases. It is usually a thin layer on home units and has limited capacity.",
+   "watchFor": "The HEAPETS highlights carbon, but do not expect it to replace ventilation."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Spec sheets",
+   "description": "We compared filter grade, CADR where listed, coverage claims, noise ratings and extras. We treated every figure as a best case, and we gave extra weight to AHAM Verifide listing. The Winix 5520 and Levoit Vital 200S-P led on that."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We looked for repeated themes in owner feedback: filter cost, noise at high speed, sensors that misread and units that fail after a season. Single complaints were ignored. Established brands got more weight."
+  },
+  {
+   "title": "Room fit",
+   "description": "We matched CADR and coverage to realistic rooms of 150 to 500 square feet, using the two-thirds rule and a target of several air changes per hour. A big claim on a small unit was discounted."
+  },
+  {
+   "title": "Running cost",
+   "description": "We looked at how filters are priced and whether a washable pre-filter helps. A low purchase price with costly filters ranked lower than a mid-priced unit with sensible filters."
+  },
+  {
+   "title": "Relative price tier",
+   "description": "Picks were ordered by price tier within the group, with no prices quoted. A higher tier had to bring verification, a sensor or a quiet rating."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Room Size",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Desk or nightstand",
+      "VOOPNU",
+      "6.69-inch body"
+     ],
+     [
+      "Small bedroom",
+      "FreAire",
+      "Low cost, 360 intake"
+     ],
+     [
+      "Standard bedroom",
+      "Dreo 338",
+      "AHAM Verifide, compact"
+     ],
+     [
+      "Quiet bedroom",
+      "Levoit Vital 200S-P",
+      "27 dB on low"
+     ],
+     [
+      "Living room",
+      "Winix 5520",
+      "Verified, monitor"
+     ],
+     [
+      "Large room with pets",
+      "HEAPETS",
+      "H13 and big pre-filter"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest outlay",
+      "VOOPNU",
+      "Lowest tier"
+     ],
+     [
+      "Lower middle",
+      "FreAire",
+      "HEPA at a low tier"
+     ],
+     [
+      "Lower middle",
+      "Dreo 338",
+      "Verified"
+     ],
+     [
+      "Middle",
+      "MOOKA",
+      "Auto mode, display"
+     ],
+     [
+      "Middle",
+      "HEAPETS",
+      "H13 filter"
+     ],
+     [
+      "Highest",
+      "Levoit Vital 200S-P",
+      "Smart and quiet"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Verified vs Claimed",
+   "cards": [
+    {
+     "label": "Verified",
+     "text": "The Winix 5520, Levoit Vital 200S-P and Dreo 338 carry AHAM Verifide listings, so their stated performance has an independent basis."
+    },
+    {
+     "label": "Claimed only",
+     "text": "The MOOKA, HEAPETS, FreAire and VOOPNU give large coverage numbers without a verification mark. They can still help, but you rely on the maker."
+    }
+   ],
+   "note": "Choose verified for confidence and claimed for value."
+  },
+  {
+   "subheading": "By Allergen Source",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Pet dander",
+      "HEAPETS",
+      "Pet pre-filter"
+     ],
+     [
+      "Pollen season",
+      "Winix 5520",
+      "True HEPA and monitor"
+     ],
+     [
+      "Dust",
+      "MOOKA",
+      "Auto mode on dust"
+     ],
+     [
+      "Smoke and odours",
+      "Dreo 338",
+      "Marketed for smoke"
+     ],
+     [
+      "Mixed household",
+      "Levoit Vital 200S-P",
+      "Verified and quiet"
+     ],
+     [
+      "Budget dust control",
+      "FreAire",
+      "Three-level filtration"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Bedrooms Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A sleep mode, a stated noise near 27 dB or lower, a display you can dim and a CADR that suits the room at a low speed."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Levoit Vital 200S-P states 27 dB, and the Dreo 338 and Winix 5520 offer sleep modes."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "Allergy season is long, the unit runs all night or you want verified figures. The Winix 5520 and Levoit repay that."
+    },
+    {
+     "label": "Save if",
+     "text": "You want a little extra air cleaning in a small room. The VOOPNU or FreAire covers that."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Wash or vacuum the pre-filter",
+   "interval": "Monthly",
+   "why": "A clogged pre-filter cuts airflow and shortens the main filter life. Dry it fully before refitting."
+  },
+  {
+   "task": "Replace the HEPA filter",
+   "interval": "6 to 12 months",
+   "why": "A full filter stops trapping particles and strains the fan. Use the maker's genuine filter."
+  },
+  {
+   "task": "Wipe the sensor and vents",
+   "interval": "Every few months",
+   "why": "Dust skews sensor readings and blocks vents. A dry cloth does it."
+  },
+  {
+   "task": "Check clearance",
+   "interval": "Each season",
+   "why": "Furniture creeps toward the intake. Keep a few inches of space around it."
+  },
+  {
+   "task": "Run it daily",
+   "interval": "Ongoing",
+   "why": "A purifier works best run continuously on a low setting. Short bursts clean less."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Will an air purifier cure my allergies?",
+   "a": "No, and we make no medical claims. A purifier can lower the particles in the room, but it does not replace removing the source or talking to a doctor."
+  },
+  {
+   "q": "How many air changes per hour do I need?",
+   "a": "Four to five is a common target for allergy-minded households. Divide the CADR by the room volume to estimate, and check the maker's figures."
+  },
+  {
+   "q": "Is HEPA the same as True HEPA?",
+   "a": "No. True HEPA meets a defined efficiency standard, while HEPA-type claims are vaguer. Check the listing wording."
+  },
+  {
+   "q": "Should I buy an ionic purifier?",
+   "a": "We recommend against units that produce ozone, because ozone irritates lungs. HEPA filtration does the job without it."
+  },
+  {
+   "q": "Where should I put the purifier?",
+   "a": "In the room you spend the most time in, with a few inches of clearance around the intake. It cleans the room it is in, not the whole house."
+  },
+  {
+   "q": "How often do filters need replacing?",
+   "a": "About every 6 to 12 months, depending on use and air quality. Check the price of filters before you buy the unit."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg"
+}

@@ -1,0 +1,589 @@
+{
+ "guideSlug": "best-55-inch-tvs",
+ "categorySlug": "electronics",
+ "mainKeyword": "55 inch tvs",
+ "guideTitle": "Best 55 Inch TVs (2026)",
+ "metaTitle": "Best 55 Inch TVs (2026)",
+ "metaDescription": "Six 55 inch TVs compared by panel type, refresh rate, HDR support and smart system: LED, QLED, OLED and art display picks for living rooms.",
+ "lastUpdated": "2026-12-06",
+ "readTime": "13 min",
+ "heroImage": "https://m.media-amazon.com/images/I/41TllHtltkL._SL500_.jpg",
+ "expertTake": "The Samsung S90H OLED is the best 55 inch TV here for picture quality in a room you can dim, and the TCL T7 is the value pick with a 120Hz QLED panel and Google TV. Skip the premium panels if the TV sits in a bright room with windows opposite, because a bright, matte display and good placement matter more there than deep black levels.",
+ "introParagraphs": [
+  "At about 48 inches wide and a little over 27 inches tall, a 55 inch screen is the size that fits most living rooms without overwhelming the wall. It suits a seat distance of roughly 6 to 8 feet, and it fits on a standard console without hanging past the ends.",
+  "The size is common, but the choices inside it are not. Panel type, brightness, refresh rate and smart system all vary widely, and the labels on the box blur them together. This guide sorts six sets by what each does well and what it gives up in a real room."
+ ],
+ "products": [
+  {
+   "id": "B0GPYDMBYX",
+   "rank": 1,
+   "badge": "Best Picture Quality",
+   "name": "Samsung 55 Inch S90H OLED 4K Smart TV, Glare Free Panel",
+   "specs": [
+    "55 in OLED",
+    "4K UHD",
+    "Glare free",
+    "AI processor"
+   ],
+   "specList": [
+    {
+     "label": "Panel",
+     "value": "OLED, 4K UHD"
+    },
+    {
+     "label": "Size",
+     "value": "55 inch class"
+    },
+    {
+     "label": "Anti glare",
+     "value": "Glare free screen treatment"
+    },
+    {
+     "label": "Processor",
+     "value": "NQ4 AI Gen3"
+    },
+    {
+     "label": "HDR",
+     "value": "OLED HDR+"
+    }
+   ],
+   "description": "Samsung builds the S90H on an OLED panel, where each pixel makes its own light, so blacks are truly black and contrast is high. The listing also describes a glare free treatment that is meant to reduce reflections while keeping black levels and colour. The NQ4 AI Gen3 processor handles upscaling and sound tuning.\n\nThe tradeoff is brightness and cost. OLED panels are generally dimmer than top mini LED sets in a sunlit room, and the premium over QLED and LED models is large. Against the TCL T7 it offers deeper blacks and wider viewing angles, but not the brightness headroom in a bright living room.\n\nFor ownership, the main concern is image retention from static content, so vary what you watch, use the sleep timer and avoid leaving a paused screen up for hours. Keep it away from direct sunlight and use a wall mount or a wide enough console so the edges do not hang over.",
+   "bestFor": "Dim living rooms and movie fans who want the deepest blacks and widest viewing angle.",
+   "pros": [
+    "OLED panel gives true black and strong contrast in a dimmed room",
+    "Glare free treatment reduces reflections from lamps and windows",
+    "Wide viewing angles keep the picture good from side seats",
+    "AI processor upscales lower resolution streams well"
+   ],
+   "cons": [
+    "Premium cost compared with LED and QLED sets",
+    "Static images need care to avoid image retention"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GPYDMBYX?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41TllHtltkL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FTT4GXK4",
+   "rank": 2,
+   "badge": "Best Value",
+   "name": "TCL 55 Inch T7 4K 120Hz QLED Google TV with Dolby Vision",
+   "specs": [
+    "55 in QLED",
+    "120Hz panel",
+    "Dolby Vision",
+    "Google TV"
+   ],
+   "specList": [
+    {
+     "label": "Panel",
+     "value": "QLED, 4K UHD"
+    },
+    {
+     "label": "Refresh rate",
+     "value": "120Hz"
+    },
+    {
+     "label": "HDR",
+     "value": "Dolby Vision, HDR10+"
+    },
+    {
+     "label": "Audio",
+     "value": "Dolby Atmos"
+    },
+    {
+     "label": "Smart system",
+     "value": "Google TV"
+    }
+   ],
+   "description": "TCL puts a quantum dot layer on a 4K LED panel and runs it at 120Hz, which is the fastest refresh rate in this group outside the 144Hz Hisense Canvas model. It supports Dolby Vision HDR, HDR10+ and Dolby Atmos pass through, and runs Google TV. The quantum dot layer covers nearly the full DCI P3 colour range, per the listing.\n\nThe tradeoff is contrast. A standard LED panel, even with a local dimming layer, cannot match the Samsung OLED for black levels, so the T7 looks best in a room with some ambient light. Compared with the Roku Select, it has a faster panel and more HDR formats at a modest step up.\n\nFor ownership, Google TV is easy to navigate, but heavy apps can feel slower on lower tier processors. Update the software and use game mode for consoles to cut input lag.",
+   "bestFor": "General use and gaming in a living room with some daylight.",
+   "pros": [
+    "120Hz refresh rate keeps sports and games smooth",
+    "Dolby Vision and HDR10+ cover most streaming HDR formats",
+    "QLED colour range is wide for the size class",
+    "Google TV offers a wide app library and casting"
+   ],
+   "cons": [
+    "LED backlight cannot match OLED black levels",
+    "Processor may feel slower than premium sets with heavy apps"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0FTT4GXK4?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41N+Clkrz+L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FHLGWJNS",
+   "rank": 3,
+   "badge": "Best for Movies",
+   "name": "Hisense 55 Inch E6 Hi-QLED 4K Fire TV with Dolby Vision Atmos",
+   "specs": [
+    "55 in Hi-QLED",
+    "Dolby Vision",
+    "Atmos",
+    "AI light sensor"
+   ],
+   "specList": [
+    {
+     "label": "Panel",
+     "value": "Hi-QLED, 4K UHD"
+    },
+    {
+     "label": "HDR",
+     "value": "Dolby Vision, total HDR solution"
+    },
+    {
+     "label": "Audio",
+     "value": "Dolby Atmos"
+    },
+    {
+     "label": "Smart system",
+     "value": "Fire TV"
+    },
+    {
+     "label": "Sensor",
+     "value": "AI light sensor"
+    }
+   ],
+   "description": "Hisense calls this a Cinema Series set, and the spec sheet backs that up with Hi-QLED colour, Dolby Vision and Dolby Atmos, plus a total HDR solution that handles several HDR formats. An AI light sensor adjusts the picture to the room, which helps when a living room goes from sunny afternoon to dark evening. Fire TV is the smart system.\n\nThe tradeoff is the smart platform. Fire TV is easy and Alexa friendly, but it pushes Amazon content and has fewer cast options than Google TV. Compared with the TCL T7, it omits the 120Hz label in the listing, so check the refresh rate if gaming matters to you.\n\nIn ownership terms, the light sensor can be turned off if it makes the picture shift too much. Set up Dolby Vision in the picture menu, mount on a stand wide enough for the feet, and check that the soundbar port is eARC if you plan to add a bar.",
+   "bestFor": "Movie lovers who want HDR and Atmos support without OLED pricing.",
+   "pros": [
+    "Dolby Vision and Atmos support suit streaming movies",
+    "AI light sensor adapts the picture as room light changes",
+    "Hi-QLED colour gives rich, vivid images for the class",
+    "Fire TV with Alexa voice remote is simple for households"
+   ],
+   "cons": [
+    "Fire TV pushes Amazon content on the home screen",
+    "Refresh rate is not stated in the listing, so gaming needs a check"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0FHLGWJNS?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/412ccbhTKrL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GRGHYNDZ",
+   "rank": 4,
+   "badge": "Best Art Display",
+   "name": "Hisense 55 Inch S7 CanvasTV Hi-QLED Art Display 144Hz Google TV",
+   "specs": [
+    "55 in Hi-QLED",
+    "Art mode",
+    "144Hz",
+    "Anti glare matte"
+   ],
+   "specList": [
+    {
+     "label": "Panel",
+     "value": "Hi-QLED, 4K UHD"
+    },
+    {
+     "label": "Display",
+     "value": "Hi-Matte anti glare"
+    },
+    {
+     "label": "Refresh rate",
+     "value": "144Hz"
+    },
+    {
+     "label": "Art mode",
+     "value": "Art gallery with included teak frame"
+    },
+    {
+     "label": "Smart system",
+     "value": "Google TV"
+    }
+   ],
+   "description": "Hisense designed the CanvasTV for rooms where the TV is also decoration. The screen has a Hi-Matte, anti glare surface that cuts reflections, and in art mode it shows artwork rather than a black rectangle. A teak frame is included, which gives the set a picture frame outline on the wall.\n\nThe tradeoff is that art mode comes at the expense of some picture punch. A matte surface cuts glare but softens contrast slightly compared with a glossy panel, and the Hisense E6 will show deeper, snappier colours in a dim room. The 144Hz panel and Google TV make up for it in speed and features.\n\nOwnership favours wall mounting, since the frame is meant to sit flush. Plan the cable route before you mount, and check that the art mode does not leave the screen on all day, as that raises power use.",
+   "bestFor": "Living rooms where the TV doubles as wall art.",
+   "pros": [
+    "Hi-Matte anti glare finish reduces window and lamp reflections",
+    "Art mode turns the screen into a gallery piece when off duty",
+    "Included teak frame gives a finished picture frame look",
+    "144Hz panel suits console gaming and fast sport"
+   ],
+   "cons": [
+    "Matte surface softens contrast compared with glossy panels",
+    "Art mode left on all day adds to power use"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GRGHYNDZ?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41-6RANV67L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FXZ21F3X",
+   "rank": 5,
+   "badge": "Easiest Setup",
+   "name": "Roku 55 Inch Select Series 4K QLED Smart TV with Voice Remote",
+   "specs": [
+    "55 in QLED",
+    "4K UHD",
+    "HDR10",
+    "Roku OS"
+   ],
+   "specList": [
+    {
+     "label": "Panel",
+     "value": "QLED, 4K UHD"
+    },
+    {
+     "label": "HDR",
+     "value": "HDR10"
+    },
+    {
+     "label": "Smart system",
+     "value": "Roku"
+    },
+    {
+     "label": "Remote",
+     "value": "Voice remote"
+    },
+    {
+     "label": "Wi-Fi",
+     "value": "Built in, fast streaming"
+    }
+   ],
+   "description": "Roku builds its own operating system into the Select Series, and the main appeal is simplicity: a clean home screen, quick app launching and an uncluttered remote. The panel is QLED with HDR10, which gives rich colour and a decent lift in highlights.\n\nThe tradeoff is the HDR list. The listing names HDR10 only, so there is no Dolby Vision support, which the TCL T7 and Hisense E6 offer. If you plan to watch lots of Dolby Vision streaming, the Roku set will fall back to HDR10 and look slightly flatter.\n\nFor ownership, Roku is among the easiest platforms to set up and keep updated, which makes it a good choice for a parents' room or a guest room. A voice remote handles search, and the setup takes minutes.",
+   "bestFor": "Households that want a simple, no fuss smart TV.",
+   "pros": [
+    "Simple home screen and remote make setup quick for anyone",
+    "QLED panel gives strong colour for the class",
+    "Voice remote handles search and app launches",
+    "Fast Wi-Fi and snappy app launching are listed"
+   ],
+   "cons": [
+    "HDR10 only, no Dolby Vision support listed",
+    "Fewer gaming features than the 120Hz and 144Hz models"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0FXZ21F3X?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51MhCpKgOUL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0F1BXQNR5",
+   "rank": 6,
+   "badge": "Best Entry Level",
+   "name": "INSIGNIA 55 Inch F50 Series 4K LED Fire TV with Alexa Remote",
+   "specs": [
+    "55 in LED",
+    "4K UHD",
+    "HDR10",
+    "Fire TV"
+   ],
+   "specList": [
+    {
+     "label": "Panel",
+     "value": "LED, 4K UHD"
+    },
+    {
+     "label": "HDR",
+     "value": "HDR10"
+    },
+    {
+     "label": "Smart system",
+     "value": "Fire TV"
+    },
+    {
+     "label": "Remote",
+     "value": "Alexa voice remote"
+    },
+    {
+     "label": "Streaming",
+     "value": "Live TV without cable via apps"
+    }
+   ],
+   "description": "INSIGNIA offers the F50 as a basic 4K LED set with Fire TV, HDR10 and an Alexa voice remote. The listing describes 4K resolution at four times Full HD and a wide dynamic range from bright whites to dark blacks. It streams live TV through apps without a cable box.\n\nThe tradeoff is performance. A basic LED panel has lower brightness and contrast than QLED or OLED, so in a sunlit room colours look flatter. Compared with the Roku Select, it lacks the quantum dot layer, so colour is not as saturated. It is the entry point, not the picture quality pick.\n\nFor ownership, it suits a bedroom, a guest room or a first apartment. Place it on a stand that fits its feet, update the Fire TV system and consider a soundbar, because the built in speakers on basic sets tend to be thin.",
+   "bestFor": "Bedrooms and guest rooms that need a basic 4K TV.",
+   "pros": [
+    "4K UHD resolution with HDR10 at the most accessible level",
+    "Fire TV with Alexa voice remote is simple to use",
+    "Live TV streaming apps remove the need for a cable box",
+    "Plain design is easy to place on a stand or wall"
+   ],
+   "cons": [
+    "Standard LED panel has lower brightness and contrast than QLED",
+    "Thin built in speakers need a soundbar for movies"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0F1BXQNR5?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51dEIectylL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Panel type",
+   "explanation": "LED uses a lit backlight behind liquid crystals, QLED adds a quantum dot layer for colour, and OLED lights each pixel itself. OLED gives the best black levels, as on the Samsung S90H, while QLED sets like the TCL T7 and Roku Select are brighter. The common mistake is to pay for OLED and then put it opposite a sunny window, where brightness matters more."
+  },
+  {
+   "criterion": "Brightness and room light",
+   "explanation": "A bright room needs a bright panel or a matte, anti glare finish, like that on the Hisense Canvas. A dim room favours contrast and black levels. Decide where the TV sits and what light hits it before you choose a panel, and take care with glossy screens opposite windows."
+  },
+  {
+   "criterion": "Refresh rate and gaming",
+   "explanation": "A 60Hz panel is fine for films, but sport and games gain from 120Hz or more. The TCL T7 lists 120Hz and the Hisense Canvas lists 144Hz. Most consoles output 120Hz at 4K, so check that the HDMI ports on any set support it, because many TVs have only one or two."
+  },
+  {
+   "criterion": "HDR formats",
+   "explanation": "HDR10 is universal, HDR10+ and Dolby Vision add scene by scene tuning. The Hisense E6 and TCL T7 list Dolby Vision, the Roku and INSIGNIA list HDR10 only. Because most streaming apps use Dolby Vision, an HDR10 only TV will fall back to a flatter picture."
+  },
+  {
+   "criterion": "Smart system",
+   "explanation": "Fire TV, Google TV and Roku differ in apps, voice control and ads. Google TV has the broadest casting and library, Roku is the simplest, and Fire TV is tightly tied to Alexa and Amazon. Pick the system your household already uses, since it is hard to change later."
+  },
+  {
+   "criterion": "Size and stand fit",
+   "explanation": "A 55 inch TV is about 48 inches wide, so a stand top should be a few inches wider, or the feet must fit inside. Measure the distance between the feet and compare it with the console. Mounting needs studs and a bracket rated above the TV weight."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "QLED",
+   "meaning": "An LED panel with a quantum dot layer that improves colour and brightness. It is not the same as OLED, which lights each pixel.",
+   "watchFor": "The Roku, TCL and Hisense models use quantum dots, while the INSIGNIA F50 is a plain LED set."
+  },
+  {
+   "spec": "OLED",
+   "meaning": "A panel where every pixel makes its own light, so black pixels switch off. It gives the deepest blacks and widest viewing angle.",
+   "watchFor": "The Samsung S90H is the only OLED here, and static images need care to avoid retention."
+  },
+  {
+   "spec": "Refresh rate",
+   "meaning": "How many times per second the picture updates, shown in Hz. Higher numbers help sport and games.",
+   "watchFor": "The TCL T7 lists 120Hz and the Hisense Canvas lists 144Hz, but only on the right HDMI ports for a console."
+  },
+  {
+   "spec": "Dolby Vision",
+   "meaning": "A dynamic HDR format that tunes brightness and colour scene by scene. It needs both the TV and the source to support it.",
+   "watchFor": "The Hisense E6 and TCL T7 support it, but the Roku Select lists HDR10 only."
+  },
+  {
+   "spec": "Anti glare finish",
+   "meaning": "A matte coating on the screen that scatters reflected light. It cuts reflections but can soften contrast slightly.",
+   "watchFor": "The Hisense Canvas uses Hi-Matte, and the Samsung S90H lists a glare free screen treatment."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Panel technology",
+   "description": "We evaluated the panel type and backlight approach from the published specifications, from the OLED Samsung to the plain LED INSIGNIA. We matched each panel to a likely room type. We avoided claims about measured brightness."
+  },
+  {
+   "title": "Picture features",
+   "description": "We compared HDR formats, local dimming claims and refresh rates, from HDR10 only on the Roku to Dolby Vision on the TCL and Hisense E6. We marked down listings that name few features. We noted where a feature needs the right HDMI port."
+  },
+  {
+   "title": "Smart platform",
+   "description": "We screened each smart system for app range, ads, voice control and ease of setup. Google TV, Fire TV and Roku each have strengths. We recommended each set to the household that suits its platform."
+  },
+  {
+   "title": "Room fit",
+   "description": "We considered anti glare finishes, art modes and stand fit for a 48 inch wide set. The Hisense Canvas and Samsung S90H stand out for bright rooms. We noted stand and mount needs."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We screened patterns in owner feedback, such as thin built in sound, remote quirks and software slowdowns on entry models. These patterns shaped the cons we list rather than any single rating."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Room Light",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Dim room, movie nights",
+      "Samsung S90H OLED",
+      "True blacks and wide viewing angle"
+     ],
+     [
+      "Room with lamps and windows",
+      "Hisense S7 Canvas",
+      "Hi-Matte anti glare finish cuts reflections"
+     ],
+     [
+      "Mixed use, some daylight",
+      "TCL T7",
+      "QLED brightness with a fast panel"
+     ],
+     [
+      "Dark den with HDR focus",
+      "Hisense E6",
+      "Dolby Vision and an AI light sensor"
+     ],
+     [
+      "Guest room",
+      "INSIGNIA F50",
+      "Basic 4K without paying for premium panels"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest outlay",
+      "INSIGNIA F50",
+      "Basic 4K LED with Fire TV"
+     ],
+     [
+      "Low to mid",
+      "Roku Select",
+      "QLED colour and a simple system"
+     ],
+     [
+      "Mid range",
+      "TCL T7",
+      "120Hz and Dolby Vision for a modest step up"
+     ],
+     [
+      "Mid to upper",
+      "Hisense E6 or S7 Canvas",
+      "Cinema or art features for rooms that need them"
+     ],
+     [
+      "Highest outlay",
+      "Samsung S90H",
+      "OLED picture quality for a dedicated viewing room"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "OLED vs QLED",
+   "cards": [
+    {
+     "label": "OLED",
+     "text": "The Samsung S90H gives true black, wide viewing angles and sharp contrast, which suits a dimmed living room and film lovers. It costs more and needs care with static images."
+    },
+    {
+     "label": "QLED",
+     "text": "The TCL T7, Hisense E6 and Roku Select are brighter, cheaper and tougher in a bright room. They lack the black depth of OLED but are easier to live with day to day."
+    }
+   ],
+   "note": "Pick OLED if you watch at night; pick QLED if the room is sunny or the TV runs all day."
+  },
+  {
+   "subheading": "By Smart System",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Want the broadest apps and casting",
+      "TCL T7 or Hisense Canvas",
+      "Google TV is built in"
+     ],
+     [
+      "Alexa household",
+      "Hisense E6 or INSIGNIA F50",
+      "Fire TV with Alexa voice remote"
+     ],
+     [
+      "Simplest interface",
+      "Roku Select",
+      "A clean home screen and a plain remote"
+     ],
+     [
+      "Premium system with art",
+      "Samsung S90H",
+      "Samsung platform with an AI processor"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Living Rooms Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A panel suited to your room light, at least two HDMI ports that support the features you need, and a stand or mount that fits a 48 inch wide set."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Samsung S90H suits a dimmed room, the Hisense Canvas suits a room that doubles as a gallery, and the TCL T7 is the all rounder."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You watch films at night, game on a console or want an OLED panel, where contrast, refresh rate and processing show clearly."
+    },
+    {
+     "label": "Save if",
+     "text": "The set goes in a guest room or a bedroom used for casual viewing, where the INSIGNIA or Roku is enough."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Dust the screen",
+   "interval": "Weekly",
+   "why": "Use a dry microfibre cloth. Never spray cleaner directly on the screen, because liquid can seep behind the bezel."
+  },
+  {
+   "task": "Update the software",
+   "interval": "Monthly",
+   "why": "Updates fix app bugs and sometimes add features. Check the settings menu or enable automatic updates."
+  },
+  {
+   "task": "Check the cables",
+   "interval": "Every 6 months",
+   "why": "HDMI cables can loosen and cause dropouts. Reseat them and keep slack so the ports are not strained."
+  },
+  {
+   "task": "Vary the content",
+   "interval": "Ongoing",
+   "why": "On OLED, avoid leaving static logos or paused frames for hours. Use the screen saver and sleep timer."
+  },
+  {
+   "task": "Check mount hardware",
+   "interval": "Yearly",
+   "why": "Brackets and anchors can loosen with time. Confirm the bracket is secure and that the TV sits level."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is a 55 inch TV big enough for a living room?",
+   "a": "For a seat distance of about 6 to 8 feet, yes. If you sit farther back, consider a larger screen."
+  },
+  {
+   "q": "Is OLED worth the extra cost?",
+   "a": "For dim room viewing, yes, because black levels and contrast are far better. In a bright room, a bright QLED often looks better for less."
+  },
+  {
+   "q": "Do I need 120Hz for gaming?",
+   "a": "For consoles that output 120Hz at 4K, yes. For casual play and films, 60Hz is enough, but check that the HDMI ports support the modes you plan to use."
+  },
+  {
+   "q": "Should I buy a soundbar with a 55 inch TV?",
+   "a": "Most flat TVs have thin downward firing speakers, so a soundbar improves dialogue and bass. Use the HDMI port labelled eARC for the best audio."
+  },
+  {
+   "q": "How long do TVs last?",
+   "a": "Many last for years of daily use. Backlights dim slowly over time, and OLED panels age with heavy static content."
+  },
+  {
+   "q": "Can I mount a 55 inch TV on drywall alone?",
+   "a": "No. Mount to studs, usually 16 inches apart, with a bracket rated above the TV weight, because drywall anchors alone are unsafe."
+  }
+ ],
+ "relatedGuides": []
+}

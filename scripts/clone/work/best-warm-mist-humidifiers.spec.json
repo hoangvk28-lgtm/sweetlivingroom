@@ -1,0 +1,658 @@
+{
+ "guideSlug": "best-warm-mist-humidifiers",
+ "categorySlug": "air-comfort",
+ "mainKeyword": "warm mist humidifiers",
+ "guideTitle": "Best Warm Mist Humidifiers (2026)",
+ "metaTitle": "Best Warm Mist Humidifiers (2026)",
+ "metaDescription": "Seven warm mist humidifiers compared on tank size, heating method, stated runtime, humidistat control and safety, so you can pick one for a cold bedroom.",
+ "lastUpdated": "2026-12-06",
+ "readTime": "12 min",
+ "expertTake": "The Levoit 6 litre smart is our top pick for a dual-mode unit with a stated 60 hour runtime and auto humidity. The Vicks 1.5 gallon vaporizer is the value pick for a simple, filter-free warm unit with no electronics to fail. Skip warm mist if small children or pets share the room, because heated water and a hot outlet are a burn risk.",
+ "introParagraphs": [
+  "A warm mist humidifier heats the water before releasing it, which makes the room feel a little warmer and the air feel softer on a cold night. It is the older approach, and many people prefer it in winter for exactly that reason.",
+  "Heat brings real tradeoffs. The unit draws more power, it needs descaling more often, and the outlet is hot enough to burn. Tank size, whether it also offers cool mist, how it senses humidity and where you can safely put it decide which one to buy."
+ ],
+ "products": [
+  {
+   "id": "B0C4GHYH2M",
+   "badge": "Best Overall",
+   "name": "Levoit 6L Smart Warm and Cool Mist Humidifier, 60 Hour Runtime, Auto Humidity",
+   "specs": [
+    "6 L tank",
+    "Warm and cool mist",
+    "Stated 60 hours",
+    "Auto humidity"
+   ],
+   "specList": [
+    {
+     "label": "Tank",
+     "value": "6 litres"
+    },
+    {
+     "label": "Mist",
+     "value": "Warm and cool"
+    },
+    {
+     "label": "Stated runtime",
+     "value": "Up to 60 hours"
+    },
+    {
+     "label": "Control",
+     "value": "Auto humidity and app"
+    },
+    {
+     "label": "Room",
+     "value": "Large bedroom or living room"
+    }
+   ],
+   "description": "The Levoit 6 litre smart humidifier can run warm or cool mist, holds a target humidity automatically and lists a stated runtime of up to 60 hours. A large tank gives it the capacity for a big bedroom or a living room. The app lets you set levels from another room, and the dual mode means you are not locked into hot water all winter.\n\nIt is in the upper-middle price tier and larger than a nightstand unit. Compared with the Levoit OasisMist 4.5 litre, you gain tank size and a longer run, but give up a top fill opening and some portability. Warm mode uses more power than cool mode, and the heater needs regular descaling if your water is hard.\n\nIn ownership terms, you should plan on a weekly descale and a rinse of the tank every few days. Put it on a hard, flat surface away from walls and bedding, and keep the mist outlet clear of curtains. It suits an adult household that wants set-and-forget control.",
+   "bestFor": "Large rooms where automatic humidity control and a dual mode matter.",
+   "pros": [
+    "Warm and cool modes suit every season",
+    "Auto humidity holds a target without attention",
+    "Stated 60 hour runtime means fewer refills",
+    "6 litre tank suits a large bedroom or living room"
+   ],
+   "cons": [
+    "Upper-middle price tier and a large footprint",
+    "Warm mode needs more frequent descaling"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0C4GHYH2M?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41FPs2fwS2L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0000TN7ME",
+   "badge": "Best Value",
+   "name": "Vicks Warm Steam Vaporizer Humidifier, 1.5 Gallon, Medium and Large Rooms",
+   "specs": [
+    "1.5 gal tank",
+    "Warm steam",
+    "Filter free",
+    "Medium and large"
+   ],
+   "specList": [
+    {
+     "label": "Tank",
+     "value": "1.5 gallons"
+    },
+    {
+     "label": "Mist",
+     "value": "Warm only"
+    },
+    {
+     "label": "Filter",
+     "value": "None needed"
+    },
+    {
+     "label": "Controls",
+     "value": "Simple, manual"
+    },
+    {
+     "label": "Room",
+     "value": "Medium to large"
+    }
+   ],
+   "description": "The Vicks warm steam vaporizer is a 1.5 gallon unit for medium and large rooms that heats water and releases it as warm mist. It does not need a filter, and the controls are plain. It is the lowest-cost warm unit in this group and the simplest to understand.\n\nThe design is older and the compromises show. It has no humidistat, so you must watch the room yourself to avoid over-humidifying. It is the lowest price tier here, and a heated reservoir can be hot to the touch. Compared with the 1 gallon Vicks, you get 50 percent more water at a small price difference.\n\nIn practice, you will clean the heating element and tank often, because hard water crusts the heater. Place it out of reach of children and pets, on a stable surface, and read the manufacturer's instructions on the heating cycle. It is a sensible low-cost unit for an adult-only bedroom.",
+   "bestFor": "Buyers who want the simplest, lowest-cost warm unit.",
+   "pros": [
+    "Lowest price tier among the warm units",
+    "No filter to buy or replace",
+    "1.5 gallon tank suits medium and large rooms",
+    "Plain controls with little to fail"
+   ],
+   "cons": [
+    "No humidistat, so you must watch the room yourself",
+    "Heated reservoir is a burn risk near children"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0000TN7ME?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41fPw+4bSYL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B001FWXKTA",
+   "badge": "Best Compact Warm",
+   "name": "Vicks Warm Mist Humidifier, 1 Gallon Tank, Filter-Free",
+   "specs": [
+    "1 gal tank",
+    "Warm mist",
+    "Filter free",
+    "12 hours claim"
+   ],
+   "specList": [
+    {
+     "label": "Tank",
+     "value": "1 gallon"
+    },
+    {
+     "label": "Mist",
+     "value": "Warm"
+    },
+    {
+     "label": "Stated runtime",
+     "value": "About 12 hours, medium room"
+    },
+    {
+     "label": "Filter",
+     "value": "None needed"
+    },
+    {
+     "label": "Target",
+     "value": "40 to 60 percent humidity"
+    }
+   ],
+   "description": "This Vicks unit is a 1 gallon filter-free warm mist humidifier, with a stated runtime of about 12 hours in a medium room. The listing talks about maintaining a 40 to 60 percent humidity range, which is a little higher than the 30 to 50 percent most guidance suggests. It is portable and straightforward to clean.\n\nThe small tank is the tradeoff: 12 hours means you refill every day. It is in the lower-middle price range and has no humidistat. Compared with the 1.5 gallon Vicks, it is lighter and easier to carry but needs refilling more often, which matters if you want it to run overnight and through the next afternoon.\n\nIt suits a small bedroom where you accept a daily refill. Descale the heater regularly and keep it on a hard surface away from the bed. Treat it as a small, simple warm unit rather than a set-and-forget appliance.",
+   "bestFor": "Small bedrooms where a daily refill is acceptable.",
+   "pros": [
+    "Filter-free design avoids ongoing filter costs",
+    "Easier to carry and clean than the larger tanks",
+    "Stated 12 hour runtime suits an overnight run",
+    "Lower-middle price tier"
+   ],
+   "cons": [
+    "Needs a refill about every day",
+    "No humidistat and a hot reservoir"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B001FWXKTA?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41o8wRRRbuL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0B1DQ8KV3",
+   "badge": "Best Top Fill",
+   "name": "Levoit OasisMist 4.5L Smart Warm and Cool Mist Top Fill Humidifier",
+   "specs": [
+    "4.5 L tank",
+    "Top fill",
+    "Warm and cool",
+    "Smart control"
+   ],
+   "specList": [
+    {
+     "label": "Tank",
+     "value": "4.5 litres, top fill"
+    },
+    {
+     "label": "Mist",
+     "value": "Warm and cool"
+    },
+    {
+     "label": "Control",
+     "value": "App and display"
+    },
+    {
+     "label": "Room",
+     "value": "Bedroom to large room"
+    },
+    {
+     "label": "Brand",
+     "value": "Levoit"
+    }
+   ],
+   "description": "The Levoit OasisMist is a 4.5 litre top fill humidifier with warm and cool mist and smart control. Pouring water straight in the top makes it easier to fill than a tank you flip over, and the dual mode means you can switch to cool in spring. The app adds scheduling and monitoring.\n\nIt sits at the top of the price range in this group, and the smaller tank means more refills than the 6 litre Levoit. Compared with the Levoit 6 litre, you trade 1.5 litres of capacity for an easier fill and a smaller footprint. The smart features are only useful if you will use the app.\n\nIt suits a bedroom or a mid-size living room, and the top fill makes weekly cleaning realistic. Descale the heating plate on a schedule and wipe the tank thoroughly. Keep it on a hard, level surface.",
+   "bestFor": "Bedrooms that want a top fill tank with warm and cool modes.",
+   "pros": [
+    "Top fill opening saves flipping a heavy tank",
+    "Warm and cool modes suit winter and spring",
+    "App control for schedules and monitoring",
+    "4.5 litre tank suits a bedroom or mid-size room"
+   ],
+   "cons": [
+    "Highest price tier in this lineup",
+    "Smaller tank than the 6 litre models"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0B1DQ8KV3?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41eLomba1WL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CB4CK3ZS",
+   "badge": "Best Quiet Large Tank",
+   "name": "Dreo 6L Smart Warm and Cool Mist Humidifier, 60 Hour Runtime, 500 mL per Hour",
+   "specs": [
+    "6 L tank",
+    "Warm and cool",
+    "500 mL per hour",
+    "3 modes"
+   ],
+   "specList": [
+    {
+     "label": "Tank",
+     "value": "6 litres"
+    },
+    {
+     "label": "Mist",
+     "value": "Warm and cool"
+    },
+    {
+     "label": "Mist output",
+     "value": "500 mL per hour"
+    },
+    {
+     "label": "Stated runtime",
+     "value": "Up to 60 hours quiet"
+    },
+    {
+     "label": "Modes",
+     "value": "Three, app control"
+    }
+   ],
+   "description": "The Dreo 6 litre smart humidifier gives warm and cool mist, a stated output of 500 mL per hour and a quiet runtime of up to 60 hours. It has three modes and app control. A strong output plus instant warm mist makes it suited to a larger room where a small unit would struggle.\n\nIt is in the middle of the price range and a close competitor to the Levoit 6 litre. The Levoit has an auto humidity target, while this one lists its modes more plainly. Compared with the Dreo 8 litre, you give up capacity and room coverage but save money and floor space.\n\nExpect a heavy tank when full and a need to descale weekly with tap water. Keep the outlet away from walls and curtains. It suits a large bedroom or an open living room.",
+   "bestFor": "Large rooms where output and a long run matter.",
+   "pros": [
+    "Stated output of 500 mL per hour is strong for a 6 litre tank",
+    "Warm and cool modes with app control",
+    "Stated 60 hour quiet runtime",
+    "Instant warm mist rather than a long warm-up"
+   ],
+   "cons": [
+    "Heavy to carry when full",
+    "Warm mode needs regular descaling"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0CB4CK3ZS?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41F5DEim6UL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DT48R3BR",
+   "badge": "Best Biggest Tank",
+   "name": "Dreo 8L Smart Humidifier HM717S, 80 Hour Runtime, Warm and Cool Mist",
+   "specs": [
+    "8 L tank",
+    "Stated 80 hours",
+    "550 mL per hour",
+    "Up to 600 sq ft"
+   ],
+   "specList": [
+    {
+     "label": "Tank",
+     "value": "8 litres"
+    },
+    {
+     "label": "Mist",
+     "value": "Warm and cool"
+    },
+    {
+     "label": "Stated runtime",
+     "value": "Up to 80 hours"
+    },
+    {
+     "label": "Mist output",
+     "value": "550 mL per hour high"
+    },
+    {
+     "label": "Room claim",
+     "value": "Up to 600 square feet"
+    }
+   ],
+   "description": "The Dreo HM717S is the large-capacity unit: 8 litres, a stated 80 hours of runtime, a high mist output of 550 mL per hour and a coverage claim up to 600 square feet. It makes warm and cool mist and has precise humidity control. This is a unit for an open living room.\n\nIt is also the second most expensive and the heaviest unit in the group, so it needs a sturdy table and a sink you can lift it to. Compared with the Dreo 6 litre, you add two litres and a bigger room claim at a higher price. Coverage claims are best-case figures, so treat 600 square feet as a ceiling.\n\nExpect weekly descaling and a bigger cleaning job than on a small unit. Place it away from walls and fabrics. It suits a large living area, or a home where a smaller unit runs dry.",
+   "bestFor": "Large open rooms where capacity and long runtime matter.",
+   "pros": [
+    "8 litre tank with a stated 80 hour runtime",
+    "High output of 550 mL per hour for big rooms",
+    "Warm and cool modes with humidity control",
+    "Coverage claim of up to 600 square feet"
+   ],
+   "cons": [
+    "Heavy and the second highest price tier",
+    "Needs a sturdy table and a bigger cleaning routine"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0DT48R3BR?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41OaWoocBUL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DHCXWRJD",
+   "badge": "Best Remote",
+   "name": "Boxing 6L Warm and Cool Mist Humidifier, Humidistat, Remote and Timer",
+   "specs": [
+    "6 L tank",
+    "Humidistat",
+    "Remote and timer",
+    "Stated 60 hours"
+   ],
+   "specList": [
+    {
+     "label": "Tank",
+     "value": "6 litres"
+    },
+    {
+     "label": "Mist",
+     "value": "Warm and cool"
+    },
+    {
+     "label": "Control",
+     "value": "Humidistat, auto mode"
+    },
+    {
+     "label": "Extras",
+     "value": "Remote and timer"
+    },
+    {
+     "label": "Stated runtime",
+     "value": "Up to 60 hours"
+    }
+   ],
+   "description": "The Boxing 6 litre humidifier offers warm and cool mist, an automatic humidistat, a remote control, a timer and a quiet sleep mode. The listing claims up to 60 hours of runtime. It packs the features of the Levoit and Dreo into a lower price tier.\n\nThe tradeoff is brand: it is a lesser-known name, so ownership history is thinner and support is less certain. It sits in the lower-middle price tier. Compared with the Levoit 6 litre, you get a remote and timer for less, but with less proven build quality.\n\nThe remote is useful for a high shelf and a bedroom. Clean and descale it on the same schedule as any warm unit. It suits a buyer who wants features without paying for a known name.",
+   "bestFor": "Buyers who want a remote and a timer at a lower price.",
+   "pros": [
+    "Remote and timer included at a lower price tier",
+    "Humidistat with auto mode holds a target level",
+    "Warm and cool mist with a quiet sleep mode",
+    "6 litre tank with a stated 60 hours"
+   ],
+   "cons": [
+    "Lesser-known brand with a thinner ownership record",
+    "Support is less certain than with larger names"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B0DHCXWRJD?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Fq3YdVg6L._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Warm only or dual mode",
+   "explanation": "A warm-only unit like the Vicks vaporizers is simple and cheap but stays hot all year. A dual-mode unit like the Levoit 6 litre or Dreo 6 litre lets you switch to cool mist in spring. The extra mode is worth paying for if you will use a humidifier for more than a few winter weeks."
+  },
+  {
+   "criterion": "Safety near children and pets",
+   "explanation": "Heated water and a hot outlet are real burn risks. Keep any warm unit on a stable surface out of reach, and never place it on a bed or soft carpet. If small children or pets share the room, a cool mist unit is the safer choice, which is an honest limit of this category."
+  },
+  {
+   "criterion": "Tank size and runtime",
+   "explanation": "A 1 gallon tank like the small Vicks lasts about 12 hours, while a 6 litre tank like the Levoit and Dreo claims about 60 on low and the 8 litre Dreo claims about 80. Those figures are low-setting best cases. Real runtime in a dry room at higher output is shorter."
+  },
+  {
+   "criterion": "Humidity control",
+   "explanation": "A humidistat holds the room near a target, usually 30 to 50 percent. The Levoit, both Dreo models and the Boxing include control, while the Vicks vaporizers do not. Without a humidistat, a small room can overshoot, causing condensation on windows."
+  },
+  {
+   "criterion": "Descaling and cleaning",
+   "explanation": "Heat bakes minerals onto the heating element, so warm units need descaling more often than cool ones. Plan a weekly descale with white vinegar and a rinse every few days. A top fill unit such as the Levoit OasisMist makes the routine easier."
+  },
+  {
+   "criterion": "Power use and warm-up",
+   "explanation": "Heating water takes energy, so warm mist costs more to run than cool mist. Some units reach warm mist in minutes and others take longer. The Dreo models advertise instant warm mist, while the vaporizers need time to heat."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Warm mist",
+   "meaning": "A heater warms the water before it leaves the unit. The result is a warmer plume that feels pleasant in a cold room.",
+   "watchFor": "Do not confuse warm mist with a medical treatment, and keep the outlet out of reach of children."
+  },
+  {
+   "spec": "Stated runtime",
+   "meaning": "This is how long a full tank lasts, usually at the lowest setting. It falls sharply at high output.",
+   "watchFor": "The Dreo 8 litre claims up to 80 hours and the Levoit 6 litre up to 60, both on low."
+  },
+  {
+   "spec": "Mist output (mL/h)",
+   "meaning": "This is the water the unit puts into the air each hour. It shows capacity better than tank size.",
+   "watchFor": "The Dreo 6 litre lists 500 mL per hour and the Dreo 8 litre 550."
+  },
+  {
+   "spec": "Humidistat",
+   "meaning": "A sensor reads room humidity and cycles the unit to hold a target. A sensor near the plume reads high.",
+   "watchFor": "The Vicks units lack one, while the Levoit, Dreo and Boxing models include it."
+  },
+  {
+   "spec": "Filter free",
+   "meaning": "The unit does not use a wick or filter, so there is nothing to replace. Scale builds on the heater instead.",
+   "watchFor": "Both Vicks units are filter free, and all the units here need descaling."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Spec sheets",
+   "description": "We compared tank size, stated runtime, mist output, heating method and control features. We treated every figure as a best case. The 8 litre Dreo and 6 litre Levoit set the top of the stated ranges."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We looked for repeated themes: leaks, tanks that crack, heater scale, noisy bubbling and units that fail after a season. Single complaints were ignored. Established names such as Vicks and Levoit got more weight."
+  },
+  {
+   "title": "Safety and placement",
+   "description": "We asked where the hot outlet points and how easily the unit tips. Warm units ranked lower for households with small children or pets, and we say so plainly."
+  },
+  {
+   "title": "Cleaning reality",
+   "description": "We assumed a weekly descale. A wide fill opening, a top fill tank and a removable heater plate move a unit up, and a narrow neck moves it down."
+  },
+  {
+   "title": "Relative price tier",
+   "description": "Picks were ordered by price tier within the group, with no prices quoted. A higher tier had to add dual mode, a bigger tank or auto control."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Room Size",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Small bedroom",
+      "Vicks 1 gallon",
+      "Small tank, filter free"
+     ],
+     [
+      "Medium room",
+      "Vicks 1.5 gallon",
+      "More water, simple"
+     ],
+     [
+      "Bedroom, top fill",
+      "Levoit OasisMist",
+      "4.5 litres, easy fill"
+     ],
+     [
+      "Large bedroom",
+      "Levoit 6 litre",
+      "Auto humidity"
+     ],
+     [
+      "Large living room",
+      "Dreo 6 litre",
+      "500 mL per hour"
+     ],
+     [
+      "Open plan",
+      "Dreo 8 litre",
+      "600 square foot claim"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest outlay",
+      "Vicks 1.5 gallon",
+      "Lowest tier"
+     ],
+     [
+      "Lower middle",
+      "Vicks 1 gallon",
+      "Small and simple"
+     ],
+     [
+      "Lower middle",
+      "Boxing",
+      "Remote and timer"
+     ],
+     [
+      "Middle",
+      "Dreo 6 litre",
+      "Strong output"
+     ],
+     [
+      "Upper middle",
+      "Levoit 6 litre",
+      "Auto humidity"
+     ],
+     [
+      "Highest",
+      "Levoit OasisMist",
+      "Top fill, smart control"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Warm Only vs Dual Mode",
+   "cards": [
+    {
+     "label": "Warm only",
+     "text": "The two Vicks units are cheap and simple, with no electronics to fail. They stay warm all year and lack humidity control."
+    },
+    {
+     "label": "Dual mode",
+     "text": "The Levoit, Dreo and Boxing models run warm or cool, hold a target and last longer. They cost more and need more descaling."
+    }
+   ],
+   "note": "Choose warm only for a winter-only bedroom and dual mode for year-round use."
+  },
+  {
+   "subheading": "By Control Level",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Set and forget",
+      "Levoit 6 litre",
+      "Auto humidity and app"
+     ],
+     [
+      "Remote on a shelf",
+      "Boxing",
+      "Remote and timer"
+     ],
+     [
+      "App scheduling",
+      "Levoit OasisMist",
+      "Smart control"
+     ],
+     [
+      "Precise target",
+      "Dreo 8 litre",
+      "Precise humidity control"
+     ],
+     [
+      "Three modes",
+      "Dreo 6 litre",
+      "Modes and app"
+     ],
+     [
+      "No electronics",
+      "Vicks 1.5 gallon",
+      "Manual controls"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Cold Bedrooms Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Fast warm-up, a stable base, an outlet that points away from the bed and a tank that lasts the night."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Dreo 6 litre advertises instant warm mist, and the Levoit 6 litre pairs it with auto control."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You use the unit every winter night, want a humidity target or have a large room. The Levoit 6 litre and Dreo models repay that."
+    },
+    {
+     "label": "Save if",
+     "text": "You need a unit for a few weeks and have no children or pets. The Vicks units cover that."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Rinse the tank",
+   "interval": "Every 2 to 3 days",
+   "why": "Standing water grows film quickly. Fresh water at each fill keeps the mist clean."
+  },
+  {
+   "task": "Descale the heater",
+   "interval": "Weekly",
+   "why": "Heat bakes minerals onto the element and cuts efficiency. White vinegar softens scale, and a good rinse removes the smell."
+  },
+  {
+   "task": "Wipe the base",
+   "interval": "Weekly",
+   "why": "Moisture collects around the outlet and base. Dry it fully before refilling."
+  },
+  {
+   "task": "Check the cord and plug",
+   "interval": "Each season",
+   "why": "A warm unit draws more power. Replace the unit if the cord shows damage."
+  },
+  {
+   "task": "Drain and dry for storage",
+   "interval": "End of season",
+   "why": "Water left in the tank grows slime over summer. Dry every part before boxing it."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is warm mist better than cool mist?",
+   "a": "It feels more comfortable in a cold room, but it uses more power and carries a burn risk. Cool mist is safer around children and pets."
+  },
+  {
+   "q": "Does warm mist kill germs?",
+   "a": "We do not make that claim. Heating water may reduce what is in the tank, but you still need to clean the unit regularly."
+  },
+  {
+   "q": "How often do I need to descale?",
+   "a": "Weekly with tap water is a safe schedule. Distilled water slows scale but does not remove the need to clean."
+  },
+  {
+   "q": "Can I use essential oils?",
+   "a": "Only if the maker says the unit is designed for it. Oils can damage plastic and clog parts in units that are not."
+  },
+  {
+   "q": "What humidity should I aim for?",
+   "a": "Most guidance suggests about 30 to 50 percent indoors. Above 50 percent can encourage mould and dust mites, so a cheap hygrometer helps."
+  },
+  {
+   "q": "Is a bigger tank always better?",
+   "a": "No. A big tank in a small room means stale water sits for days. Match tank size to the room, then clean on a schedule."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41FPs2fwS2L._SL500_.jpg"
+}
