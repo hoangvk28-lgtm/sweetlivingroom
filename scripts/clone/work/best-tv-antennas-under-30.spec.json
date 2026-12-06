@@ -1,0 +1,594 @@
+{
+ "guideSlug": "best-tv-antennas-under-30",
+ "categorySlug": "storage-media",
+ "mainKeyword": "tv antennas under 30",
+ "guideTitle": "Best TV Antennas Under $30 (2026)",
+ "metaTitle": "Best TV Antennas Under $30 (2026)",
+ "metaDescription": "Six indoor TV antennas for free local channels, all at or under $30 in listing prices, with notes on range claims, cable length, placement and amplifiers.",
+ "lastUpdated": "2026-12-06",
+ "readTime": "12 min",
+ "expertTake": "The ANTAN window antenna is our top pick because its listing gives a plain 40 mile range limit and a 16.5 foot coax cable. The Philips rabbit ears are the value pick for a simple, no frills tabletop antenna. Skip the category if you live far from the towers or behind hills, because no indoor antenna rescues a weak signal.",
+ "introParagraphs": [
+  "An indoor TV antenna turns local broadcast channels into free television, with no monthly bill. It is the cheapest upgrade to a living room that mostly streams, because news, sports and network shows are already in the air around you.",
+  "This guide covers antennas whose listing prices were at or under $30 when we updated it, and prices move. What matters is your distance to the towers, the placement, the cable length and whether the amplifier helps or hurts. Range claims on listings deserve a careful read."
+ ],
+ "products": [
+  {
+   "id": "B07VDT3391",
+   "badge": "Best Overall",
+   "name": "ANTAN Indoor Window HDTV Antenna, 40 Mile Range, 16.5 ft Cable",
+   "specs": [
+    "Up to 40 miles",
+    "16.5 ft coax",
+    "Paper thin",
+    "VHF and UHF"
+   ],
+   "specList": [
+    {
+     "label": "Stated range",
+     "value": "Up to 40 miles, location dependent"
+    },
+    {
+     "label": "Cable",
+     "value": "16.5 ft coax"
+    },
+    {
+     "label": "Design",
+     "value": "Paper thin, window mount"
+    },
+    {
+     "label": "Bands",
+     "value": "VHF and UHF"
+    },
+    {
+     "label": "Display support",
+     "value": "1080P, 4K and 8K listed"
+    }
+   ],
+   "description": "The ANTAN is a flat, paper thin window antenna that sticks to glass or a wall. The listing states up to 40 miles of reception and adds that the real range depends on location and the signal type, which is an honest caveat. It covers VHF and UHF bands and comes with a 16.5 foot coax cable.\n\nThe plain range statement is the reason it ranks first. A flat antenna placed against a window gets the clearest path to the towers, and the long cable lets you put it high on a pane while the TV sits across the room. Against the UltraPro Hover, which lists the same 40 miles, the ANTAN has a longer cable but needs a window or wall rather than a tabletop spot.\n\nPlacement is the whole job: try a few spots on windows facing the towers, rescan channels after each move, and leave it where the most channels appear. Tape or a clip on thin glass is enough. The thin body bends if you press it, so keep it flat and clear of metal blinds.",
+   "bestFor": "Apartments and rooms where a window faces the broadcast towers.",
+   "pros": [
+    "A stated 40 mile range with an honest location caveat is easy to plan around",
+    "A 16.5 foot coax cable reaches a window from across a living room",
+    "A paper thin body mounts flat on glass or a wall without a stand",
+    "Covers both VHF and UHF channels for the full set of local stations"
+   ],
+   "cons": [
+    "A flat antenna on a window is exposed to sun and needs a clear glass spot",
+    "The thin body can crease if it is folded or pressed against metal blinds"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B07VDT3391?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31y3LiNdyZL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B07BLNWZHS",
+   "badge": "Best Value",
+   "name": "Philips Rabbit Ears Indoor TV Antenna, Dipole and Loop, Tabletop",
+   "specs": [
+    "Rabbit ears",
+    "VHF and UHF",
+    "UHF loop",
+    "Tabletop"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Rabbit ears with UHF loop"
+    },
+    {
+     "label": "Bands",
+     "value": "VHF and UHF"
+    },
+    {
+     "label": "Placement",
+     "value": "Tabletop"
+    },
+    {
+     "label": "Adjustment",
+     "value": "Adjustable dipoles"
+    },
+    {
+     "label": "Display support",
+     "value": "1080P, 4K and 8K ready listed"
+    }
+   ],
+   "description": "The Philips is the classic rabbit ears design with two adjustable dipoles and a circular loop for UHF. The listing says it covers VHF and UHF, supports 1080P and works with 4K and 8K TVs. It sits on a table or shelf rather than sticking to glass.\n\nThat old design still has a role. Dipole arms are tuned by length and angle, so you can chase a stubborn VHF channel by moving the ears, which a flat antenna cannot do. Against the ANTAN, the Philips has no stated range figure in the data we reviewed, and it needs a table spot near the TV instead of a high window.\n\nExpect a short tuning session: extend the arms, aim them, scan channels and adjust again. The ears are thin metal and can bend if a cat knocks them, so place it out of reach. Without an amplifier there is nothing to overload, which makes it a calm choice near a strong tower.",
+   "bestFor": "Strong signal areas where a simple, adjustable tabletop antenna is enough.",
+   "pros": [
+    "Adjustable dipoles let you tune for stubborn VHF channels by hand",
+    "A UHF loop covers the bands used by most digital channels",
+    "No amplifier means nothing to overload near a strong tower",
+    "A tabletop stand needs no tape, adhesive or window access"
+   ],
+   "cons": [
+    "The listing data gives no stated range, so fit depends on your area",
+    "Thin metal arms can bend if pets or children knock the antenna"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B07BLNWZHS?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31hvDStmf7L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D8MB6PBP",
+   "badge": "Best Top of TV",
+   "name": "UltraPro Hover Indoor TV Antenna, 40 Mile Range, Top Mount",
+   "specs": [
+    "Up to 40 miles",
+    "Top of TV mount",
+    "VHF and UHF",
+    "4K and 8K ready"
+   ],
+   "specList": [
+    {
+     "label": "Stated range",
+     "value": "Up to 40 miles"
+    },
+    {
+     "label": "Placement",
+     "value": "Mounts on top of the TV"
+    },
+    {
+     "label": "Bands",
+     "value": "VHF and UHF"
+    },
+    {
+     "label": "Display support",
+     "value": "1080p, 4K and 8K TVs"
+    },
+    {
+     "label": "Design",
+     "value": "Hover style"
+    }
+   ],
+   "description": "The UltraPro Hover is meant to sit on top of the TV so the antenna looks like part of the set. The listing states up to 40 miles, VHF and UHF capture and compatibility with 1080p, 4K and 8K TVs. It is the least fiddly installation in this guide.\n\nThe top of the TV is rarely the best reception spot, since TV bodies and wiring can add noise and block signal from behind. Against the ANTAN, which sits on glass, the Hover trades range potential for convenience. If the towers are close and strong, the convenience wins; if the signal is marginal, a window mount does better.\n\nIn use, plug it in, scan channels and check which stations appear. If some drop out, try moving the TV slightly or lifting the antenna with a stand. Keep power cables away from the antenna cable to limit interference.",
+   "bestFor": "A tidy, no tape setup where the TV sits close to broadcast towers.",
+   "pros": [
+    "A top of TV mount gives the quickest setup with no window access needed",
+    "A listed 40 mile range matches a thin flat antenna on a window",
+    "VHF and UHF capture covers the full range of local broadcast channels",
+    "A hover style body blends into the front of the set"
+   ],
+   "cons": [
+    "A spot on top of the TV is rarely the best signal position in a room",
+    "The listing data does not give the cable length, so check the page"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0D8MB6PBP?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41SPinBMExL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D5MCGGXL",
+   "badge": "Best Magnetic Base",
+   "name": "ApexWaveTV Indoor TV Antenna, 360 Degree, Magnetic Base",
+   "specs": [
+    "360 degree reception",
+    "Magnetic base",
+    "Smart IC chip",
+    "Indoor"
+   ],
+   "specList": [
+    {
+     "label": "Reception",
+     "value": "360 degree omnidirectional"
+    },
+    {
+     "label": "Mounting",
+     "value": "Strong magnetic base"
+    },
+    {
+     "label": "Chip",
+     "value": "Smart IC chip, amplified"
+    },
+    {
+     "label": "Placement",
+     "value": "Indoor"
+    },
+    {
+     "label": "Range claim",
+     "value": "Long range, no mileage in the data"
+    }
+   ],
+   "description": "The ApexWaveTV is an omnidirectional antenna with a magnetic base, which means you can stick it to a metal surface and move it quickly. The listing describes 360 degree reception and an upgraded smart IC chip that amplifies the signal. The maker sells it as a long range antenna without a precise figure in the data we reviewed.\n\nThe magnetic base helps in rooms with a metal window frame or a steel shelf, since the antenna can be fixed to metal near a window. Against the ANTAN, the ApexWaveTV is not directional, so it picks up signals from all sides but also picks up interference from all sides. The amplifier can help in weak signal areas but can overload near a strong tower.\n\nTry it with and without the amplifier if the model lets you. Move the antenna a foot or two at a time and rescan after each move. Magnetic bases can slide on a smooth metal surface, so check that it holds after a day.",
+   "bestFor": "Rooms with a metal frame or shelf near a window and a moderate signal.",
+   "pros": [
+    "A strong magnetic base clamps to a metal frame or shelf for quick moves",
+    "Omnidirectional reception means you do not need to aim it at one tower",
+    "A smart IC chip with an amplifier helps in a weak signal area",
+    "Indoor placement is simple and needs no mounting hardware"
+   ],
+   "cons": [
+    "An amplifier can overload the TV tuner if the towers are close",
+    "The listing gives no stated range in miles in the data we reviewed"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0D5MCGGXL?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51KTwuK4ApL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DB78DFBB",
+   "badge": "Best Omnidirectional Pick",
+   "name": "HIDB Indoor TV Antenna, Omnidirectional, Magnetic Base, Long Range",
+   "specs": [
+    "Omnidirectional",
+    "Magnetic base",
+    "Flame retardant",
+    "Smart TV ready"
+   ],
+   "specList": [
+    {
+     "label": "Reception",
+     "value": "Omnidirectional"
+    },
+    {
+     "label": "Mounting",
+     "value": "Magnetic base"
+    },
+    {
+     "label": "Material",
+     "value": "Flame retardant material"
+    },
+    {
+     "label": "Use",
+     "value": "Local channels, OTA HD"
+    },
+    {
+     "label": "Range claim",
+     "value": "Long range, no mileage in the data"
+    }
+   ],
+   "description": "The HIDB is an omnidirectional indoor antenna with a magnetic base and a body the listing calls flame retardant. It is made for over the air HD channels and for smart TVs. It is close in concept to the ApexWaveTV, with a similar mounting idea.\n\nThe flame retardant material is a quiet plus for an item that may sit near a power cable or a window. Against the ApexWaveTV, the HIDB has a similar feature list, so the choice is mostly about which shape and cable fit your room. The data we reviewed gives no range in miles and no cable length, so check the product page.\n\nPlan on a short scan and move cycle. Antennas of this type are sensitive to location, so a spot near the window of a room facing the towers usually beats a spot at the back of the room. Tuck the cable along a baseboard with a clip so it is not pulled.",
+   "bestFor": "A magnetic, omnidirectional antenna for a smart TV at a modest cost.",
+   "pros": [
+    "A magnetic base fixes the antenna to metal near a window in seconds",
+    "A flame retardant body suits a spot near power cables and windows",
+    "Omnidirectional reception avoids careful aiming at a single tower",
+    "Aimed at smart TVs, so it works with the built in channel scan"
+   ],
+   "cons": [
+    "The data we reviewed gives no stated range or cable length",
+    "Omnidirectional designs pick up noise from every side as well as signal"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0DB78DFBB?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41OExnQXOqL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0F9439ZQK",
+   "badge": "Best Amplified Option",
+   "name": "iGENJUN 2025 Indoor TV Antenna with Signal Booster, Smart IC Chip",
+   "specs": [
+    "Signal booster",
+    "Smart IC chip",
+    "Older TV support",
+    "Full HD"
+   ],
+   "specList": [
+    {
+     "label": "Amplifier",
+     "value": "Signal booster included"
+    },
+    {
+     "label": "Chip",
+     "value": "Smart IC chip"
+    },
+    {
+     "label": "Compatibility",
+     "value": "Smart and older TVs"
+    },
+    {
+     "label": "Channels",
+     "value": "Local networks in full HD"
+    },
+    {
+     "label": "Range claim",
+     "value": "Listing says up to 300 miles"
+    }
+   ],
+   "description": "The iGENJUN is an amplified indoor antenna that the listing says works with smart and older TVs. It includes a signal booster and a smart IC chip, and the listing mentions the usual networks in full HD. The headline claim is a reception range of up to 300 miles.\n\nTreat that figure with caution. A 300 mile range is far beyond what an indoor antenna can honestly promise, since broadcast signals are line of sight and fade with distance, terrain and walls. Against the ANTAN, which gives a stated 40 mile range with a location caveat, the iGENJUN's claim is a reason to read the product page before you buy. It remains a plausible amplified option for fringe areas.\n\nAn amplifier helps most when the cable is long or the signal is weak, and it can hurt close to a tower by overloading the tuner. If the picture breaks up, try the antenna with the booster unplugged if the unit allows it. Place it high and near a window.",
+   "bestFor": "Fringe signal areas where an amplifier is worth trying, with realistic expectations.",
+   "pros": [
+    "An included signal booster helps when the cable run is long or weak",
+    "Works with older TVs as well as smart models in the maker's listing",
+    "A smart IC chip is listed for digital HD reception",
+    "A low listed price makes it a cheap experiment in a fringe area"
+   ],
+   "cons": [
+    "The 300 mile range claim is not realistic for an indoor antenna",
+    "A booster can overload the tuner close to a strong broadcast tower"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0F9439ZQK?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51YLiHlTQML._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Distance to the towers",
+   "explanation": "Broadcast signal weakens with distance and with hills, trees and walls, so your address matters more than any model. The ANTAN lists a 40 mile range that depends on location, and the UltraPro lists the same. Use a free signal map to find the tower direction and distance before you buy. A common mistake is assuming a bigger number on the box will fix a distant signal."
+  },
+  {
+   "criterion": "Placement near a window",
+   "explanation": "Glass lets signal through, while metal siding, foil insulation and stucco block it. The ANTAN is built to stick to a window, and the ApexWaveTV and HIDB use a magnetic base to clamp to metal. Higher is usually better. Move the antenna a foot at a time and rescan after each move."
+  },
+  {
+   "criterion": "Amplified or passive",
+   "explanation": "An amplifier boosts weak signals but also boosts noise, and it can overload a tuner near a strong tower. The iGENJUN, ApexWaveTV and HIDB list amplifier or chip features, while the Philips is passive. If you live within about 15 to 20 miles of the towers, try a passive antenna first. In a weak area, an amplifier may help."
+  },
+  {
+   "criterion": "Cable length and routing",
+   "explanation": "A long cable lets you put the antenna on a window while the TV sits across the room. The ANTAN lists 16.5 feet, which is generous. A long cable loses a little signal, so avoid coiling it and keep it away from power cords. Check the length against the distance from your window to the TV."
+  },
+  {
+   "criterion": "Directional or omnidirectional",
+   "explanation": "A directional antenna picks up one direction well, while an omnidirectional one picks up all directions at lower gain. The ApexWaveTV and HIDB are omnidirectional, and the Philips rabbit ears can be aimed. If all your towers sit in the same direction, aiming helps. If they are scattered, omnidirectional is simpler."
+  },
+  {
+   "criterion": "Realistic range claims",
+   "explanation": "Listings often quote ranges of 150, 300 or even thousands of miles. Broadcast TV is line of sight, so these figures are not realistic indoors. The iGENJUN claims up to 300 miles, and another listing in the data claims 5,500 miles. Ignore the number and look at tower distance, terrain and placement."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Range in miles",
+   "meaning": "The maker's estimate of the distance to the towers at which the antenna can work. It is best case and assumes a clear path.",
+   "watchFor": "The ANTAN and UltraPro say 40 miles while the iGENJUN says 300 miles, which is not credible."
+  },
+  {
+   "spec": "VHF and UHF",
+   "meaning": "The two broadcast bands used for local channels. Most digital stations are on UHF, but some networks use VHF.",
+   "watchFor": "The Philips and the ANTAN list both bands."
+  },
+  {
+   "spec": "Amplifier or smart IC chip",
+   "meaning": "A powered stage that boosts the signal before it reaches the TV. It helps with long cable runs and weak signals.",
+   "watchFor": "The iGENJUN, ApexWaveTV and HIDB list a chip or booster, which can overload near a tower."
+  },
+  {
+   "spec": "Omnidirectional",
+   "meaning": "Reception from all sides rather than one direction. It is simple to place but has lower gain than a pointed antenna.",
+   "watchFor": "The ApexWaveTV and HIDB are omnidirectional, so they also pick up noise."
+  },
+  {
+   "spec": "Coax cable length",
+   "meaning": "The cable between the antenna and the TV. A longer cable gives placement freedom at a small cost in signal.",
+   "watchFor": "The ANTAN lists 16.5 feet, while several listings give no length."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Listing data only",
+   "description": "We evaluated each antenna from the published listing: type, stated range, cable length and amplifier. We did not handle any of them, and every figure comes from the listing. Range claims are quoted as claims, not as results."
+  },
+  {
+   "title": "Range claim sanity",
+   "description": "We compared the 40 mile claims of the ANTAN and UltraPro with the 300 mile claim of the iGENJUN. A claim that exceeds line of sight was marked down. Broadcast reception depends on your address, so no listing can guarantee a result."
+  },
+  {
+   "title": "Placement fit",
+   "description": "We looked at whether each antenna fits a window, a metal frame or a tabletop. The ANTAN suits glass, the ApexWaveTV and HIDB suit metal, and the Philips and UltraPro suit a table or the TV. A good fit means a better chance of a clear path."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We read patterns in owner feedback rather than scores, focusing on channel count variation, overload near towers and cable damage. These are the usual complaints. We did not copy any numbers or ratings."
+  },
+  {
+   "title": "Price cap discipline",
+   "description": "Every product here had a listing price at or under the $30 cap when we updated the guide. We use relative cost only to order the picks. Prices move, so check the current price before you buy."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Signal Strength",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Close to the towers",
+      "Philips rabbit ears",
+      "A passive antenna cannot overload the tuner"
+     ],
+     [
+      "Moderate distance",
+      "ANTAN window antenna",
+      "A 40 mile stated range and a long cable"
+     ],
+     [
+      "Weak or fringe signal",
+      "iGENJUN amplified",
+      "A booster for weak signals, with caution"
+     ],
+     [
+      "Unknown tower direction",
+      "HIDB omnidirectional",
+      "Picks up all sides without aiming"
+     ],
+     [
+      "Close and simple",
+      "UltraPro Hover",
+      "A top of TV mount with a 40 mile claim"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest relative cost",
+      "iGENJUN",
+      "An amplified antenna at the lowest cost in the group"
+     ],
+     [
+      "Simple and cheap",
+      "Philips rabbit ears",
+      "A no frills passive antenna at a low cost"
+     ],
+     [
+      "Middle of the group",
+      "ANTAN",
+      "A paper thin window antenna at a modest cost"
+     ],
+     [
+      "Upper middle",
+      "HIDB",
+      "A magnetic omnidirectional antenna"
+     ],
+     [
+      "Upper band of the cap",
+      "ApexWaveTV",
+      "A magnetic base with a smart IC chip"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Amplified vs Passive",
+   "cards": [
+    {
+     "label": "Passive",
+     "text": "The Philips has no amplifier, so it adds no noise and cannot overload a tuner. It works best close to the towers. It cannot boost a weak signal."
+    },
+    {
+     "label": "Amplified",
+     "text": "The iGENJUN, ApexWaveTV and HIDB list chips or boosters. They help with long cable runs and weak signals. They can overload a tuner near a strong tower."
+    }
+   ],
+   "note": "Start passive if you live near the towers, and try an amplified model if the picture drops out far from them."
+  },
+  {
+   "subheading": "By Placement",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Glass window",
+      "ANTAN",
+      "A paper thin body that sticks flat to glass"
+     ],
+     [
+      "Metal window frame",
+      "ApexWaveTV",
+      "A strong magnetic base"
+     ],
+     [
+      "Metal shelf",
+      "HIDB",
+      "A magnetic base for a quick move"
+     ],
+     [
+      "Table next to the TV",
+      "Philips",
+      "Adjustable ears on a tabletop"
+     ],
+     [
+      "On top of the TV",
+      "UltraPro Hover",
+      "A top mount that needs no tape"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Apartments Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A flat antenna that fits a window, a cable long enough to reach the TV and no drilling. An amplifier may help if you are on a lower floor behind other buildings."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The ANTAN suits a window with its 16.5 foot cable. The ApexWaveTV and HIDB suit a metal frame. The Philips fits any shelf."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You live far from the towers or want an attic or outdoor antenna. A rooftop or an attic antenna with a mast costs more than this cap."
+    },
+    {
+     "label": "Save if",
+     "text": "You live close to the towers and want free local channels. A cheap indoor antenna does the job."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Rescan channels",
+   "interval": "Every few months",
+   "why": "Stations move and add channels. A fresh scan finds new ones and drops dead ones."
+  },
+  {
+   "task": "Check the coax connector",
+   "interval": "Twice a year",
+   "why": "A loose connector adds noise. Finger tighten it and check the cable for kinks."
+  },
+  {
+   "task": "Dust the antenna",
+   "interval": "Every few months",
+   "why": "Dust on a window antenna is harmless, but dirt on a magnetic base can weaken the grip."
+  },
+  {
+   "task": "Re-aim the antenna",
+   "interval": "When channels drop",
+   "why": "Seasonal foliage and new buildings change reception. A small move often fixes it."
+  },
+  {
+   "task": "Replace the cable",
+   "interval": "When damaged",
+   "why": "A bent or cracked cable loses signal. A new cable is cheap and quick to fit."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do indoor TV antennas really work?",
+   "a": "They do near the towers with a clear path, and they struggle in far or blocked areas. Check a signal map for your address first."
+  },
+  {
+   "q": "Should I buy an amplified antenna?",
+   "a": "Only if you live far from the towers or use a long cable. An amplifier can overload a tuner near a strong tower, so try a passive antenna first."
+  },
+  {
+   "q": "Are 300 mile range claims real?",
+   "a": "No. Broadcast TV is line of sight, so a figure like the iGENJUN's 300 miles is not credible for an indoor antenna."
+  },
+  {
+   "q": "Does a 4K or 8K label matter?",
+   "a": "Not for reception. The label only means the antenna passes the signal. Picture quality depends on the broadcast."
+  },
+  {
+   "q": "Where should I put the antenna?",
+   "a": "High and near a window that faces the towers, away from metal and electronics. Move it a foot at a time and rescan after each move."
+  },
+  {
+   "q": "Do I need a new coax cable?",
+   "a": "Usually not. The ANTAN includes 16.5 feet. Use a short, undamaged cable and avoid tight coils."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/31y3LiNdyZL._SL500_.jpg"
+}
