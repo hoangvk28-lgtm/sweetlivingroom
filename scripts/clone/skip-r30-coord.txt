@@ -33,3 +33,4 @@ best-sage-green-rugs-under-75: no or too few real items in the tier price band a
 best-3d-wall-panels-under-30: no or too few real items in the tier price band at Stage A (under-cap below 4 or in-band below 3)
 best-abstract-wall-art-under-100: no or too few real items in the tier price band at Stage A (under-cap below 4 or in-band below 3)
 best-bamboo-blinds-under-40: no or too few real items in the tier price band at Stage A (under-cap below 4 or in-band below 3)
+best-buffet-lamps-under-75: both products already in live best-buffet-lamps (overlap 1.00), no other real buffet lamp under cap
