@@ -1,0 +1,18 @@
+best-scandinavian-sofas-under-300: own pool 1 under cap; kept the 500 tier as the single Scandinavian tier
+best-sofa-beds-for-everyday-sleeping-under-40: 0 sofa beds under cap (plan cap came from cover prices)
+best-sofa-beds-for-everyday-sleeping-under-75: 0 sofa beds under cap
+best-sofas-for-napping-under-400: 1 item under cap at Stage A
+best-sofas-for-napping-under-600: 0 items in the 400 to 600 band
+best-sofas-for-short-people-under-250: 1 item under cap; pair merged into the 400 tier
+best-sofas-for-tall-people-under-700: 0 items in the 500 to 700 band, would copy the 500 tier
+best-velvet-sofas-under-1500: 0 items in the 1000 to 1500 band, live under-1000 owns the pool
+best-barrister-bookcases-under-200: 1 item under cap
+best-barrister-bookcases-under-300: 0 items in the 200 to 300 band
+best-bookshelf-speakers-under-300: 1 item in the 200 to 300 band, live under-200 and under-500 flank it
+best-scandinavian-sofas-under-500: only 1 of 3 under-cap items is Scandinavian in style
+best-sofas-for-heavy-people-under-50: under-cap pool is throw blankets, no sofas
+best-sofas-for-heavy-people-under-200: 0 sofas under cap
+best-sofas-for-short-people-under-400: 2 under-cap items, neither sized for short sitters
+best-sofas-for-tall-people-under-500: pool is camping chairs, gliders and daybeds
+best-bar-cabinets-under-150: pool is under-cabinet lights and coffee bar cabinets, same lineup as best-coffee-bar-cabinets-under-100
+best-sectionals-with-chaise-under-400: 2 items, both also in the 600 tier

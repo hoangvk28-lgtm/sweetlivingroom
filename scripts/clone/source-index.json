@@ -10725,5 +10725,365 @@
   "title": "",
   "asins": [],
   "status": "inprogress"
+ },
+ {
+  "slug": "best-scandinavian-sofas-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "scandinavian sofas under 300",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-scandinavian-sofas-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "scandinavian sofas under 500",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sectionals-with-chaise-under-400",
+  "category": "sofas-seating",
+  "mainKeyword": "sectionals with chaise under 400",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sectionals-with-chaise-under-600",
+  "category": "sofas-seating",
+  "mainKeyword": "sectionals with chaise under 600",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sectionals-with-recliners-under-1200",
+  "category": "sofas-seating",
+  "mainKeyword": "sectionals with recliners under 1200",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sectionals-with-recliners-under-2000",
+  "category": "sofas-seating",
+  "mainKeyword": "sectionals with recliners under 2000",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sleeper-chairs-under-150",
+  "category": "sofas-seating",
+  "mainKeyword": "sleeper chairs under 150",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sleeper-sectionals-under-700",
+  "category": "sofas-seating",
+  "mainKeyword": "sleeper sectionals under 700",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sleeper-sofas-under-300",
+  "category": "sofas-seating",
+  "mainKeyword": "sleeper sofas under 300",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sleeper-sofas-under-700",
+  "category": "sofas-seating",
+  "mainKeyword": "sleeper sofas under 700",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-sofa-beds-for-everyday-sleeping-under-40",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa beds for everyday sleeping under 40",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofa-beds-for-everyday-sleeping-under-75",
+  "category": "sofas-seating",
+  "mainKeyword": "sofa beds for everyday sleeping under 75",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofas-for-heavy-people-under-50",
+  "category": "sofas-seating",
+  "mainKeyword": "sofas for heavy people under 50",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofas-for-heavy-people-under-200",
+  "category": "sofas-seating",
+  "mainKeyword": "sofas for heavy people under 200",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofas-for-napping-under-400",
+  "category": "sofas-seating",
+  "mainKeyword": "sofas for napping under 400",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofas-for-napping-under-600",
+  "category": "sofas-seating",
+  "mainKeyword": "sofas for napping under 600",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofas-for-short-people-under-250",
+  "category": "sofas-seating",
+  "mainKeyword": "sofas for short people under 250",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofas-for-short-people-under-400",
+  "category": "sofas-seating",
+  "mainKeyword": "sofas for short people under 400",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofas-for-tall-people-under-500",
+  "category": "sofas-seating",
+  "mainKeyword": "sofas for tall people under 500",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sofas-for-tall-people-under-700",
+  "category": "sofas-seating",
+  "mainKeyword": "sofas for tall people under 700",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-storage-ottoman-benches-under-40",
+  "category": "sofas-seating",
+  "mainKeyword": "storage ottoman benches under 40",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-storage-ottoman-benches-under-75",
+  "category": "sofas-seating",
+  "mainKeyword": "storage ottoman benches under 75",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-swivel-accent-chairs-under-400",
+  "category": "sofas-seating",
+  "mainKeyword": "swivel accent chairs under 400",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-swivel-accent-chairs-under-600",
+  "category": "sofas-seating",
+  "mainKeyword": "swivel accent chairs under 600",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-teddy-accent-chairs-under-150",
+  "category": "sofas-seating",
+  "mainKeyword": "teddy accent chairs under 150",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-teddy-accent-chairs-under-250",
+  "category": "sofas-seating",
+  "mainKeyword": "teddy accent chairs under 250",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-tuxedo-sofas-under-700",
+  "category": "sofas-seating",
+  "mainKeyword": "tuxedo sofas under 700",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-velvet-sofas-under-1500",
+  "category": "sofas-seating",
+  "mainKeyword": "velvet sofas under 1500",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-wall-hugger-recliners-under-600",
+  "category": "sofas-seating",
+  "mainKeyword": "wall hugger recliners under 600",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-wingback-chairs-under-150",
+  "category": "sofas-seating",
+  "mainKeyword": "wingback chairs under 150",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-av-receivers-under-700",
+  "category": "storage-media",
+  "mainKeyword": "av receivers under 700",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-av-receivers-under-1500",
+  "category": "storage-media",
+  "mainKeyword": "av receivers under 1500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bar-cabinets-under-150",
+  "category": "storage-media",
+  "mainKeyword": "bar cabinets under 150",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-bar-carts-under-50",
+  "category": "storage-media",
+  "mainKeyword": "bar carts under 50",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-barrister-bookcases-under-200",
+  "category": "storage-media",
+  "mainKeyword": "barrister bookcases under 200",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-barrister-bookcases-under-300",
+  "category": "storage-media",
+  "mainKeyword": "barrister bookcases under 300",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-blu-ray-players-under-400",
+  "category": "storage-media",
+  "mainKeyword": "blu ray players under 400",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-boho-coffee-tables-under-100",
+  "category": "storage-media",
+  "mainKeyword": "boho coffee tables under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-boho-tv-stands-under-100",
+  "category": "storage-media",
+  "mainKeyword": "boho tv stands under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-bookshelf-speakers-under-300",
+  "category": "storage-media",
+  "mainKeyword": "bookshelf speakers under 300",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-center-channel-speakers-under-150",
+  "category": "storage-media",
+  "mainKeyword": "center channel speakers under 150",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-center-channel-speakers-under-250",
+  "category": "storage-media",
+  "mainKeyword": "center channel speakers under 250",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-bar-cabinets-under-100",
+  "category": "storage-media",
+  "mainKeyword": "coffee bar cabinets under 100",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-tables-for-sectionals-under-150",
+  "category": "storage-media",
+  "mainKeyword": "coffee tables for sectionals under 150",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-coffee-tables-for-sectionals-under-250",
+  "category": "storage-media",
+  "mainKeyword": "coffee tables for sectionals under 250",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
  }
 ]
