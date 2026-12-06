@@ -1,0 +1,545 @@
+{
+ "guideSlug": "best-av-receivers-under-700",
+ "categorySlug": "storage-media",
+ "mainKeyword": "av receivers under 700",
+ "guideTitle": "Best AV Receivers Under $700 (2026)",
+ "metaTitle": "Best AV Receivers Under $700 (2026)",
+ "metaDescription": "Five AV receivers under $700 compared on channels, Atmos, HDMI 2.1 ports and room fit, from a 5.2 channel starter to 7.2 channel step-ups.",
+ "lastUpdated": "2026-12-06",
+ "readTime": "14 min",
+ "expertTake": "The Yamaha RX500A is the best pick because it brings 7.2 channels, Dolby Atmos and streaming into a living-room-sized box without stepping into premium money. The Denon AVR-S570BT is the value pick for a 5.1 speaker setup. Skip a receiver altogether if you only own a TV and a soundbar, because an AV receiver adds wiring and speaker costs that a bar avoids.",
+ "introParagraphs": [
+  "An AV receiver is the hub of a speaker-based home theatre: it takes video from every source, sends it to the TV and amplifies sound for five or more speakers. At this price you can have Dolby Atmos, DTS:X and modern HDMI inputs, but you have to read the spec sheet carefully, because channel counts and power numbers are quoted in different ways.",
+  "The most useful way to shop is by speaker plan. Count the speakers you own or plan to buy, check how many HDMI inputs the receiver exposes at full bandwidth, and decide whether you want built-in streaming. Listing prices move, and the $700 cap reflects listing prices when this guide was updated."
+ ],
+ "products": [
+  {
+   "id": "B0H2KRJXXN",
+   "badge": "Best Overall",
+   "name": "Yamaha RX500A 7.2 Channel AV Receiver, Atmos, 4K120 and 8K, Wi-Fi",
+   "specs": [
+    "7.2 channels",
+    "Dolby Atmos",
+    "4K120/8K60",
+    "Wi-Fi"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "7.2 channel amplifier"
+    },
+    {
+     "label": "Immersive audio",
+     "value": "Dolby Atmos and DTS:X"
+    },
+    {
+     "label": "Video",
+     "value": "4K at 120 Hz and 8K at 60 Hz HDMI"
+    },
+    {
+     "label": "Streaming",
+     "value": "Wi-Fi and streaming services"
+    },
+    {
+     "label": "Brand platform",
+     "value": "Yamaha"
+    }
+   ],
+   "description": "The RX500A is the most complete receiver in this tier. It is a 7.2 channel design with Dolby Atmos and DTS:X decoding, 4K at 120 Hz and 8K at 60 Hz HDMI, and Wi-Fi with streaming built in. That combination covers the two things budget buyers usually want most: modern gaming video and a path to height speakers.\n\nThe tradeoff is complexity and cost compared with the 5.2 channel RX300A. Seven channels only pay off if you buy seven speakers or use two as height channels, and a living room with a 5.1 layout will not benefit from the extra amplification. Against the Denon X1700H, the Yamaha lists a lower-key feature set, but it has the advantage of a simpler on-screen setup.\n\nIn a real room the RX500A suits an open living room with a soundbar replacement, a 5.1.2 layout or a pair of surrounds in a den. Plan for ventilation of several inches above and behind the unit, a measured microphone calibration run, and a quiet reboot after firmware updates. The receiver is the one to buy if you expect to add speakers over time.",
+   "bestFor": "Living rooms planning a 5.1.2 or 7.1 Atmos layout with streaming built in.",
+   "pros": [
+    "7.2 channels leave room for height speakers later",
+    "Dolby Atmos and DTS:X decoding for modern discs",
+    "4K120 and 8K60 HDMI suits current consoles",
+    "Wi-Fi streaming means no separate streamer needed"
+   ],
+   "cons": [
+    "Seven channels are wasted on a 5.1 speaker set",
+    "Needs several inches of clearance for heat"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0H2KRJXXN?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31jvTxZtoUL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0B9QF1L4K",
+   "badge": "Best Value",
+   "name": "Denon AVR-S570BT 5.2 Channel AV Receiver, 70W x 5, 8K, Bluetooth",
+   "specs": [
+    "5.2 channels",
+    "70W x 5",
+    "4 HDMI 2.1 in",
+    "Bluetooth"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "5.2 channel, 70W per channel listed"
+    },
+    {
+     "label": "HDMI",
+     "value": "Four HDMI 2.1 8K inputs"
+    },
+    {
+     "label": "HDR formats",
+     "value": "HDR10, HLG, Dolby Vision, HDR10+"
+    },
+    {
+     "label": "Wireless",
+     "value": "Built-in Bluetooth"
+    },
+    {
+     "label": "Brand platform",
+     "value": "Denon"
+    }
+   ],
+   "description": "The Denon AVR-S570BT is the value pick for a conventional five-speaker setup. It is a 5.2 channel receiver rated at 70W per channel, with four HDMI 2.1 8K inputs, support for HDR10, HLG, Dolby Vision and HDR10+, and built-in Bluetooth. For a simple living-room 5.1 layout it provides everything the setup needs and little that it does not.\n\nThe tradeoff is future-proofing. There is no Atmos height channel amplification, no built-in streaming platform and no Wi-Fi, so music playback relies on Bluetooth or the TV. Compared with the Yamaha RX300A, it lists plain 70W per channel, and compared with the RX500A it has two fewer channels.\n\nIn a real room it fits a bedroom or small lounge with a soundbar swapped for five speakers and a subwoofer. Four HDMI inputs cover a console, a streamer, a disc player and a cable box. Allow breathing room and pair it with efficient bookshelf speakers. It is simple to set up and a good first receiver if you want surround sound rather than a spec race.",
+   "bestFor": "Small living rooms moving from a soundbar to a 5.1 speaker set.",
+   "pros": [
+    "Four HDMI 2.1 inputs cover a full set of sources",
+    "70W per channel suits bookshelf speakers in a small room",
+    "Broad HDR support including Dolby Vision and HDR10+",
+    "Simplest setup of the group"
+   ],
+   "cons": [
+    "No Wi-Fi streaming platform, Bluetooth only",
+    "Five channels leave no room for height speakers"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0B9QF1L4K?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31ICOIxBRVL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H17HMPYZ",
+   "badge": "Best Atmos Starter",
+   "name": "Yamaha RX300A 5.2 Channel AV Receiver, Atmos, 4K120 and 8K, Bluetooth",
+   "specs": [
+    "5.2 channels",
+    "Dolby Atmos",
+    "4K120/8K60",
+    "Multipoint BT"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "5.2 channel amplifier"
+    },
+    {
+     "label": "Immersive audio",
+     "value": "Dolby Atmos and DTS Virtual:X"
+    },
+    {
+     "label": "Video",
+     "value": "4K at 120 Hz and 8K at 60 Hz"
+    },
+    {
+     "label": "Wireless",
+     "value": "Bluetooth multipoint"
+    },
+    {
+     "label": "Brand platform",
+     "value": "Yamaha"
+    }
+   ],
+   "description": "The RX300A is the cheapest way to get an Atmos label on a Yamaha. It has 5.2 channels, Dolby Atmos with DTS Virtual:X, 4K at 120 Hz and 8K at 60 Hz HDMI, and Bluetooth multipoint. With five channels, its Atmos is virtualised rather than driven from true height speakers, which is a smaller effect than a 5.1.2 arrangement.\n\nThe tradeoff is that Atmos on a 5.2 box is a processing mode, not a full height system. Next to the RX500A it has two fewer amplified channels, and next to the Denon S570BT it adds Atmos at a similar channel count.\n\nIt suits a living room where you want modern codecs, game-ready video and a simple five-speaker layout. Expect a straightforward setup and a compact front panel. Pair it with bookshelf speakers and a subwoofer, run the microphone calibration with the room in normal use, and keep the vents clear. It is a good choice if you want to experiment with Atmos first and expand later.",
+   "bestFor": "Buyers who want Atmos support and 4K120 gaming on a 5.1 speaker budget.",
+   "pros": [
+    "Atmos and DTS Virtual:X on a compact 5.2 channel box",
+    "4K120 and 8K60 video suit current consoles",
+    "Bluetooth multipoint pairs with two devices",
+    "Easy to place in a media cabinet"
+   ],
+   "cons": [
+    "Five channels give virtual, not true, height effects",
+    "No Wi-Fi streaming listed, Bluetooth only"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0H17HMPYZ?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31VUYhTO26L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B09HFN8T64",
+   "badge": "Best for Streaming",
+   "name": "Denon AVR-X1700H 7.2 Channel AV Receiver, 80W per Channel, HEOS, eARC",
+   "specs": [
+    "7.2 channels",
+    "80W per channel",
+    "HEOS built in",
+    "eARC"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "7.2 channel, 80W per channel listed"
+    },
+    {
+     "label": "HDMI",
+     "value": "3 dedicated 8K inputs and 1 output with eARC"
+    },
+    {
+     "label": "Video",
+     "value": "8K at 60 Hz, 4K at 120 Hz pass-through"
+    },
+    {
+     "label": "Audio",
+     "value": "Dolby Atmos, DTS:X, DTS Virtual:X"
+    },
+    {
+     "label": "Streaming",
+     "value": "HEOS multiroom built in"
+    }
+   ],
+   "description": "The Denon AVR-X1700H is the strongest streaming and multiroom pick. It is a 7.2 channel receiver at 80W per channel with three dedicated 8K HDMI inputs and one output with eARC, 8K at 60 Hz and 4K at 120 Hz pass-through, Dolby Atmos, DTS:X and DTS Virtual:X, and Denon's HEOS system for wireless multiroom music.\n\nThe tradeoff is that it costs more than the Yamaha and Denon 5.2 boxes, and the three 8K inputs limit how many sources run at full bandwidth. Against the RX500A it offers 80W per channel and HEOS, and against the S570BT it adds two channels and Atmos.\n\nIt suits a family living room with a 5.1.2 layout and music throughout the house. Plan for a microphone calibration run, a stud-level shelf for the weight and plenty of airflow. HEOS needs the app and a network connection, so keep a wired Ethernet drop handy for stable streaming.",
+   "bestFor": "Families who want multiroom music and a 5.1.2 Atmos layout in one receiver.",
+   "pros": [
+    "7.2 channels at 80W each for larger rooms",
+    "HEOS multiroom streaming is built in",
+    "eARC output carries lossless audio from the TV",
+    "Atmos, DTS:X and Virtual:X decoding"
+   ],
+   "cons": [
+    "Costs more than the 5.2 channel boxes here",
+    "Only three of the inputs run at full 8K bandwidth"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B09HFN8T64?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31nEjGYw1uL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B08YJCX4QL",
+   "badge": "Best Plain 7.1 Option",
+   "name": "Yamaha TSR-700 7.1 Channel AV Receiver, 8K HDMI, MusicCast",
+   "specs": [
+    "7.1 channels",
+    "8K HDMI",
+    "MusicCast",
+    "Spotify via app"
+   ],
+   "specList": [
+    {
+     "label": "Channels",
+     "value": "7.1 channel amplifier"
+    },
+    {
+     "label": "Video",
+     "value": "8K HDMI output"
+    },
+    {
+     "label": "Streaming",
+     "value": "MusicCast streaming platform"
+    },
+    {
+     "label": "Music control",
+     "value": "Services such as Spotify through the receiver"
+    },
+    {
+     "label": "Brand platform",
+     "value": "Yamaha"
+    }
+   ],
+   "description": "The Yamaha TSR-700 is a 7.1 channel receiver with 8K HDMI output and the MusicCast streaming platform, which controls services such as Spotify through the receiver. The listing keeps its claims short and plain, which is itself informative: this is a straightforward surround box with streaming rather than a feature showcase.\n\nThe tradeoff is that the listing says little about Atmos or gaming modes, so check the exact specifications before you buy and make sure it matches your speaker plan. Next to the newer RX500A it is less obviously current, and next to the Denon X1700H it lacks the stated 80W per channel figure.\n\nIt suits a seven-speaker room that wants MusicCast for multiroom listening. Give it a ventilated shelf, run the room calibration and update the firmware before use. If you already own Yamaha MusicCast speakers elsewhere in the house this receiver fits in neatly, which is the main reason to choose it.",
+   "bestFor": "Homes already invested in Yamaha MusicCast speakers that want 7.1 surround.",
+   "pros": [
+    "7.1 channels for a larger surround layout",
+    "MusicCast streaming joins Yamaha speakers around the house",
+    "8K HDMI output for newer displays",
+    "Music app control for common streaming services"
+   ],
+   "cons": [
+    "Listing says little about Atmos or gaming features",
+    "Less current than the RX500A for the same segment"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B08YJCX4QL?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31Gm9S-AEVL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Channel count and speaker plan",
+   "explanation": "The first number in 5.2 or 7.2 is amplified speakers and the second is subwoofer outputs. A 5.2 receiver such as the Denon S570BT drives five speakers and two subs, and a 7.2 such as the Yamaha RX500A adds two more channels for rears or height. The mistake is paying for seven channels and then connecting five speakers, so count what you own before choosing. A useful check is the back panel: confirm the receiver has enough speaker terminals and preamp outputs for the layout you want in two years, not only today."
+  },
+  {
+   "criterion": "Power per channel",
+   "explanation": "Power claims are marketing unless they state continuous watts per channel with a stated load and channels driven. Denon lists 70W for the S570BT and 80W for the X1700H, and these are modest, honest figures. Wattage matters less than speaker sensitivity and room size: a small living room with efficient bookshelf speakers is well served by 70W, while a large open space benefits from more headroom."
+  },
+  {
+   "criterion": "HDMI ports and bandwidth",
+   "explanation": "Count the inputs you need, then check how many carry full HDMI 2.1 bandwidth. The Denon S570BT lists four HDMI 2.1 8K inputs, the X1700H lists three dedicated 8K inputs, and the Yamaha models list 4K120 and 8K60 support. A console, a streamer and a disc player already use three, so budget for the sources you actually own. Also note which input is the eARC output, because that one port carries the TV connection and is not available for a source."
+  },
+  {
+   "criterion": "Atmos and height channels",
+   "explanation": "True Dolby Atmos height effects need amplified height speakers, which means a 7.2 receiver such as the Yamaha RX500A or Denon X1700H. A 5.2 box such as the RX300A offers Atmos and DTS Virtual:X as processing, not real overhead sound. Ceilings of roughly 8 to 10 feet and a flat surface work best for upward-firing speakers."
+  },
+  {
+   "criterion": "Streaming and network features",
+   "explanation": "Wi-Fi and a streaming platform replace a separate streamer. The Denon X1700H includes HEOS multiroom, the Yamaha TSR-700 uses MusicCast and the RX500A lists Wi-Fi streaming. The Denon S570BT relies on Bluetooth. Network features also need firmware updates, which can change menus, so keep the app current."
+  },
+  {
+   "criterion": "Room correction and ventilation",
+   "explanation": "Most receivers ship with a microphone-based calibration that sets speaker distances and levels, and it improves results more than a spec upgrade. Run it with the room in normal use. These boxes run warm, so leave several inches above and behind them and avoid closed cabinet doors, which cook the amplifier and shorten its life. Placing a receiver on a stable shelf with a few inches above it matters more for longevity than any feature on the box."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "5.2 versus 7.2 channels",
+   "meaning": "The first number counts amplified speaker channels and the second counts subwoofer outputs. More channels let you add rear surrounds or height speakers.",
+   "watchFor": "The RX300A and S570BT are 5.2, while the RX500A and X1700H are 7.2."
+  },
+  {
+   "spec": "Watts per channel",
+   "meaning": "Continuous power into a stated load, such as 8 ohms, is the honest figure. Peak or maximum watts is a marketing number with no standard meaning.",
+   "watchFor": "The Denon models list 70W and 80W per channel, which are the clearer figures here."
+  },
+  {
+   "spec": "HDMI 2.1, 4K120 and 8K60",
+   "meaning": "These describe bandwidth. HDMI 2.1 carries 4K at 120 Hz for gaming and 8K at 60 Hz, and only inputs labelled as such carry it.",
+   "watchFor": "The X1700H lists three 8K inputs, the S570BT four."
+  },
+  {
+   "spec": "eARC",
+   "meaning": "Enhanced audio return channel sends lossless and Atmos audio from the TV back to the receiver over one HDMI cable.",
+   "watchFor": "The X1700H lists eARC on its HDMI output, so use that port for the TV."
+  },
+  {
+   "spec": "Dolby Atmos versus DTS Virtual:X",
+   "meaning": "Atmos adds height effects, true with height speakers. DTS Virtual:X simulates height from a conventional layout.",
+   "watchFor": "The RX300A lists DTS Virtual:X, which is virtualised, not true Atmos height."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Channel layout fit",
+   "description": "We compared the amplified channel count against common speaker plans such as 5.1, 5.1.2 and 7.1. The 5.2 Denon S570BT and Yamaha RX300A suit a five-speaker room, while the 7.2 RX500A and X1700H suit height speakers."
+  },
+  {
+   "title": "Video and HDMI capability",
+   "description": "We read each listing for HDMI 2.1, 4K120 and 8K60 support and counted full-bandwidth inputs. The S570BT lists four HDMI 2.1 inputs, which matters for a console, streamer and disc player. We also noted which input doubles as the eARC output, because a receiver with plenty of ports is less useful if the TV port is the only full-bandwidth one."
+  },
+  {
+   "title": "Audio decoding and power",
+   "description": "We checked which formats each receiver decodes and whether the power figure is continuous. The Denon X1700H lists 80W per channel, a clear number that is easy to compare against room size."
+  },
+  {
+   "title": "Streaming and ownership",
+   "description": "We looked at built-in Wi-Fi, HEOS and MusicCast, and at firmware, setup and ventilation. We based this on specification sheets and patterns in owner feedback, not on bench measurements, and we do not publish ratings or review counts."
+  },
+  {
+   "title": "Value against the cap",
+   "description": "We only kept receivers whose listing price was at or below the $700 cap when we updated this guide, and we excluded stereo-only amplifiers because they cannot decode surround. Prices move, so treat the order as value-based."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Speaker Layout",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Five speakers and a sub",
+      "Denon AVR-S570BT",
+      "5.2 channels at 70W each."
+     ],
+     [
+      "Atmos with two height speakers",
+      "Yamaha RX500A",
+      "7.2 channels with Atmos."
+     ],
+     [
+      "Atmos on a budget",
+      "Yamaha RX300A",
+      "Atmos and Virtual:X on 5.2."
+     ],
+     [
+      "Large open room",
+      "Denon AVR-X1700H",
+      "80W per channel across seven."
+     ],
+     [
+      "Yamaha MusicCast house",
+      "Yamaha TSR-700",
+      "MusicCast streaming."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost in the lineup",
+      "Yamaha RX300A",
+      "Cheapest here with Atmos."
+     ],
+     [
+      "Low-mid",
+      "Denon AVR-S570BT",
+      "Four HDMI 2.1 inputs."
+     ],
+     [
+      "Middle",
+      "Yamaha RX500A",
+      "7.2 channels and Wi-Fi."
+     ],
+     [
+      "Mid-upper",
+      "Denon AVR-X1700H",
+      "80W and HEOS."
+     ],
+     [
+      "Upper end of the cap",
+      "Yamaha TSR-700",
+      "7.1 with MusicCast."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "5.2 Channel vs 7.2 Channel",
+   "cards": [
+    {
+     "label": "5.2 channel (S570BT, RX300A)",
+     "text": "Drives five speakers and two subs. Cheaper, simpler and a good match for a 5.1 layout in a small to medium room."
+    },
+    {
+     "label": "7.2 channel (RX500A, X1700H)",
+     "text": "Adds rear or height channels. It costs more and only pays off if you buy the extra speakers."
+    }
+   ],
+   "note": "Choose 5.2 for a first surround system and 7.2 if you already plan on height speakers."
+  },
+  {
+   "subheading": "By Streaming Platform",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Multiroom with Denon speakers",
+      "Denon AVR-X1700H",
+      "HEOS built in."
+     ],
+     [
+      "Multiroom with Yamaha speakers",
+      "Yamaha TSR-700",
+      "MusicCast."
+     ],
+     [
+      "Wi-Fi streaming and Atmos",
+      "Yamaha RX500A",
+      "Streaming services listed."
+     ],
+     [
+      "Bluetooth only",
+      "Denon AVR-S570BT",
+      "Simple and cheap."
+     ],
+     [
+      "Two Bluetooth phones",
+      "Yamaha RX300A",
+      "Multipoint pairing."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Gaming Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "HDMI 2.1 inputs carrying 4K at 120 Hz, eARC and enough full-bandwidth ports for a console plus a streamer."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The S570BT lists four HDMI 2.1 inputs, the X1700H three dedicated 8K inputs, and the Yamaha RX300A and RX500A list 4K120 pass-through."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want 9 channels, room correction software of the Dirac class, higher continuous power or a large room with demanding speakers."
+    },
+    {
+     "label": "Save if",
+     "text": "You have a small room with efficient speakers. The S570BT and RX300A cover that with less cost."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Dust vents and the top panel",
+   "interval": "Every 3 months",
+   "why": "Dust blocks airflow and raises temperature. Use a soft brush with the unit unplugged."
+  },
+  {
+   "task": "Update firmware",
+   "interval": "Every 6 months",
+   "why": "Updates can fix HDMI handshake issues. They can also change menus, so note your settings first."
+  },
+  {
+   "task": "Rerun room calibration",
+   "interval": "After moving furniture or speakers",
+   "why": "Distances and levels change when speakers move. A new run keeps the balance correct."
+  },
+  {
+   "task": "Check speaker wire terminals",
+   "interval": "Yearly",
+   "why": "Loose or touching strands can cause a protection fault. Retighten and trim stray strands."
+  },
+  {
+   "task": "Reseat HDMI cables",
+   "interval": "When a source drops out",
+   "why": "A loose connector or cable fault is the usual cause of blank screens. Reseat before blaming the receiver."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need an AV receiver or is a soundbar enough?",
+   "a": "A soundbar is simpler and cheaper for a TV-only setup. A receiver gives better speakers, upgrades and more inputs, but needs wiring and speakers."
+  },
+  {
+   "q": "What does 5.2 mean on a receiver?",
+   "a": "Five amplified speaker channels and two subwoofer outputs. A 7.2 receiver adds two more speaker channels. A 5.1 system is the sensible first step, since you can upgrade the receiver later if you add speakers."
+  },
+  {
+   "q": "Are 8K ports useful today?",
+   "a": "Mostly for future-proofing. The more immediate value is HDMI 2.1 bandwidth for 4K at 120 Hz gaming."
+  },
+  {
+   "q": "Will Atmos work on a 5.2 receiver?",
+   "a": "It will decode the format, but without amplified height speakers the effect is virtualised rather than true overhead sound."
+  },
+  {
+   "q": "How much power do I need?",
+   "a": "Room size and speaker sensitivity matter more than the number. 70W suits a small room, while a large room benefits from 80W or more. If you listen at moderate volume in an apartment, even the lower-powered models here will have headroom to spare."
+  },
+  {
+   "q": "Can I put a receiver in a closed cabinet?",
+   "a": "Only with ventilation. Receivers run warm and need several inches of clearance above and behind them."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/31jvTxZtoUL._SL500_.jpg"
+}
