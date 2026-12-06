@@ -1876,6 +1876,7 @@ export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, un
   "best-gray-tv-stands": () => import("./guides/best-gray-tv-stands"),
   "best-white-bookshelves": () => import("./guides/best-white-bookshelves"),
   "best-coffee-tables-with-drawers": () => import("./guides/best-coffee-tables-with-drawers"),
+  "best-credenzas": () => import("./guides/best-credenzas"),
 };
 
 export const dynamicGuideSlugs = Object.keys(dynamicGuideLoaders);
