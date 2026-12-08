@@ -1,0 +1,595 @@
+{
+ "guideSlug": "best-75-inch-tvs",
+ "categorySlug": "electronics",
+ "mainKeyword": "75 inch tvs",
+ "guideTitle": "Best 75 Inch TVs (2026)",
+ "metaTitle": "Best 75 Inch TVs for Big Rooms (2026)",
+ "metaDescription": "Six 75 inch TVs compared across Mini-LED, QLED and anti-glare LED, with advice on viewing distance, mounting weight and room fit.",
+ "lastUpdated": "2026-12-08",
+ "readTime": "12 min",
+ "expertTake": "The Samsung M80H is the best 75 inch pick because its Mini LED panel and 144 Hz motion suit both films and sports. The Sony BRAVIA 3 II is the choice for a bright room where reflections are the main enemy, and the Insignia QF is the budget route to the size. Skip this size if your seat is closer than about 8 feet or your wall cannot take a heavy set.",
+ "introParagraphs": [
+  "Stepping up to a very large screen changes what matters. At this size a television is as much furniture as electronics, so wall strength, console width, seating distance and window glare often decide the purchase before picture specs do. A set that looks fine on a showroom wall can overwhelm a small room or wash out under afternoon sun.",
+  "The panel choices are also wider than they appear. Mini-LED, quantum dot LED, anti-glare LED and entry-level QLED all share the same big frame but behave differently across lighting. This guide sorts six sets by room and use, with honest notes on weight, mounting and the compromises that come with scale."
+ ],
+ "products": [
+  {
+   "id": "B0GP9T7YPB",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "Samsung 75 inch M80H Mini LED 4K Smart TV 144Hz",
+   "specs": [
+    "Mini LED",
+    "144 Hz Motion",
+    "Vision AI",
+    "4K"
+   ],
+   "specList": [
+    {
+     "label": "Panel type",
+     "value": "Mini LED with AI Mode"
+    },
+    {
+     "label": "Resolution",
+     "value": "4K"
+    },
+    {
+     "label": "Refresh rate",
+     "value": "Motion Xcelerator 144 Hz"
+    },
+    {
+     "label": "Color",
+     "value": "Pure Spectrum Color"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Tizen with Vision AI"
+    }
+   ],
+   "description": "The M80H is the strongest all-rounder in this size because it pairs a Mini LED backlight with a 144 Hz motion system and Samsung's polished Tizen interface. The Mini LED array drives brighter highlights than a conventional backlight, and the AI Mode tunes the picture to the content, which helps with the mix of sports, streaming and games a large living room usually sees.\n\nIt asks for a larger budget than the Roku Plus or Insignia QF, and in that tier it beats them on gaming spec and processing. Against the Samsung QN70H it trades some color volume for faster motion, so a household that prioritizes sports and gaming leans to the M80H, while a color-first buyer leans to the QN70H.\n\nAt this size the practical issue is weight and span. A 75 inch panel is about 65 inches wide, so the console must be wide or the set wall mounted on studs with a rated bracket. Two people should handle unboxing, and the stand feet are usually set near the panel edges, so check the width before placing it on furniture.",
+   "bestFor": "Big living rooms with a mix of sports, films and gaming.",
+   "pros": [
+    "Mini LED backlight lifts highlights above standard LED",
+    "144 Hz motion suits sports and games",
+    "Fast, polished Tizen interface",
+    "AI Mode adapts picture to content"
+   ],
+   "cons": [
+    "Large panel needs a wide console or studs",
+    "Some blooming around bright objects",
+    "Home screen carries promoted rows"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GP9T7YPB?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/4126GEzR2FL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GM348H9N",
+   "rank": 2,
+   "badge": "Best Anti-Glare",
+   "name": "Sony 75 inch BRAVIA 3 II LED 4K Google TV XR Processor",
+   "specs": [
+    "Anti-glare",
+    "XR Processor",
+    "Google TV",
+    "4K HDR"
+   ],
+   "specList": [
+    {
+     "label": "Panel type",
+     "value": "LED"
+    },
+    {
+     "label": "Resolution",
+     "value": "4K HDR"
+    },
+    {
+     "label": "Processor",
+     "value": "XR Processor with AI"
+    },
+    {
+     "label": "Screen",
+     "value": "Anti-glare"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Google TV with Gemini"
+    }
+   ],
+   "description": "The BRAVIA 3 II is the set to choose when reflections ruin evening or daytime viewing. Sony's anti-glare screen treatment tones down the mirror effect from windows and lamps, and the XR processor focuses on motion handling and upscaling, which suits sports and older content. It also runs Google TV with the Gemini assistant, and it includes access to Sony Pictures Core streaming with IMAX Enhanced titles.\n\nThe tradeoff is backlight technology. It is an LED set rather than Mini LED, so its contrast and peak highlights trail the Samsung M80H, and local dimming is less precise. In exchange you get Sony's well-regarded image processing and a more natural look to skin tones.\n\nOwnership is easy once it is up. The set is large, so confirm the VESA pattern and bracket rating before buying a mount. If the room has big west-facing windows and a wide sectional, this is the set that keeps the picture readable.",
+   "bestFor": "Rooms with many windows where reflections are the main problem.",
+   "pros": [
+    "Anti-glare screen reduces window and lamp reflections",
+    "XR processor handles motion and upscaling",
+    "Google TV with Gemini assistant",
+    "Includes IMAX Enhanced streaming access"
+   ],
+   "cons": [
+    "Standard LED backlight lacks Mini LED punch",
+    "Weaker contrast in a fully dark room",
+    "Premium for the brand name"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GM348H9N?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41d-f-Y0OwL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GPYBGVLR",
+   "rank": 3,
+   "badge": "Best Color",
+   "name": "Samsung 75 inch QN70H Neo QLED Mini LED 4K Smart TV",
+   "specs": [
+    "Neo QLED",
+    "Quantum Mini LED",
+    "100% color volume",
+    "NQ4 AI"
+   ],
+   "specList": [
+    {
+     "label": "Panel type",
+     "value": "Neo QLED Quantum Mini LED"
+    },
+    {
+     "label": "Resolution",
+     "value": "4K"
+    },
+    {
+     "label": "Color",
+     "value": "100% color volume with Quantum Dot"
+    },
+    {
+     "label": "Processor",
+     "value": "NQ4 AI Processor"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Tizen with Vision AI"
+    }
+   ],
+   "description": "The QN70H focuses on color. It uses Quantum Mini LED backlighting with a quantum dot layer rated for full color volume, so bright scenes keep saturation instead of washing out. The NQ4 AI processor upscales lower resolution content to 4K, which matters at 75 inches where soft sources are easier to spot.\n\nIt lacks the 144 Hz motion system of the Samsung M80H, so it suits streaming and film more than competitive gaming. For a family that mostly watches series, nature films and sports at a normal pace, the extra color is the reason to choose it over the M80H.\n\nIts size means the same practical rules apply: wide console or mount, two people to lift, and thought about cable runs. Neo QLED sets also benefit from quick firmware updates after setup.",
+   "bestFor": "Color-focused streaming households with a large, bright room.",
+   "pros": [
+    "Quantum dot color volume keeps bright scenes saturated",
+    "Quantum Mini LED backlight with good brightness",
+    "NQ4 AI processor upscales soft sources",
+    "Tizen interface is fast"
+   ],
+   "cons": [
+    "No 144 Hz motion system like the M80H",
+    "Large frame needs strong mounting",
+    "Promoted content on the home screen"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GPYBGVLR?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41CuKHD+CYL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GH76WGS3",
+   "rank": 4,
+   "badge": "Best for Gaming Value",
+   "name": "Hisense 75 inch E7 Hi-QLED Mini-LED Fire TV 144Hz",
+   "specs": [
+    "Mini-LED",
+    "Native 144 Hz",
+    "Dolby Vision",
+    "Dolby Atmos"
+   ],
+   "specList": [
+    {
+     "label": "Panel type",
+     "value": "Hi-QLED Mini-LED"
+    },
+    {
+     "label": "Resolution",
+     "value": "4K"
+    },
+    {
+     "label": "Refresh rate",
+     "value": "Native 144 Hz"
+    },
+    {
+     "label": "HDR",
+     "value": "Dolby Vision"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Fire TV"
+    }
+   ],
+   "description": "The E7 pairs a Mini-LED backlight with a native 144 Hz panel and Dolby Vision and Atmos support, which is a strong spec sheet for its tier. Mini-LED lighting controls contrast better than a standard LED, and the high native refresh rate keeps motion clean in games and sports.\n\nIt runs Fire TV, so the interface is straightforward with Alexa voice control, though less refined than Samsung's Tizen. Against the TCL QM6K that competes in the same class, the Hisense offers Dolby Atmos and a Fire TV interface, while the TCL leans on IMAX Enhanced and Google TV.\n\nAt this size the usual rules apply: a console that fits a panel about 65 inches wide, a studded wall mount, and a plan for cable management. The picture settings can be tuned after setup for the room.",
+   "bestFor": "Gamers and sports fans who want Mini-LED at a moderate tier.",
+   "pros": [
+    "Native 144 Hz panel",
+    "Mini-LED backlight improves contrast",
+    "Dolby Vision and Dolby Atmos support",
+    "Fire TV with Alexa voice"
+   ],
+   "cons": [
+    "Fire TV home screen shows ads",
+    "Blooming around bright objects on dark backgrounds",
+    "Interface is less polished than Samsung"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GH76WGS3?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51rI8ZPl1lL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DWHKKBFD",
+   "rank": 5,
+   "badge": "Best Simple Interface",
+   "name": "Roku 75 inch Plus Series 4K QLED Mini-LED Smart TV",
+   "specs": [
+    "QLED",
+    "Mini-LED",
+    "Dolby Vision",
+    "Roku OS"
+   ],
+   "specList": [
+    {
+     "label": "Panel type",
+     "value": "QLED Mini-LED"
+    },
+    {
+     "label": "Resolution",
+     "value": "4K"
+    },
+    {
+     "label": "HDR",
+     "value": "Dolby Vision"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Roku TV"
+    },
+    {
+     "label": "Setup",
+     "value": "Minutes with simple home screen"
+    }
+   ],
+   "description": "Roku's Plus Series combines a Mini-LED backlight and quantum dot color with the Roku interface, which is the cleanest home screen in this lineup. Setup takes only minutes, and free live TV channels are built in, which suits households that want a big screen with no learning curve.\n\nIt does not match the Samsung M80H on motion spec, and it is not aimed at competitive gaming. Its pitch is simplicity for a big room, with Dolby Vision support and Mini-LED contrast above the basic QLED sets.\n\nIn use, it behaves like a Roku stick built into the panel, so updates are automatic and the remote is simple. The usual 75 inch constraints apply, including a wide console and a rated mount.",
+   "bestFor": "Households that want a big screen with the easiest menus.",
+   "pros": [
+    "Cleanest, least cluttered home screen",
+    "Mini-LED backlight with quantum dot color",
+    "Dolby Vision support",
+    "Free live channels built in"
+   ],
+   "cons": [
+    "Not aimed at competitive gaming",
+    "Fewer picture tuning options than Samsung",
+    "Weight and width need a rated mount"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0DWHKKBFD?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41ITQsHI2YL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DWBMW3LD",
+   "rank": 6,
+   "badge": "Best Budget",
+   "name": "Insignia 75 inch QF Series QLED 4K Fire TV Direct LED",
+   "specs": [
+    "QLED",
+    "Direct LED",
+    "Fire TV",
+    "Alexa remote"
+   ],
+   "specList": [
+    {
+     "label": "Panel type",
+     "value": "QLED Direct LED"
+    },
+    {
+     "label": "Resolution",
+     "value": "4K UHD"
+    },
+    {
+     "label": "Backlight",
+     "value": "Direct LED"
+    },
+    {
+     "label": "Smart platform",
+     "value": "Fire TV"
+    },
+    {
+     "label": "Remote",
+     "value": "Alexa Voice Remote"
+    }
+   ],
+   "description": "The Insignia QF is the cost-conscious route to a 75 inch QLED. It combines quantum dot color with a direct LED backlight, which gives more even brightness than an edge-lit panel, and it uses Fire TV with an Alexa voice remote.\n\nIt lacks Mini LED zones, so contrast and black level trail the Samsung and Hisense sets. For a basement media room, a family room or a rental where the size matters more than the finish, that tradeoff makes sense.\n\nPlan on a soundbar, since built-in speakers are modest at this scale, and use a rated mount. The set arrives in a very large box, so confirm that it fits your stairs and doorways.",
+   "bestFor": "Large rooms where size matters more than premium contrast.",
+   "pros": [
+    "Quantum dot color at a lower price tier",
+    "Direct LED backlight gives even brightness",
+    "Fire TV with Alexa remote",
+    "Large screen for the money"
+   ],
+   "cons": [
+    "No Mini LED zones, so blacks are weaker",
+    "Modest built-in sound",
+    "Basic motion handling"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0DWBMW3LD?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41KwgjIEAOL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Seating distance",
+   "explanation": "A 75 inch screen is about 65 inches wide and 37 inches tall. For 4K, a seat 8 to 11 feet away gives a cinematic view without visible pixels. Closer than 7 feet is tiring to watch, and beyond 13 feet you lose the point of the size. Measure from the sofa to the wall before ordering."
+  },
+  {
+   "criterion": "Weight and wall strength",
+   "explanation": "Sets at this size typically weigh in the range of 80 to 100 pounds and the panel is wide, so a stud-mounted bracket rated well above the weight is necessary. Drywall anchors alone are a common and dangerous mistake. If you stand it on furniture, check that the console is rated for the load and wider than the stand span of the Samsung M80H or Roku Plus."
+  },
+  {
+   "criterion": "Glare and brightness",
+   "explanation": "A big panel catches more window light than a small one. The Sony BRAVIA 3 II uses an anti-glare screen, the Samsung M80H and QN70H lean on Mini LED brightness, and the Insignia QF relies on direct LED. If the room has west windows, glare control should outrank color volume."
+  },
+  {
+   "criterion": "Refresh rate and motion",
+   "explanation": "Native 144 Hz, as on the Hisense E7, helps with console games and fast sports. The Samsung M80H uses Motion Xcelerator at 144 Hz. Sets without a high refresh rate, such as the Insignia QF and the Roku Plus, are fine for streaming but less ideal for competitive play."
+  },
+  {
+   "criterion": "Smart platform",
+   "explanation": "Tizen on the Samsungs, Google TV on the Sony, and Fire TV on the Hisense and Insignia, with Roku on the Plus, all handle major apps. The real differences are menu speed and ad density. Households with an Alexa setup lean to Fire TV, and Android users to Google TV."
+  },
+  {
+   "criterion": "Delivery and setup",
+   "explanation": "A 75 inch television ships in a box over 6 feet long, and two people are needed to carry it. Confirm door width, stair turns and vehicle size for pickup. Many buyers also forget the cost of a good mount and a soundbar, which are part of the true purchase."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Mini LED",
+   "meaning": "Mini LED uses many small backlights in zones for stronger contrast and brightness than a standard LED panel.",
+   "watchFor": "The Samsung M80H, QN70H, Hisense E7 and Roku Plus use Mini LED, while the Sony and Insignia QF do not."
+  },
+  {
+   "spec": "Anti-glare screen",
+   "meaning": "This is a coating or layer that scatters reflected light so windows and lamps show less in the screen.",
+   "watchFor": "The Sony BRAVIA 3 II highlights this feature."
+  },
+  {
+   "spec": "Native 144 Hz",
+   "meaning": "A native panel refreshes 144 times per second, helping fast motion and gaming, unlike processed motion figures.",
+   "watchFor": "The Hisense E7 lists native 144 Hz, and the Samsung M80H uses 144 Hz Motion Xcelerator."
+  },
+  {
+   "spec": "Quantum dots",
+   "meaning": "A quantum dot layer widens color range and helps keep saturation in bright scenes.",
+   "watchFor": "The Samsung QN70H, Roku Plus and Insignia QF carry quantum dot color."
+  },
+  {
+   "spec": "Dolby Vision",
+   "meaning": "Dolby Vision is a dynamic HDR format that adjusts scene by scene, supported by the TV and the source.",
+   "watchFor": "The Roku Plus and Hisense E7 list Dolby Vision."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Backlight and contrast",
+   "description": "We compared Mini LED sets like the Samsung M80H and Hisense E7 with the direct LED Insignia QF and the anti-glare Sony. Contrast and black level carry the most weight in a dim room. We read spec sheets and avoided unmeasured claims."
+  },
+  {
+   "title": "Room and glare handling",
+   "description": "We judged how each screen is designed for bright rooms, using the Sony's anti-glare treatment as the benchmark. Large windows change the ranking, and the Insignia QF falls back in that case. Seating distance rules were included."
+  },
+  {
+   "title": "Gaming and motion",
+   "description": "We read refresh rate specs, noting native 144 Hz on the Hisense E7 and the 144 Hz Motion Xcelerator on the Samsung M80H. The Roku Plus and Insignia QF were treated as streaming-first. We did not report latency."
+  },
+  {
+   "title": "Smart platform and usability",
+   "description": "We looked at Tizen, Google TV, Fire TV and Roku for menu speed and ad load. The Roku Plus earned credit for simplicity, and Samsung for polish. Voice assistants differ across the lineup."
+  },
+  {
+   "title": "Weight, mounting and owner feedback",
+   "description": "We considered the heft and width at 75 inches, plus recurring owner themes such as stand placement and unboxing. These shaped the mounting advice. No rating numbers are used."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Room Type",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Open living room with sports and games",
+      "Samsung 75 inch M80H",
+      "Mini LED and 144 Hz motion"
+     ],
+     [
+      "Many windows and reflections",
+      "Sony 75 inch BRAVIA 3 II",
+      "Anti-glare screen treatment"
+     ],
+     [
+      "Color-focused streaming household",
+      "Samsung 75 inch QN70H",
+      "Quantum Mini LED color volume"
+     ],
+     [
+      "Console gaming on a moderate tier",
+      "Hisense 75 inch E7",
+      "Native 144 Hz Mini-LED"
+     ],
+     [
+      "Simplest interface for a big room",
+      "Roku 75 inch Plus",
+      "Clean Roku home screen"
+     ],
+     [
+      "Basement or rental",
+      "Insignia 75 inch QF",
+      "Size at the lowest tier"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest tier",
+      "Insignia 75 inch QF",
+      "QLED color and direct LED"
+     ],
+     [
+      "Middle tier",
+      "Roku 75 inch Plus",
+      "Mini-LED and simple interface"
+     ],
+     [
+      "Middle tier gaming",
+      "Hisense 75 inch E7",
+      "Native 144 Hz and Dolby Atmos"
+     ],
+     [
+      "Upper tier",
+      "Samsung 75 inch QN70H",
+      "Color volume and AI upscaling"
+     ],
+     [
+      "Top tier",
+      "Samsung 75 inch M80H",
+      "Best overall balance"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Mini LED vs Anti-Glare LED",
+   "cards": [
+    {
+     "label": "Mini LED",
+     "text": "The Samsung M80H, QN70H and Hisense E7 use zoned backlights to push brightness and contrast, which suits a room where you control the light. They can show some blooming around bright objects."
+    },
+    {
+     "label": "Anti-glare LED",
+     "text": "The Sony BRAVIA 3 II sacrifices some contrast for a screen that handles reflections, which suits a room with large windows. Picture processing is its strength."
+    }
+   ],
+   "note": "Pick Mini LED for dim or controlled rooms, and anti-glare for bright, reflective rooms."
+  },
+  {
+   "subheading": "Mounting Choice",
+   "table": {
+    "headers": [
+     "Preference",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Wall mount on studs",
+      "Samsung 75 inch M80H",
+      "Even weight and wide VESA pattern"
+     ],
+     [
+      "Console stand",
+      "Roku 75 inch Plus",
+      "Check stand span before placing"
+     ],
+     [
+      "Rental where holes are limited",
+      "Insignia 75 inch QF",
+      "Lower cost if mount is skipped"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Sports Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Look for a high native refresh rate and good motion processing, since fast play shows blur on slower panels. Brightness matters for daytime games, and a wide viewing angle helps with a full sofa."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Hisense E7 and Samsung M80H lead because of their 144 Hz specs, with the Sony BRAVIA 3 II as the motion processing option for a bright room."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "Spend more on the Samsung M80H if you game and watch films in the same room, or on the Sony if reflections are a constant annoyance."
+    },
+    {
+     "label": "Save if",
+     "text": "Save with the Insignia QF or Roku Plus if the room is secondary or simplicity matters more than peak contrast."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Dust the screen and vents",
+   "interval": "Monthly",
+   "why": "Dry microfiber only, since liquids can seep in. A wide screen collects more dust."
+  },
+  {
+   "task": "Check mount bolts",
+   "interval": "Every 6 months",
+   "why": "A heavy panel loads the bracket constantly. Verify the bolts and level."
+  },
+  {
+   "task": "Update firmware",
+   "interval": "Quarterly",
+   "why": "Updates refine picture modes and fix bugs on all smart platforms."
+  },
+  {
+   "task": "Reseat HDMI cables",
+   "interval": "Yearly",
+   "why": "Heavy panels can pull on cables over time. A loose plug causes dropouts."
+  },
+  {
+   "task": "Inspect the stand feet",
+   "interval": "Yearly",
+   "why": "Wide feet on furniture can shift. Confirm the set sits level and secure."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How far should I sit from a 75 inch TV?",
+   "a": "About 8 to 11 feet suits most 4K sets. Closer than 7 feet is fatiguing, and farther than 13 feet loses the benefit of the size."
+  },
+  {
+   "q": "Do I need a stud mount?",
+   "a": "Yes. These sets are heavy, so use studs and a bracket rated well above the weight. Drywall anchors alone are unsafe."
+  },
+  {
+   "q": "Is Mini LED worth the extra cost?",
+   "a": "In a dim or controlled room, yes, because contrast and highlights improve over standard LED. In a bright room, anti-glare may matter more."
+  },
+  {
+   "q": "Which set is best for gaming?",
+   "a": "The Hisense E7 and Samsung M80H both support 144 Hz motion, and either suits console play."
+  },
+  {
+   "q": "Is a 75 inch TV too big for a medium living room?",
+   "a": "It depends on seat distance rather than floor area. If the sofa sits 8 feet or more from the wall, a screen about 65 inches wide fits comfortably and 4K resolution keeps detail clean. In a narrow room where you sit 6 feet away, a 65 inch set such as a Samsung or Hisense model is the more comfortable choice, and you will avoid constantly turning your head to follow the action."
+  },
+  {
+   "q": "Does a bigger screen show compression more?",
+   "a": "Yes. Low bitrate streams and older broadcast channels reveal softness and banding more at 75 inches than on a smaller panel. The Samsung QN70H and Sony BRAVIA 3 II lean on upscaling processors to hide it, but a good connection and a high quality source still matter most."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/4126GEzR2FL._SL500_.jpg"
+}

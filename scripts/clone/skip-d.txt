@@ -1,0 +1,3 @@
+best-grandfather-clocks-under-250: no floor-standing clock is underCap (all under-cap items are wall or mantel clocks)
+best-decorative-plates-under-50: underCap items are disposable plates and charger plates, no real decorative wall plates
+best-ethanol-fireplaces-under-250: underCap items are only fuel, gel cans and ceramic logs, no actual ethanol fireplaces or burners under the cap

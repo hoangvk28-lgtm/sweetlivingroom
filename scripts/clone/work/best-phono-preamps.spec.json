@@ -1,0 +1,595 @@
+{
+ "guideSlug": "best-phono-preamps",
+ "categorySlug": "electronics",
+ "mainKeyword": "phono preamps",
+ "guideTitle": "Best Phono Preamps (2026)",
+ "metaTitle": "Best Phono Preamps for Turntables (2026)",
+ "metaDescription": "Six phono preamps compared for MM and MC cartridges, gain settings, noise, tube warmth and extras like tone controls and digital correction.",
+ "lastUpdated": "2026-12-08",
+ "readTime": "13 min",
+ "expertTake": "The Fosi Audio Box X5 is the best pick for most turntable owners because it handles both MM and MC cartridges with four gain settings in a small box. The iFi Zen Phono 3 is the quiet, premium choice, and the Fluance PA10 is the clean, simple answer for a basic MM turntable. Skip a separate preamp if your turntable already has a switchable built-in stage and your amplifier accepts a phono input.",
+ "introParagraphs": [
+  "A phono preamp does two jobs that a turntable cannot do alone: it lifts the tiny signal from the cartridge to a level an amplifier can use, and it reverses the equalization applied when records are cut. Skip it, or choose the wrong one, and records sound thin, noisy or buzzy even on a good deck. Many modern amplifiers and some turntables already include one, which makes the shopping question more confusing than it should be.",
+  "The choices come down to cartridge type, gain, noise and what extras you want. This guide compares six preamps that range from a compact tube-flavored unit to an app-controlled digital design, with advice on matching each to a cartridge, a system and a budget."
+ ],
+ "products": [
+  {
+   "id": "B0DLVZF5Y7",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "Fosi Audio Box X5 phono preamp for MM and MC cartridges, 4 gain settings",
+   "specs": [
+    "MM and MC",
+    "4 gain levels",
+    "38 to 66 dB",
+    "Precision caps"
+   ],
+   "specList": [
+    {
+     "label": "Cartridge types",
+     "value": "MM and MC"
+    },
+    {
+     "label": "Gain settings",
+     "value": "38, 48, 56, 66 dB"
+    },
+    {
+     "label": "Circuit parts",
+     "value": "2 percent polyester film capacitors"
+    },
+    {
+     "label": "Size",
+     "value": "Mini desktop box"
+    },
+    {
+     "label": "Use",
+     "value": "Home audio turntable preamp"
+    }
+   ],
+   "description": "The Box X5 earns the top slot because it solves the cartridge-matching problem in a small, affordable box. It supports both moving magnet and moving coil cartridges and offers four gain steps from 38 to 66 dB, so a standard MM cartridge and a low-output MC cartridge can both be set up correctly. Fosi also lists precision polyester film capacitors and other quality parts in the RIAA circuit, which is where noise and accuracy are decided.\n\nThe tradeoff is that it is a basic box without tone controls, a headphone amplifier or digital features. Against the Douk T14-EQ, which adds bass and treble knobs and a headphone output, the X5 is the purer signal path. Compared with the iFi Zen Phono 3 it is less quiet, and its gain jumps are fixed, so a very low-output MC cartridge may sit between steps.\n\nIn use, connect the turntable to the input, ground the turntable wire to the ground post, and set gain to match the cartridge: 38 or 48 dB for MM, 56 or 66 dB for MC. If you hear hum, check the ground wire and keep the preamp away from power adapters. It draws little power, so a quiet shelf spot is fine. For a living room rack it is small enough to sit beside the turntable, and the short interconnect run it allows is itself a quiet benefit, since long cables between a deck and a preamp pick up hum. If you later swap to a low-output MC cartridge, the 56 and 66 dB steps mean you will not need to buy a second box.",
+   "bestFor": "Turntable owners who may upgrade from MM to MC cartridges.",
+   "pros": [
+    "Supports both MM and MC cartridges",
+    "Four gain settings from 38 to 66 dB",
+    "Quality capacitors in the RIAA stage",
+    "Compact desktop size"
+   ],
+   "cons": [
+    "No tone controls or headphone output",
+    "Fixed gain steps",
+    "Less quiet than premium designs"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0DLVZF5Y7?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31x3B93u3dL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FZXWSPXC",
+   "rank": 2,
+   "badge": "Best Low Noise",
+   "name": "iFi Zen Phono 3 Black Stealth phono preamp, MM and MC gain settings",
+   "specs": [
+    "Low noise",
+    "MM and MC",
+    "Selectable gain",
+    "Black Stealth"
+   ],
+   "specList": [
+    {
+     "label": "Cartridge types",
+     "value": "MM and MC"
+    },
+    {
+     "label": "Gain",
+     "value": "Selectable for each type"
+    },
+    {
+     "label": "Noise",
+     "value": "Ultra low noise design"
+    },
+    {
+     "label": "Edition",
+     "value": "Black Stealth with upgraded circuitry"
+    },
+    {
+     "label": "Finish",
+     "value": "Matte black"
+    }
+   ],
+   "description": "The Zen Phono 3 is the quiet option. iFi designs it to reduce hiss and hum, and the Black Stealth edition carries upgraded circuitry and a matte black finish. Selectable gain settings serve both moving magnet and moving coil cartridges, which makes it flexible for a system that may change.\n\nIts cost is price, since it sits in the premium tier of this guide, and the benefit shows mainly with a quiet record, a revealing amplifier and a decent cartridge. On a basic turntable feeding small speakers, the extra refinement is hard to hear.\n\nThe finish suits a living room rack. Use short, shielded interconnects and keep the box away from the power supply. Compared with the Fosi X5, it is the pick when the system is already good and noise is the remaining flaw. Because the signal path is short and the circuitry is tuned for quiet, owners with a sensitive amplifier and efficient speakers are the ones who notice the lower noise floor, especially between tracks and in the run-out groove. Budget a good pair of interconnects to go with it, otherwise you waste part of the premium.",
+   "bestFor": "Quiet, revealing systems with a good turntable and amplifier.",
+   "pros": [
+    "Ultra low noise design",
+    "Selectable gain for MM and MC",
+    "Black Stealth upgraded circuitry",
+    "Premium finish"
+   ],
+   "cons": [
+    "Higher price tier",
+    "Benefits small on basic systems",
+    "Few extras beyond core function"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0FZXWSPXC?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31-6x8zAGRL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CTYPHKX8",
+   "rank": 3,
+   "badge": "Best Digital Control",
+   "name": "Waxwing phono DSP preamp from Parks Audio with app control and optical out",
+   "specs": [
+    "DSP",
+    "App control",
+    "Optical out",
+    "MM, MI, MC"
+   ],
+   "specList": [
+    {
+     "label": "Cartridge types",
+     "value": "MM, MI and MC down to 0.2 mV"
+    },
+    {
+     "label": "Processing",
+     "value": "Digital signal processing"
+    },
+    {
+     "label": "Control",
+     "value": "Full app control"
+    },
+    {
+     "label": "Output",
+     "value": "Optical out"
+    },
+    {
+     "label": "Features",
+     "value": "Magic, Air and Gain controls"
+    }
+   ],
+   "description": "The Waxwing treats a phono preamp as a digital tool. It uses DSP, offers full app control and an optical output, and its Gain setting works with MM, MI and MC cartridges down to 0.2 mV. A feature called Magic gently reduces pops and clicks, and Air tunes the high frequencies so you avoid complicated loading calculations.\n\nThe tradeoff is philosophy: if you want a purely analog path, the digital processing and optical output are a departure, and the app is another thing to manage. It also sits at the top of the price tier here.\n\nIt suits a listener with a collection of worn records and a streamer or digital input chain. Compared with the iFi Zen Phono 3, it offers more tools and less purity. Setup is app first: you pick the cartridge type, set gain, and then use Magic and Air in small steps while a favorite record plays. Keep notes on the settings that suit each cartridge, since the box will not do the listening for you, and leave Magic off for pristine records where it has little to fix.",
+   "bestFor": "Collections of used records and digital audio chains.",
+   "pros": [
+    "Reduces pops and clicks with Magic",
+    "Handles MM, MI and MC cartridges",
+    "Optical output for digital chains",
+    "App control"
+   ],
+   "cons": [
+    "Digital processing is not purist",
+    "Highest price tier",
+    "Needs an app for setup"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0CTYPHKX8?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31bj8NJNj+L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FP2ZX7SN",
+   "rank": 4,
+   "badge": "Best with Extras",
+   "name": "Douk Audio T14-EQ phono preamp with MM and MC modes, tone controls, headphone out",
+   "specs": [
+    "MM and MC",
+    "Tone control",
+    "Headphone out",
+    "USB 5V power"
+   ],
+   "specList": [
+    {
+     "label": "Cartridge types",
+     "value": "MM and MC switchable"
+    },
+    {
+     "label": "Tone control",
+     "value": "Bass and treble, plus or minus 5 dB"
+    },
+    {
+     "label": "Outputs",
+     "value": "RCA and headphone"
+    },
+    {
+     "label": "Power",
+     "value": "USB 5V"
+    },
+    {
+     "label": "EQ",
+     "value": "RIAA"
+    }
+   ],
+   "description": "The T14-EQ is the practical all-in-one. It switches between MM and MC modes, offers separate bass and treble knobs with a range of plus or minus 5 dB, and includes a headphone output as well as stereo RCA outputs. It runs from a USB 5V supply, which is easy to find.\n\nIts tradeoff is noise and purity, because a USB power source can add noise and tone controls color the sound. It suits a desk setup with powered speakers more than a hi-fi rack.\n\nUse a clean USB power adapter and avoid a computer port. The tone knobs are handy for dull records, and you can leave them flat for the purest sound. The compact box has room for little more than the knobs and jacks, so it is best placed on a desk within reach. Treat the tone controls as a rescue tool for dull pressings and keep them at center for most listening, which also keeps the signal path as clean as the circuit allows.",
+   "bestFor": "Desk setups with powered speakers and headphones.",
+   "pros": [
+    "MM and MC switching",
+    "Bass and treble knobs",
+    "Headphone output",
+    "USB 5V power"
+   ],
+   "cons": [
+    "USB power can add noise",
+    "Tone controls color the sound",
+    "Small box with basic build"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0FP2ZX7SN?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41M3ZGRYThL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B07XNTHHBP",
+   "rank": 5,
+   "badge": "Best Tube Flavor",
+   "name": "Fosi Audio Box X2 tube phono preamp for MM turntables, 3 gain modes",
+   "specs": [
+    "Tube stage",
+    "MM only",
+    "39, 42, 45 dB",
+    "3.5 mm AUX in"
+   ],
+   "specList": [
+    {
+     "label": "Cartridge type",
+     "value": "MM"
+    },
+    {
+     "label": "Gain modes",
+     "value": "39, 42 or 45 dB"
+    },
+    {
+     "label": "Design",
+     "value": "Tube preamplifier"
+    },
+    {
+     "label": "Extra input",
+     "value": "3.5 mm AUX"
+    },
+    {
+     "label": "Noise",
+     "value": "Removes low frequency noise"
+    }
+   ],
+   "description": "The Box X2 brings a tube stage in a desktop box, with three gain modes at 39, 42 and 45 dB for moving magnet cartridges. It also accepts a 3.5 mm AUX input, so a phone can feed the same box, and it filters low-frequency noise from the turntable.\n\nIt does not support moving coil cartridges, so it is the pick only for MM users. Tube sound is a matter of taste, and tubes age and add warmth along with some noise.\n\nPlace it with airflow around the tube and avoid bumping it while playing. Compared with the Fosi X5, it trades flexibility for flavor. Tubes warm up in a minute or two, so give the box time before judging the sound, and keep it away from curtains or stacked gear so the tube can shed heat. Replacement tubes are inexpensive compared with the box, but expect the sound to shift slightly as a tube ages over a few years.",
+   "bestFor": "MM turntable owners who like a warm tube sound.",
+   "pros": [
+    "Tube stage for a warm sound",
+    "Three gain modes",
+    "AUX input for a phone",
+    "Compact"
+   ],
+   "cons": [
+    "MM only",
+    "Tubes age and add noise",
+    "Less accurate than solid state"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B07XNTHHBP?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31CdzJOxv6L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B07NGNZZQ6",
+   "rank": 6,
+   "badge": "Best Simple MM",
+   "name": "Fluance PA10 high fidelity phono preamp for MM turntables",
+   "specs": [
+    "MM only",
+    "RIAA EQ",
+    "Channel separation",
+    "Low noise supply"
+   ],
+   "specList": [
+    {
+     "label": "Cartridge type",
+     "value": "MM"
+    },
+    {
+     "label": "Equalization",
+     "value": "RIAA"
+    },
+    {
+     "label": "Circuit",
+     "value": "Separate left and right op amps"
+    },
+    {
+     "label": "Power",
+     "value": "Low noise supply"
+    },
+    {
+     "label": "Use",
+     "value": "Vinyl record players"
+    }
+   ],
+   "description": "The PA10 is a simple, clean MM preamp with RIAA equalization, separate op amps for each channel and a low-noise power supply. It has no extras and no MC mode, which keeps the signal path short.\n\nThe limit is flexibility. If you upgrade to a moving coil cartridge, you will need another box. For a basic MM deck feeding a stereo, it does the job.\n\nPlace it on a stable shelf and ground the turntable. This is the preamp for the listener who wants to forget about it: connect the deck, ground it, plug the output into an aux or line input and play. If you later add a moving coil cartridge, plan to replace it, since it has no MC mode and nothing to adjust.",
+   "bestFor": "A basic MM turntable and a plain stereo.",
+   "pros": [
+    "Clean RIAA stage",
+    "Separate channel op amps",
+    "Low noise supply",
+    "No fuss"
+   ],
+   "cons": [
+    "MM only",
+    "No extras",
+    "Basic finish"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B07NGNZZQ6?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31i0GpgkwrL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Match MM or MC",
+   "explanation": "A moving magnet cartridge outputs a few millivolts, while a moving coil cartridge outputs far less and needs more gain. The Fosi X5, iFi Zen Phono 3, Waxwing and Douk T14-EQ support MC, and the Fosi X2 and Fluance PA10 are MM only. Check your cartridge spec before buying. Check the cartridge manual for its output in millivolts, and if the number is below roughly 1 mV, treat it as moving coil even if the listing is vague."
+  },
+  {
+   "criterion": "Gain settings",
+   "explanation": "Gain should fit the cartridge output. The Fosi X5 offers 38, 48, 56 and 66 dB, and the X2 offers 39, 42 and 45 dB. Too little gain sounds quiet and noisy, and too much can distort. A mismatch is the most common phono problem: too little gain makes records sound dull and too much makes the amplifier clip on loud passages, so set gain to the lowest value that gives normal listening volume."
+  },
+  {
+   "criterion": "Noise and grounding",
+   "explanation": "Hum often comes from a loose ground wire rather than the preamp. Connect the turntable ground to the preamp ground post and keep it away from power adapters and routers."
+  },
+  {
+   "criterion": "Built in vs separate",
+   "explanation": "Many amplifiers have a phono input, and some turntables have a switchable stage. A separate box helps when yours are weak or missing. Check your equipment first. If your amplifier says phono on one input, test the record through it first and only buy a separate box if you hear hiss or a thin tone."
+  },
+  {
+   "criterion": "Extras you need",
+   "explanation": "Tone controls, headphone outputs and digital features add convenience but color the sound. The Douk T14-EQ offers all three, and the Waxwing offers digital correction."
+  },
+  {
+   "criterion": "Power and placement",
+   "explanation": "A USB 5V supply, as on the Douk, is convenient but can add noise. Place the box away from transformers and use short shielded cables. Keep the preamp at least a foot from power adapters and wall warts, because a transformer's magnetic field is a common cause of low hum that owners blame on the preamp."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "MM vs MC",
+   "meaning": "Moving magnet cartridges have higher output, while moving coil cartridges have lower output and need more gain.",
+   "watchFor": "The Fosi X2 and Fluance PA10 are MM only."
+  },
+  {
+   "spec": "RIAA equalization",
+   "meaning": "RIAA is the standard curve that restores bass and treble balance lost in record cutting.",
+   "watchFor": "All six apply it."
+  },
+  {
+   "spec": "Gain in dB",
+   "meaning": "Gain raises the signal level. MM usually needs about 35 to 45 dB and MC 55 to 65 dB.",
+   "watchFor": "The Fosi X5 spans 38 to 66 dB."
+  },
+  {
+   "spec": "DSP",
+   "meaning": "Digital signal processing alters the signal digitally, which can remove clicks but adds conversion.",
+   "watchFor": "The Waxwing uses it."
+  },
+  {
+   "spec": "Tube stage",
+   "meaning": "A vacuum tube adds even harmonic warmth and some noise.",
+   "watchFor": "The Fosi X2 uses a tube design."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Cartridge support and gain",
+   "description": "We compared MM and MC support and gain ranges, from the Fosi X5's four settings to the MM-only PA10. Matching the cartridge output was the main factor. We placed extra weight on gain matching because it determines the whole listening experience."
+  },
+  {
+   "title": "Noise and circuit design",
+   "description": "We read circuit claims such as the iFi's low-noise design and the Fosi X5's capacitors. We did not quote measurements. The iFi was credited for its noise focus, and the budget Fluance for staying out of the way."
+  },
+  {
+   "title": "Features and control",
+   "description": "We weighed tone controls, headphone outputs, app control and optical outputs across the lineup. Extras were judged on whether they help without altering the signal when switched off."
+  },
+  {
+   "title": "Setup and placement",
+   "description": "We considered power, grounding and size for a real rack or desk. Placement notes drew on how each box handles hum from nearby power supplies."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We reviewed themes about hum and gain, without quoting ratings. The recurring complaints we saw were hum, wrong gain and unclear instructions, so we favored boxes with clear controls."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Cartridge",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Standard MM cartridge",
+      "Fluance PA10",
+      "Simple RIAA stage"
+     ],
+     [
+      "MM with tube warmth",
+      "Fosi Audio Box X2",
+      "Tube stage and 3 gains"
+     ],
+     [
+      "MM now, MC later",
+      "Fosi Audio Box X5",
+      "38 to 66 dB gain"
+     ],
+     [
+      "Low output MC",
+      "iFi Zen Phono 3",
+      "Low noise with MC gain"
+     ],
+     [
+      "Mixed collection of worn records",
+      "Waxwing",
+      "Click reduction and DSP"
+     ],
+     [
+      "Desk with headphones",
+      "Douk T14-EQ",
+      "Tone controls and headphone out"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest tier",
+      "Fluance PA10",
+      "Simple and clean"
+     ],
+     [
+      "Low tier",
+      "Douk T14-EQ",
+      "Extras at a low level"
+     ],
+     [
+      "Middle tier",
+      "Fosi X2 and X5",
+      "Tube flavor or flexible gain"
+     ],
+     [
+      "Upper tier",
+      "iFi Zen Phono 3",
+      "Low noise"
+     ],
+     [
+      "Top tier",
+      "Waxwing",
+      "Digital tools"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Solid State vs Tube",
+   "cards": [
+    {
+     "label": "Solid state",
+     "text": "The Fosi X5, iFi and Fluance PA10 aim for accurate sound with low noise."
+    },
+    {
+     "label": "Tube",
+     "text": "The Fosi X2 adds warmth through a tube, with some noise and aging."
+    }
+   ],
+   "note": "Pick solid state for accuracy and tube for flavor."
+  },
+  {
+   "subheading": "Extras",
+   "table": {
+    "headers": [
+     "Preference",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Tone controls",
+      "Douk T14-EQ",
+      "Bass and treble knobs"
+     ],
+     [
+      "Optical output",
+      "Waxwing",
+      "Digital out"
+     ],
+     [
+      "Phone input",
+      "Fosi X2",
+      "3.5 mm AUX"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For a First Turntable Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Look for MM support, a clear manual and a ground post. Avoid paying for features you will not use."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Fluance PA10 or Fosi X5 suit most beginners."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "Spend more on the iFi if noise is your remaining flaw."
+    },
+    {
+     "label": "Save if",
+     "text": "Save with the Fluance if your deck is basic."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Check ground wire",
+   "interval": "Every 6 months",
+   "why": "A loose ground causes hum. Wipe the ground connection with a dry cloth and tighten the screw until snug, not hard."
+  },
+  {
+   "task": "Dust the unit",
+   "interval": "Quarterly",
+   "why": "Dust traps heat. Keep vents clear and never stack equipment on top."
+  },
+  {
+   "task": "Reseat RCA cables",
+   "interval": "Yearly",
+   "why": "Oxidized contacts add noise. Unplug and reseat each connector once a year to clear oxidation."
+  },
+  {
+   "task": "Replace tubes",
+   "interval": "As needed",
+   "why": "Tubes on the Fosi X2 age. Swap in a matched pair if the sound turns thin or noisy."
+  },
+  {
+   "task": "Update the app",
+   "interval": "Quarterly",
+   "why": "Waxwing improvements arrive by app. Check that the app and firmware are current before each long listening session."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need a phono preamp?",
+   "a": "Yes unless your turntable or amplifier has one built in. Many modern receivers and some turntables include a stage, so check your manual before spending anything, and switch the turntable's built in stage off if you add a separate box, otherwise the signal is boosted twice and sounds harsh."
+  },
+  {
+   "q": "MM or MC?",
+   "a": "Check your cartridge. Most basic decks are MM. Moving coil cartridges are common on better decks, and a mismatch is the usual reason a record sounds either faint or distorted. Look up the exact model number to confirm."
+  },
+  {
+   "q": "Why is there hum?",
+   "a": "Usually a loose ground wire. If the hum disappears when you touch the ground post or the turntable chassis, the ground wire is the culprit. Re-tighten it and route the signal cables away from power cords."
+  },
+  {
+   "q": "Does tube sound better?",
+   "a": "It sounds warmer, not necessarily more accurate. A tube adds a bit of warmth and a softer top end, which many listeners like on bright pressings, but it will not fix a worn stylus or a dirty record."
+  },
+  {
+   "q": "How much gain?",
+   "a": "About 38 to 45 dB for MM and 56 to 66 dB for MC. If you are unsure, start at the lowest gain that fits your cartridge type and raise it one step if records sound quiet next to your streaming source."
+  },
+  {
+   "q": "Can I use a USB supply?",
+   "a": "Yes for the Douk, but keep it clean. A computer port is the noisiest option, so use a small phone charger or a linear USB supply to keep the background quiet."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/31x3B93u3dL._SL500_.jpg"
+}

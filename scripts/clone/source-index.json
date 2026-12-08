@@ -10298,7 +10298,7 @@
   "slug": "best-boho-sofas-under-400",
   "category": "sofas-seating",
   "mainKeyword": "boho sofas under 400",
-  "status": "inprogress",
+  "status": "done",
   "title": "",
   "asins": []
  },
@@ -10314,7 +10314,7 @@
   "slug": "best-cane-accent-chairs-under-250",
   "category": "sofas-seating",
   "mainKeyword": "cane accent chairs under 250",
-  "status": "inprogress",
+  "status": "done",
   "title": "",
   "asins": []
  },
@@ -10322,7 +10322,7 @@
   "slug": "best-chairs-for-elderly-under-150",
   "category": "sofas-seating",
   "mainKeyword": "chairs for elderly under 150",
-  "status": "inprogress",
+  "status": "skip",
   "title": "",
   "asins": []
  },
@@ -10330,7 +10330,7 @@
   "slug": "best-chairs-for-elderly-under-250",
   "category": "sofas-seating",
   "mainKeyword": "chairs for elderly under 250",
-  "status": "inprogress",
+  "status": "skip",
   "title": "",
   "asins": []
  },
@@ -10514,7 +10514,7 @@
   "slug": "best-high-seat-chairs-for-seniors-under-100",
   "category": "sofas-seating",
   "mainKeyword": "high seat chairs for seniors under 100",
-  "status": "inprogress",
+  "status": "skip",
   "title": "",
   "asins": []
  },
@@ -10554,7 +10554,7 @@
   "slug": "best-lawson-sofas-under-500",
   "category": "sofas-seating",
   "mainKeyword": "lawson sofas under 500",
-  "status": "inprogress",
+  "status": "done",
   "title": "",
   "asins": []
  },
@@ -10658,7 +10658,7 @@
   "slug": "best-pit-sectionals-under-1000",
   "category": "sofas-seating",
   "mainKeyword": "pit sectionals under 1000",
-  "status": "inprogress",
+  "status": "skip",
   "title": "",
   "asins": []
  },
@@ -10708,7 +10708,7 @@
   "mainKeyword": "reclining sofas under 600",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-reclining-sofas-under-1500",
@@ -11492,7 +11492,7 @@
   "mainKeyword": "storage trunks under 150",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-surge-protectors-under-20",
@@ -11564,7 +11564,7 @@
   "mainKeyword": "universal remotes under 20",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-universal-remotes-under-30",
@@ -11756,7 +11756,7 @@
   "mainKeyword": "soundbars for dialogue under 200",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-soundbars-for-dialogue-under-300",
@@ -11820,7 +11820,7 @@
   "mainKeyword": "tvs for gaming under 400",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-tvs-for-gaming-under-600",
@@ -14276,7 +14276,7 @@
   "mainKeyword": "couch cup holders",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-accent-benches",
@@ -14324,7 +14324,7 @@
   "mainKeyword": "kids armchairs",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-giant-bean-bags",
@@ -14420,7 +14420,7 @@
   "mainKeyword": "dvd storage",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-rolling-carts",
@@ -14548,7 +14548,7 @@
   "mainKeyword": "gold side tables",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gray-coffee-tables",
@@ -14596,7 +14596,7 @@
   "mainKeyword": "folding coffee tables",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-trunk-coffee-tables",
@@ -14676,7 +14676,7 @@
   "mainKeyword": "wood bookshelves",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-modern-bookshelves",
@@ -14692,7 +14692,7 @@
   "mainKeyword": "low bookshelves",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-horizontal-bookshelves",
@@ -14700,7 +14700,7 @@
   "mainKeyword": "horizontal bookshelves",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tree-bookshelves",
@@ -14708,7 +14708,7 @@
   "mainKeyword": "tree bookshelves",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-white-sideboards",
@@ -14748,7 +14748,7 @@
   "mainKeyword": "toy chests",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tv-floor-stands",
@@ -14772,7 +14772,7 @@
   "mainKeyword": "tabletop fireplaces",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-black-wall-sconces",
@@ -14796,7 +14796,7 @@
   "mainKeyword": "crystal wall sconces",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-black-floor-lamps",
@@ -14924,7 +14924,7 @@
   "mainKeyword": "mini chandeliers",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-black-ceiling-fans",
@@ -15020,7 +15020,7 @@
   "mainKeyword": "terracotta rugs",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gold-area-rugs",
@@ -15060,7 +15060,7 @@
   "mainKeyword": "faux fur rugs",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-washable-runner-rugs",
@@ -15092,7 +15092,7 @@
   "mainKeyword": "robot vacuum and mop combos",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-robot-vacuums-for-pet-hair",
@@ -15148,7 +15148,7 @@
   "mainKeyword": "waffle throw blankets",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-chenille-throw-blankets",
@@ -15156,7 +15156,7 @@
   "mainKeyword": "chenille throw blankets",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-velvet-throw-blankets",
@@ -15172,7 +15172,7 @@
   "mainKeyword": "blackout blinds",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mini-blinds",
@@ -15180,7 +15180,7 @@
   "mainKeyword": "mini blinds",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pleated-shades",
@@ -15188,7 +15188,7 @@
   "mainKeyword": "pleated shades",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-zebra-blinds",
@@ -15324,7 +15324,7 @@
   "mainKeyword": "hurricane candle holders",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-faux-books",
@@ -15412,7 +15412,7 @@
   "mainKeyword": "wall mirror sets",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-vintage-mirrors",
@@ -15444,7 +15444,7 @@
   "mainKeyword": "landscape wall art",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-floral-wall-art",
@@ -15516,7 +15516,7 @@
   "mainKeyword": "candle wick trimmers",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-32-inch-tvs",
@@ -15524,7 +15524,7 @@
   "mainKeyword": "32 inch tvs",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-43-inch-tvs",
@@ -15548,7 +15548,7 @@
   "mainKeyword": "65 inch tvs",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-75-inch-tvs",
@@ -15556,7 +15556,7 @@
   "mainKeyword": "75 inch tvs",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-4k-projectors",
@@ -15572,7 +15572,7 @@
   "mainKeyword": "phono preamps",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-stereo-amplifiers",
@@ -15596,7 +15596,7 @@
   "mainKeyword": "party speakers",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-hdmi-splitters",
@@ -15604,7 +15604,7 @@
   "mainKeyword": "hdmi splitters",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-smart-power-strips",
@@ -15612,7 +15612,7 @@
   "mainKeyword": "smart power strips",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mantel-tv-mounts",
@@ -15620,7 +15620,7 @@
   "mainKeyword": "mantel tv mounts",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-table-fans",
@@ -15652,7 +15652,7 @@
   "mainKeyword": "hepa air purifiers",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-smart-air-purifiers",
@@ -15700,7 +15700,7 @@
   "mainKeyword": "baseboard heaters",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-wall-heaters",
@@ -15708,7 +15708,7 @@
   "mainKeyword": "wall heaters",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-fireplace-blowers",
@@ -15740,7 +15740,7 @@
   "mainKeyword": "gray sofas",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-green-sofas",
@@ -15764,7 +15764,7 @@
   "mainKeyword": "white sofas",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pink-sofas",
@@ -15868,7 +15868,7 @@
   "mainKeyword": "velvet swivel chairs",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-storage-benches-for-entryway",
@@ -15900,7 +15900,7 @@
   "mainKeyword": "gold coffee table trays",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-black-bookshelves",
@@ -15980,7 +15980,7 @@
   "mainKeyword": "rattan console tables",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-white-coffee-table-sets",
@@ -15988,7 +15988,7 @@
   "mainKeyword": "white coffee table sets",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-black-storage-cabinets",
@@ -16012,7 +16012,7 @@
   "mainKeyword": "wood storage cabinets",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gray-table-lamps",
@@ -16044,7 +16044,7 @@
   "mainKeyword": "brass table lamps",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-rattan-floor-lamps",
@@ -16092,7 +16092,7 @@
   "mainKeyword": "gold ceiling fans",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-brass-wall-sconces",
@@ -16100,7 +16100,7 @@
   "mainKeyword": "brass wall sconces",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-wood-wall-sconces",
@@ -16196,7 +16196,7 @@
   "mainKeyword": "yellow curtains",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-orange-curtains",
@@ -16220,7 +16220,7 @@
   "mainKeyword": "burgundy curtains",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-brown-curtains",
@@ -16244,7 +16244,7 @@
   "mainKeyword": "gold vases",
   "title": "",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-black-vases",
@@ -16293,5 +16293,421 @@
   "title": "",
   "asins": [],
   "status": "inprogress"
+ },
+ {
+  "slug": "best-barrister-bookcases-under-1500",
+  "category": "storage-media",
+  "mainKeyword": "barrister bookcases under 1500",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-drum-chandeliers-under-250",
+  "category": "lighting",
+  "mainKeyword": "drum chandeliers under 250",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-pink-sofas-under-400",
+  "category": "sofas-seating",
+  "mainKeyword": "pink sofas under 400",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wall-mounted-cabinets-under-200",
+  "category": "storage-media",
+  "mainKeyword": "wall mounted cabinets under 200",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-white-sectionals-under-700",
+  "category": "sofas-seating",
+  "mainKeyword": "white sectionals under 700",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-black-sideboards-under-250",
+  "category": "storage-media",
+  "mainKeyword": "black sideboards under 250",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-decorative-plates-under-50",
+  "category": "decor-styling",
+  "mainKeyword": "decorative plates under 50",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-light-gray-rugs-under-100",
+  "category": "rugs-flooring",
+  "mainKeyword": "light gray rugs under 100",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-upright-vacuums-under-200",
+  "category": "rugs-flooring",
+  "mainKeyword": "upright vacuums under 200",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-buffet-cabinets-under-300",
+  "category": "storage-media",
+  "mainKeyword": "buffet cabinets under 300",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-striped-curtains-under-40",
+  "category": "decor-styling",
+  "mainKeyword": "striped curtains under 40",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-accent-benches-under-200",
+  "category": "sofas-seating",
+  "mainKeyword": "accent benches under 200",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-box-fans-under-75",
+  "category": "air-comfort",
+  "mainKeyword": "box fans under 75",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-brown-curtains-under-40",
+  "category": "decor-styling",
+  "mainKeyword": "brown curtains under 40",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-coastal-rugs-under-100",
+  "category": "rugs-flooring",
+  "mainKeyword": "coastal rugs under 100",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-entryway-cabinets-under-200",
+  "category": "storage-media",
+  "mainKeyword": "entryway cabinets under 200",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-green-sofas-under-600",
+  "category": "sofas-seating",
+  "mainKeyword": "green sofas under 600",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-kids-recliners-under-150",
+  "category": "sofas-seating",
+  "mainKeyword": "kids recliners under 150",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-rustic-tv-stands-under-250",
+  "category": "storage-media",
+  "mainKeyword": "rustic tv stands under 250",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-top-fill-humidifiers-under-75",
+  "category": "air-comfort",
+  "mainKeyword": "top fill humidifiers under 75",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-tub-chairs-under-100",
+  "category": "sofas-seating",
+  "mainKeyword": "tub chairs under 100",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-wood-tv-stands-under-250",
+  "category": "storage-media",
+  "mainKeyword": "wood tv stands under 250",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-accent-tables-under-50",
+  "category": "storage-media",
+  "mainKeyword": "accent tables under 50",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-black-ceiling-fans-under-75",
+  "category": "lighting",
+  "mainKeyword": "black ceiling fans under 75",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-black-chandeliers-under-75",
+  "category": "lighting",
+  "mainKeyword": "black chandeliers under 75",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-blue-curtains-under-40",
+  "category": "decor-styling",
+  "mainKeyword": "blue curtains under 40",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-candelabra-bulbs-under-20",
+  "category": "lighting",
+  "mainKeyword": "candelabra bulbs under 20",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-faux-books-under-30",
+  "category": "decor-styling",
+  "mainKeyword": "faux books under 30",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-glass-console-tables-under-250",
+  "category": "storage-media",
+  "mainKeyword": "glass console tables under 250",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-glass-pendant-lights-under-75",
+  "category": "lighting",
+  "mainKeyword": "glass pendant lights under 75",
+  "title": "",
+  "asins": [],
+  "status": "inprogress"
+ },
+ {
+  "slug": "best-glider-recliners-under-400",
+  "category": "sofas-seating",
+  "mainKeyword": "glider recliners under 400",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-grandfather-clocks-under-250",
+  "category": "decor-styling",
+  "mainKeyword": "grandfather clocks under 250",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-rolling-carts-under-75",
+  "category": "storage-media",
+  "mainKeyword": "rolling carts under 75",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-rust-colored-rugs-under-100",
+  "category": "rugs-flooring",
+  "mainKeyword": "rust colored rugs under 100",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ultrasonic-humidifiers-under-75",
+  "category": "air-comfort",
+  "mainKeyword": "ultrasonic humidifiers under 75",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-velvet-loveseats-under-400",
+  "category": "sofas-seating",
+  "mainKeyword": "velvet loveseats under 400",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-window-candles-under-40",
+  "category": "lighting",
+  "mainKeyword": "window candles under 40",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wood-side-tables-under-75",
+  "category": "storage-media",
+  "mainKeyword": "wood side tables under 75",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-55-inch-tvs-under-600",
+  "category": "electronics",
+  "mainKeyword": "55 inch tvs under 600",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-console-cabinets-under-300",
+  "category": "storage-media",
+  "mainKeyword": "console cabinets under 300",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-counter-stools-under-250",
+  "category": "sofas-seating",
+  "mainKeyword": "counter stools under 250",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-decorative-orbs-under-20",
+  "category": "decor-styling",
+  "mainKeyword": "decorative orbs under 20",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ethanol-fireplaces-under-250",
+  "category": "storage-media",
+  "mainKeyword": "ethanol fireplaces under 250",
+  "title": "",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-giant-bean-bags-under-100",
+  "category": "sofas-seating",
+  "mainKeyword": "giant bean bags under 100",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-map-wall-art-under-250",
+  "category": "decor-styling",
+  "mainKeyword": "map wall art under 250",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-odor-eliminators-under-25",
+  "category": "rugs-flooring",
+  "mainKeyword": "odor eliminators under 25",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-play-couches-under-150",
+  "category": "sofas-seating",
+  "mainKeyword": "play couches under 150",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-push-back-recliners-under-400",
+  "category": "sofas-seating",
+  "mainKeyword": "push back recliners under 400",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-robot-vacuums-for-pet-hair-under-400",
+  "category": "rugs-flooring",
+  "mainKeyword": "robot vacuums for pet hair under 400",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-three-way-bulbs-under-20",
+  "category": "lighting",
+  "mainKeyword": "three way bulbs under 20",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-tribal-rugs-under-100",
+  "category": "rugs-flooring",
+  "mainKeyword": "tribal rugs under 100",
+  "title": "",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wood-wall-sconces-under-75",
+  "category": "lighting",
+  "mainKeyword": "wood wall sconces under 75",
+  "title": "",
+  "asins": [],
+  "status": "done"
  }
 ]

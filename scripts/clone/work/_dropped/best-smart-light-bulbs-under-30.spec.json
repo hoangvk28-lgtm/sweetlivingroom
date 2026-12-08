@@ -1,0 +1,579 @@
+{
+ "guideSlug": "best-smart-light-bulbs-under-30",
+ "categorySlug": "lighting",
+ "mainKeyword": "smart light bulbs under 30",
+ "guideTitle": "Best Smart Light Bulbs Under $30 (2026)",
+ "metaTitle": "Best Smart Light Bulbs Under $30 (2026 Picks)",
+ "metaDescription": "Six smart light bulbs under $30 compared on protocol, brightness, colour range and ecosystem support, with honest notes on Wi-Fi, Matter and dimmers.",
+ "lastUpdated": "2026-11-29",
+ "readTime": "14 min",
+ "heroImage": "https://m.media-amazon.com/images/I/41834ofcCWL._SL500_.jpg",
+ "expertTake": "The Kasa KL125P4 multicolour bulb is the best overall pick because it works with Alexa and Google and the app is a mature, no-hub setup. The Amazon Basics bulb is the value pick for Alexa-only homes. Skip smart bulbs entirely if your lights sit on wall dimmers you cannot leave at full, because that combination causes flicker and buzzing.",
+ "introParagraphs": [
+  "Smart bulbs turn any lamp or ceiling fixture into a controllable light: dim it, tint it, schedule it or ask a speaker to do it. They are the lowest-effort way into home automation because they screw into a socket you already own.",
+  "The real differences are not colours but protocol, brightness and which voice assistant they obey. Prices move, and the cap in this guide reflects listing prices when the page was last updated."
+ ],
+ "products": [
+  {
+   "id": "B08TB8Z5HF",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "Kasa KL125P4 multicolour A19 Wi-Fi smart bulb, 800 lumens",
+   "amazonUrl": "https://www.amazon.com/dp/B08TB8Z5HF?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41834ofcCWL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "800 lumens",
+    "9W A19",
+    "Alexa and Google",
+    "Away mode"
+   ],
+   "specList": [
+    {
+     "label": "Brightness",
+     "value": "800 lumens"
+    },
+    {
+     "label": "Power draw",
+     "value": "9W"
+    },
+    {
+     "label": "Connection",
+     "value": "Wi-Fi, no hub"
+    },
+    {
+     "label": "Assistants",
+     "value": "Alexa and Google Assistant"
+    },
+    {
+     "label": "Colour",
+     "value": "Full colour, dimmable"
+    }
+   ],
+   "description": "The Kasa KL125P4 is a standard A19 bulb at 800 lumens and 9 watts, the usual 60-watt equivalent. It joins the home Wi-Fi directly, so there is no hub, and the Kasa app handles scenes, schedules and an away mode that varies the lights while you are out.\n\nCompared with the Govee 1000-lumen bulb, it is less bright but has a more polished app and a steadier reputation for setup. Compared with the Amazon Basics bulb, it works with both Alexa and Google, so it is the safer pick if your household might change speakers later.\n\nLike every colour bulb, its saturated colours are dimmer than white. A multicolour bulb is a mood and accent tool first, and a task lamp second, so use warm white for reading and keep colour for evenings. Leave the wall switch on, because switching off at the wall removes control, and avoid dimmer switches in the circuit.",
+   "bestFor": "First-time smart lighting buyers who want a no-hub bulb that works with Alexa and Google.",
+   "pros": [
+    "Works with both Alexa and Google Assistant, so voice choice stays open",
+    "No hub needed, which keeps setup short and the cost low",
+    "Away mode and schedules add practical automation beyond colours",
+    "Standard 800 lumens suits lamps and most living room fixtures"
+   ],
+   "cons": [
+    "2.4 GHz Wi-Fi only, which can crowd a busy router with many bulbs",
+    "Saturated colours are noticeably dimmer than the white setting"
+   ]
+  },
+  {
+   "id": "B0CG5VDC8P",
+   "rank": 2,
+   "badge": "Best Value",
+   "name": "Amazon Basics smart A19 colour bulb, 9W 800 lumens, Alexa only",
+   "amazonUrl": "https://www.amazon.com/dp/B0CG5VDC8P?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/316khdx72uL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "800 lumens",
+    "9W",
+    "Alexa only",
+    "2.4 GHz Wi-Fi"
+   ],
+   "specList": [
+    {
+     "label": "Brightness",
+     "value": "800 lumens"
+    },
+    {
+     "label": "Power draw",
+     "value": "9W, 60W equivalent"
+    },
+    {
+     "label": "Connection",
+     "value": "2.4 GHz Wi-Fi"
+    },
+    {
+     "label": "Assistants",
+     "value": "Alexa only"
+    },
+    {
+     "label": "Colour",
+     "value": "Colour-changing"
+    }
+   ],
+   "description": "The Amazon Basics bulb is a plain A19 colour-changing bulb that works with Alexa only. That limitation is stated on the listing, and it is the price of the simple setup: add it in the Alexa app and it behaves like any other Alexa light.\n\nCompared with the Kasa, it gives up Google support and a standalone app in exchange for a lower tier. Compared with the Feit multi-pack, it is a single bulb with the same brightness class. If you already live in an Alexa household with Echo speakers in several rooms, this is the least fuss.\n\nThe tradeoff is flexibility. If you switch to Google or Apple Home later, the bulb will not follow. Check that your router is on 2.4 GHz for setup, leave the switch on, and keep the bulb out of fully enclosed fixtures, because heat shortens LED life.",
+   "bestFor": "Alexa households that want the simplest, cheapest colour bulb.",
+   "pros": [
+    "Simple Alexa-only setup with no extra apps or accounts",
+    "Standard 800 lumens at 9 watts suits lamps and ceiling lights",
+    "Colour-changing range adds mood lighting to a living room",
+    "Low entry cost makes it easy to try smart lighting"
+   ],
+   "cons": [
+    "Alexa only, so Google and Apple Home users are out of luck",
+    "No standalone app features beyond what Alexa offers"
+   ]
+  },
+  {
+   "id": "B07ZWSZ431",
+   "rank": 3,
+   "badge": "Best Multi-Pack",
+   "name": "Feit Electric A19 RGBW smart bulbs, 60W equivalent, 3-pack",
+   "amazonUrl": "https://www.amazon.com/dp/B07ZWSZ431?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41ThlqtOYUL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "3-pack",
+    "RGBW",
+    "Alexa and Google",
+    "Tunable white"
+   ],
+   "specList": [
+    {
+     "label": "Pack size",
+     "value": "3 bulbs"
+    },
+    {
+     "label": "Colour",
+     "value": "RGBW with tunable white"
+    },
+    {
+     "label": "Connection",
+     "value": "2.4 GHz Wi-Fi"
+    },
+    {
+     "label": "Assistants",
+     "value": "Alexa and Google"
+    },
+    {
+     "label": "Equivalent",
+     "value": "60W"
+    }
+   ],
+   "description": "The Feit pack gives you three A19 bulbs with RGBW colour and tunable white, which means you can mix warm and cool white as well as colour. The three-pack format is the most economical way to light one room, such as a living room lamp trio.\n\nCompared with the Kasa, it brings more bulbs per outlay but a less polished app. Compared with the Govee 1000-lumen pair, it is dimmer but cheaper per bulb. It works with Alexa and Google, which is the sensible pairing for most homes.\n\nThe tunable white matters: 2700K warm in the evening and a cooler white in the daytime make a bigger daily difference than colour. Remember that Wi-Fi bulbs add devices to the router, so three bulbs are fine, while thirty may not be.",
+   "bestFor": "Furnishing one room with matching colour and tunable white bulbs.",
+   "pros": [
+    "Three bulbs in a pack covers a living room's lamps at a good tier",
+    "Tunable white gives warm and cool light, not just colours",
+    "Works with Alexa and Google Assistant for flexible control",
+    "RGBW colour range suits accent and mood lighting"
+   ],
+   "cons": [
+    "App is less refined than the Kasa app for scenes and schedules",
+    "2.4 GHz Wi-Fi bulbs add load to a busy router"
+   ]
+  },
+  {
+   "id": "B0C3TV6Q63",
+   "rank": 4,
+   "badge": "Best Brightness",
+   "name": "Govee 1000-lumen RGBWW A19 Matter smart bulbs, 75W equivalent, 2-pack",
+   "amazonUrl": "https://www.amazon.com/dp/B0C3TV6Q63?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/412ikeSQq-L._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "1000 lumens",
+    "75W equivalent",
+    "Matter",
+    "2-pack"
+   ],
+   "specList": [
+    {
+     "label": "Brightness",
+     "value": "Over 1000 lumens"
+    },
+    {
+     "label": "Equivalent",
+     "value": "75W"
+    },
+    {
+     "label": "Colour",
+     "value": "RGBWW"
+    },
+    {
+     "label": "Standard",
+     "value": "Matter, Alexa, Google"
+    },
+    {
+     "label": "Pack size",
+     "value": "2 bulbs"
+    }
+   ],
+   "description": "The Govee two-pack is the brightest bulb here, at over 1,000 lumens, a 75-watt equivalent. It lists Matter support alongside Alexa and Google, which is the strongest sign of cross-ecosystem flexibility in this group.\n\nCompared with the Kasa, it is brighter and Matter-ready but the Govee app is more focused on colour effects. Compared with the Feit pack, it has fewer bulbs, but higher brightness and Matter. For a large room, a 75-watt equivalent bulb gives noticeably more white light.\n\nA brighter bulb runs hotter, so avoid tight enclosed fixtures and check the fixture's wattage rating. As ever, saturated colours dim, and Matter support depends on your hub or controller. Treat Matter as a plus, not a guarantee of seamless setup.",
+   "bestFor": "Large rooms and anyone who wants Matter support and higher brightness.",
+   "pros": [
+    "Over 1,000 lumens suits larger rooms and ceiling fixtures",
+    "Matter support helps across Alexa, Google and Apple setups",
+    "RGBWW gives warm and cool white along with colour",
+    "Two-pack covers a pair of lamps at a moderate tier"
+   ],
+   "cons": [
+    "Higher output means more heat, so enclosed fixtures are a bad match",
+    "Matter setup depends on your controller and can still be fiddly"
+   ]
+  },
+  {
+   "id": "B0BC8N7QXN",
+   "rank": 5,
+   "badge": "Best for Multiple Assistants",
+   "name": "Linkind A19 RGBTW Wi-Fi smart bulbs, Alexa, Google and AiDot",
+   "amazonUrl": "https://www.amazon.com/dp/B0BC8N7QXN?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/417OxxjxfnL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "RGBTW",
+    "Alexa and Google",
+    "AiDot app",
+    "2.4 GHz Wi-Fi"
+   ],
+   "specList": [
+    {
+     "label": "Colour",
+     "value": "RGBTW, tunable white"
+    },
+    {
+     "label": "Assistants",
+     "value": "Alexa, Google, AiDot"
+    },
+    {
+     "label": "Connection",
+     "value": "2.4 GHz Wi-Fi"
+    },
+    {
+     "label": "Format",
+     "value": "A19 bulb"
+    },
+    {
+     "label": "Control",
+     "value": "Voice, app, schedules"
+    }
+   ],
+   "description": "The Linkind A19 is a colour and tunable white bulb that works with Alexa, Google Home and the AiDot app. The AiDot app is the maker's own control layer, so you are not forced through a voice assistant to schedule or group lights.\n\nCompared with the Linkind BR30 Matter flood bulb, it is the standard lamp shape with older Wi-Fi control. Compared with the Kasa, it is similar in capability but with a less established app. It is a good choice when you want Alexa and Google both available.\n\nIn ownership terms, the app is the thing to check, because bulbs are only as good as the software that runs them. Group bulbs in the app by room, keep the wall switch on and avoid putting colour bulbs in spots where you want reliable, bright white for tasks.",
+   "bestFor": "Households that mix Alexa and Google and want an app of their own.",
+   "pros": [
+    "Works with Alexa, Google Home and the maker's own AiDot app",
+    "RGBTW gives colours and tunable white in one bulb",
+    "Standard A19 shape fits lamps and most ceiling fixtures",
+    "App grouping and schedules work without a voice assistant"
+   ],
+   "cons": [
+    "Newer app with less track record than the Kasa app",
+    "2.4 GHz Wi-Fi limits scaling to many bulbs"
+   ]
+  },
+  {
+   "id": "B0BJTFQKB9",
+   "rank": 6,
+   "badge": "Best for Recessed Cans",
+   "name": "Linkind Matter BR30 smart flood bulbs for 5 or 6 inch cans, 4-pack",
+   "amazonUrl": "https://www.amazon.com/dp/B0BJTFQKB9?tag=sweetlivingroom-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/418Nve-X1zL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "BR30 flood",
+    "Matter",
+    "4-pack",
+    "Fits 5 to 6 in cans"
+   ],
+   "specList": [
+    {
+     "label": "Shape",
+     "value": "BR30 flood, about 3.74 in wide and 5.04 in tall"
+    },
+    {
+     "label": "Fits",
+     "value": "5 or 6 inch recessed cans"
+    },
+    {
+     "label": "Standard",
+     "value": "Matter, Alexa, Apple, Google"
+    },
+    {
+     "label": "Pack size",
+     "value": "4 bulbs"
+    },
+    {
+     "label": "Extras",
+     "value": "Music sync"
+    }
+   ],
+   "description": "The Linkind BR30 is the only recessed-can bulb in the group: a flood shape about 3.74 inches across and 5.04 inches tall, sized for five or six inch cans. It lists Matter plus Alexa, Apple and Google support.\n\nAgainst the A19 bulbs, it solves a different problem: a ceiling full of recessed lights rather than a few lamps. The four-pack gives you a start on one room, though a larger ceiling will need more. Compared with the Govee Matter bulbs, it has the shape that actually fits cans.\n\nCheck the can depth and the trim before buying, since a bulb that sticks out of the trim looks wrong. Enclosed cans shorten LED life, so check the enclosed rating. Leave the wall dimmer at full and let the app do the dimming.",
+   "bestFor": "Living rooms with recessed ceiling cans and a Matter or Apple Home setup.",
+   "pros": [
+    "BR30 flood shape fits five and six inch recessed cans",
+    "Matter support works across Alexa, Apple Home and Google",
+    "Four-pack makes a start on a whole room of cans",
+    "Music sync adds a party mode if you want it"
+   ],
+   "cons": [
+    "Flood shape is poor for table lamps and shaded fixtures",
+    "Wall dimmers must stay at full or the bulbs flicker"
+   ]
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Protocol and hub needs",
+   "explanation": "Wi-Fi 2.4 GHz bulbs like the Kasa, Feit and Linkind need no hub but crowd a router when you add many. Zigbee needs a hub, and Matter works across ecosystems through a controller. Buyers often mix protocols and then wonder why nothing talks to each other."
+  },
+  {
+   "criterion": "Brightness in lumens",
+   "explanation": "An A19 at 800 lumens replaces a 60-watt bulb and suits lamps. The Govee at over 1,000 lumens replaces a 75-watt bulb and suits larger rooms. Colour bulbs are dimmer in saturated colours, so do not rely on them for reading light."
+  },
+  {
+   "criterion": "Assistant and ecosystem support",
+   "explanation": "Works with Alexa does not mean Google or Apple Home. The Amazon Basics bulb is Alexa only, the Kasa and Feit support Alexa and Google, and the Linkind BR30 and Govee list Matter. Check your own speaker before you buy. It is also worth thinking about what happens if you change platforms in a couple of years: Wi-Fi bulbs tied to one assistant usually have to be reset and re-added, while Matter bulbs are designed to move between ecosystems with less fuss. Another point is cloud dependence. Many Wi-Fi bulbs rely on the maker's servers, so if the company stops supporting the app, local control may stop with it, and bulbs that support local control or Matter are a safer bet for long-term use. For a household that already owns a hub or smart speaker, the cheapest path is simply to buy bulbs that the existing device supports natively, and to stay within one family of apps so schedules and scenes live in one place instead of three. Group bulbs by room and name them clearly, such as Living Room Lamp, so voice commands stay unambiguous as the system grows."
+  },
+  {
+   "criterion": "Colour range and tunable white",
+   "explanation": "RGBW and RGBWW bulbs add warm or cool white alongside colour, which matters more day to day than 16 million colours. Check whether white is tunable from 2700K to 6500K. Colour rendering of 80 versus 90 also matters for how skin and fabric look."
+  },
+  {
+   "criterion": "Fixture fit and heat",
+   "explanation": "Enclosed fixtures shorten LED life, so check the bulb's enclosed rating. The Linkind BR30 is sized for five and six inch cans, while A19 bulbs suit lamps. A bulb that does not fit looks wrong and may overheat."
+  },
+  {
+   "criterion": "Dimmers and wall switches",
+   "explanation": "Smart bulbs need constant power, so turning them off at the wall kills control. A wall dimmer in the circuit causes flicker and buzzing. Leave dimmers at full and do the dimming in the app."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Lumens",
+   "meaning": "A measure of light output. About 800 lumens replaces a 60-watt bulb, and about 1,100 replaces a 75-watt bulb.",
+   "watchFor": "The Govee lists over 1,000 lumens, while the Kasa and Amazon Basics bulbs list 800."
+  },
+  {
+   "spec": "RGBW and RGBWW",
+   "meaning": "The colour chips in the bulb. RGBW adds one white, and RGBWW adds warm and cool whites for tunable white.",
+   "watchFor": "The Feit lists RGBW, the Govee RGBWW, and the Linkind A19 RGBTW."
+  },
+  {
+   "spec": "Matter",
+   "meaning": "A cross-ecosystem smart home standard. A Matter bulb should work with Alexa, Google and Apple through a compatible controller.",
+   "watchFor": "The Govee and Linkind BR30 list Matter, but setup still depends on your controller."
+  },
+  {
+   "spec": "2.4 GHz Wi-Fi",
+   "meaning": "The band most smart bulbs use. It reaches far but is crowded, and bulbs will not join a 5 GHz-only network.",
+   "watchFor": "The Kasa, Amazon Basics and Feit bulbs all use 2.4 GHz."
+  },
+  {
+   "spec": "BR30",
+   "meaning": "A flood-shaped bulb for recessed cans, about 3.74 inches across. It lights a room from above.",
+   "watchFor": "The Linkind BR30 fits five and six inch cans, not table lamps."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Compatibility first",
+   "description": "We evaluated which assistants each bulb supports, from the Amazon Basics bulb's Alexa-only limit to the Matter support on the Govee and Linkind BR30. Ecosystem lock-in was the main filter."
+  },
+  {
+   "title": "Spec sheet review",
+   "description": "We researched lumens, wattage equivalent, colour type and shape from listings. The Govee's 1,000 lumens were compared with the 800 lumens of the Kasa and Feit. Claims were not treated as measurements."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We looked at recurring themes in owner feedback: setup friction on 2.4 GHz networks, flicker on dimmers and app instability. These patterns shaped the cons. No ratings or review counts are shown."
+  },
+  {
+   "title": "Fixture fit",
+   "description": "We considered where each bulb actually goes: lamps, ceiling fixtures or recessed cans. The BR30 was assessed separately from the A19 bulbs."
+  },
+  {
+   "title": "Price cap discipline",
+   "description": "Every pick met the under-$30 cap on its listing at the time of writing. Prices move, so check the live listing. We use price tiers only for ordering and do not quote individual prices."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Ecosystem",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Alexa only",
+      "Amazon Basics bulb",
+      "Simple Alexa-only setup."
+     ],
+     [
+      "Alexa and Google",
+      "Kasa KL125P4",
+      "Works with both and needs no hub."
+     ],
+     [
+      "Matter or Apple Home",
+      "Linkind BR30 or Govee",
+      "Matter support across ecosystems."
+     ],
+     [
+      "Mixed household",
+      "Linkind A19",
+      "Alexa, Google and its own app."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest tier",
+      "Amazon Basics",
+      "Single bulb, Alexa only."
+     ],
+     [
+      "Per-bulb value",
+      "Feit three-pack",
+      "Three bulbs for one room."
+     ],
+     [
+      "Mid tier",
+      "Kasa KL125P4",
+      "Polished app and dual assistants."
+     ],
+     [
+      "Upper tier of the cap",
+      "Govee 1000 lumen",
+      "Brightest with Matter."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Wi-Fi vs Matter",
+   "cards": [
+    {
+     "label": "Wi-Fi bulbs",
+     "text": "The Kasa, Feit and Amazon Basics bulbs join your router directly. Setup is simple, but many bulbs crowd the network."
+    },
+    {
+     "label": "Matter bulbs",
+     "text": "The Govee and Linkind BR30 aim for cross-ecosystem control. They need a compatible controller and can be fiddly."
+    }
+   ],
+   "note": "Choose Wi-Fi for a few bulbs and simple setup; choose Matter if you plan a bigger, mixed-ecosystem home."
+  },
+  {
+   "subheading": "By Fixture",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Table and floor lamps",
+      "Kasa KL125P4",
+      "Standard A19 shape."
+     ],
+     [
+      "Large rooms",
+      "Govee 1000 lumen",
+      "Higher brightness."
+     ],
+     [
+      "Recessed cans",
+      "Linkind BR30",
+      "Flood shape for 5 and 6 inch cans."
+     ],
+     [
+      "Several lamps",
+      "Feit three-pack",
+      "Three matching bulbs."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Living Rooms Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Tunable white from warm to cool, 800 lumens or more, and an app that groups bulbs by room. Colour is a bonus, not the point."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Kasa and Feit give the best mix of white and colour, and the Govee suits a big room."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want Zigbee or Thread reliability, high colour rendering, local control without the cloud or a full home lighting system."
+    },
+    {
+     "label": "Save if",
+     "text": "You want a few accent lamps. A budget Wi-Fi bulb does that."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Keep the wall switch on",
+   "interval": "Always",
+   "why": "Smart bulbs need power to stay online. Switching off at the wall removes voice and app control."
+  },
+  {
+   "task": "Use 2.4 GHz for setup",
+   "interval": "At install",
+   "why": "Most smart bulbs will not join a 5 GHz-only network. Many routers offer a separate 2.4 GHz name."
+  },
+  {
+   "task": "Avoid dimmers in the circuit",
+   "interval": "At install",
+   "why": "Wall dimmers cause flicker and buzzing. Set them to full and dim in the app."
+  },
+  {
+   "task": "Check enclosed ratings",
+   "interval": "Before installing",
+   "why": "Heat shortens LED life in enclosed fixtures. Choose a bulb rated for the fixture."
+  },
+  {
+   "task": "Update firmware",
+   "interval": "Every few months",
+   "why": "App updates fix bugs and security issues. Check the app after major assistant updates."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best smart bulb under $30?",
+   "a": "The Kasa KL125P4 is our overall pick for its dual assistant support and mature app. The Amazon Basics bulb is the value choice for Alexa households."
+  },
+  {
+   "q": "Do smart bulbs need a hub?",
+   "a": "Wi-Fi bulbs like the Kasa, Feit and Amazon Basics do not. Zigbee bulbs need a hub, and Matter bulbs need a compatible controller."
+  },
+  {
+   "q": "How long do smart bulbs last?",
+   "a": "LED bulbs commonly last for years, but the electronics and the vendor's app are the usual weak points. Cloud dependence can end support."
+  },
+  {
+   "q": "Do colour bulbs make good reading light?",
+   "a": "Not in saturated colours. They are dimmer than the white setting. Use warm or cool white for reading and keep colour for evenings."
+  },
+  {
+   "q": "Will smart bulbs work on a dimmer switch?",
+   "a": "Usually not well. Dimmers cause flicker and buzzing. Leave the dimmer at full and dim from the app."
+  },
+  {
+   "q": "Does Works with Alexa mean it works with Google?",
+   "a": "No. Check each assistant on the listing. The Amazon Basics bulb is Alexa only, while the Kasa and Feit list both."
+  }
+ ],
+ "relatedGuides": []
+}
